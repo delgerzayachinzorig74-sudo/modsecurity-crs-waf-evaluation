@@ -1,0 +1,10 @@
+Experiment ID: SQL-04
+Date: 2026-11-26T15:05:25+08:00
+Tool: sqlmap 1.10.4#stable
+Target: http://192.168.1.14/vulnerabilities/sqli_blind/?id=1&Submit=Submit (Host: dvwa.test)
+Application: DVWA
+Module: SQL Injection (Blind)
+Security level: Low
+Technique: Boolean-based blind
+WAF condition: DetectionOnly (PL1, Inbound threshold: 5, Outbound threshold: 4)
+Objective: Rule match and anomaly score analysis without blocking

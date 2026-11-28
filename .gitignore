@@ -1,0 +1,41 @@
+# Python generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+*~
+
+# Credentials and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_ed25519*
+id_rsa*
+credentials.json
+secrets.json
+
+# Session and database files
+*.sqlite
+*.sqlite3
+*.db
+
+# Private archives and raw logs
+/private/
+/archive/
+/raw-logs/
+*-audit-full.log
+*.tar.gz
+*.zip
+
+# Operating system files
+.DS_Store
+Thumbs.db

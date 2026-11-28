@@ -1,0 +1,42 @@
+Experiment ID: SQL-04
+
+[Application]
+Application: DVWA
+Module: SQL Injection (Blind)
+Security level: Low
+Technique: Boolean-based Blind SQL Injection
+HTTP method: GET
+Target parameter: id
+Client IP: 192.168.1.33
+WAF IP: 192.168.1.14
+Host: dvwa.test
+
+[Tool]
+Tool: sqlmap
+Version: 1.10.4#stable
+
+[WAF configuration]
+Engine: ModSecurity v3
+Rule set: OWASP CRS 4.30.0
+Engine mode: DetectionOnly
+Blocking paranoia level: 1
+Detection paranoia level: 1
+Inbound anomaly score threshold: 5
+Outbound anomaly score threshold: 4
+Custom score logging rule: 1000001
+
+[Verification sources]
+SQL-04-metadata.txt
+SQL-04-blind-output.txt
+SQL-04-nginx-access-full.log
+SQL-04-modsec-audit-sanitized.log
+SQL-04-transactions.csv
+
+[Limitations]
+The configuration was documented from the original
+experiment metadata and recorded audit log evidence.
+
+This file is not an original configuration snapshot
+captured at the time of the experiment.
+
+The exact sqlmap execution command was not verified.

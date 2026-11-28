@@ -1,0 +1,34 @@
+---iVCCmwp0---A--
+[26/Nov/2026:15:11:06 +0800] 179567706655.232562 192.168.1.33 53020 192.168.1.14 80
+---iVCCmwp0---B--
+GET /vulnerabilities/sqli/?id=1&Submit=Submit HTTP/1.1
+Host: dvwa.test
+Cookie: [REDACTED]
+User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)
+Accept: */*
+Accept-Encoding: gzip,deflate
+Connection: close
+
+---iVCCmwp0---D--
+
+---iVCCmwp0---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.31.6</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---iVCCmwp0---F--
+HTTP/1.1 403
+Server: nginx/1.31.6
+Date: Thu, 26 Nov 2026 07:11:06 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: close
+
+---iVCCmwp0---H--
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `scanners-user-agents.data' against variable `REQUEST_HEADERS:User-Agent' (Value: `sqlmap/1.10.4#stable (https://sqlmap.org)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-913-SCANNER-DETECTION.conf"] [line "38"] [id "913100"] [rev ""] [msg "Found User-Agent associated with security scanner"] [data "Matched Data: sqlmap found within REQUEST_HEADERS:User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-reputation-scanner"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/SCANNER-DETECTION"] [tag "capec/1000/118/224/541/310"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli/"] [unique_id "179567706655.232562"] [ref "o0,6v148,41"]
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Ge' with parameter `5' against variable `TX:BLOCKING_INBOUND_ANOMALY_SCORE' (Value: `5' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-949-BLOCKING-EVALUATION.conf"] [line "222"] [id "949110"] [rev ""] [msg "Inbound Anomaly Score Exceeded (Total Score: 5)"] [data ""] [severity "0"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "anomaly-evaluation"] [tag "OWASP_CRS"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli/"] [unique_id "179567706655.232562"] [ref ""]
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=5 detection=5 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli/"] [unique_id "179567706655.232562"] [ref ""]
+
+---iVCCmwp0---I--
+
+---iVCCmwp0---J--
+
+---iVCCmwp0---Z--

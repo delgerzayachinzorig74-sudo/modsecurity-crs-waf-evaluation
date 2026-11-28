@@ -1,0 +1,15 @@
+3a03d89c9ba5d79a6338ce8c30d093f916639f5269a327ae40b845eae6d7beda  ./analysis/parse_transactions.py
+317e56f484f76a082ecf3e0d6ea023d655862b020f08df8c4f063941827a2548  ./analysis/SQL-06-transactions.csv
+178c2e4dbcbf5adb9d75562fae79dda0f00b8d4fba3239c07e63fc92159ba985  ./analysis/SQL-06-verified-summary.txt
+8a6c996fd4b7ac8b46cf0de37905855c240aee069a01b4225ef62a8876e0a9df  ./configuration/SQL-06-configuration.txt
+a6dbe379fab11bef595f21ae35995168242bc17755fdfa374eb7797ba0af2dfa  ./evidence/SQL-06-source-checksums.sha256
+e419c02a59e171e02b5e2ae50f33213d46fd88cb03ff3127b496b10e4ad32dd3  ./evidence/SQL-06-transaction-01-sanitized.txt
+f1f2895b11e1d055b607c63e69b9f29cbfa7636dbd116f869de17c7168949819  ./evidence/SQL-06-transaction-02-sanitized.txt
+d840ac5b11210c1a42ba1fe6f65095d56a84f657e04c04e956127e7ed2bf15cc  ./evidence/SQL-06-transaction-07-sanitized.txt
+e3e4933e749d9633608ea4366f8b9ade4ccb3f204224c29b0e7142974c5ca9a0  ./evidence/SQL-06-transaction-12-sanitized.txt
+d42f52814793796a04c0a6ab631a63727d63ed91fc68e019d34d3aa23c8fd34f  ./logs/SQL-06-modsec-audit-sanitized.log
+6003ba1ff7333be6e754a345bf0d38d8487619cb85b637dbcbcf9de75c045808  ./logs/SQL-06-nginx-access-full.log
+ba0be4e4b6d0bb5c8b61b6ca2e329de8bf0dd67c67ad931f846fbab450b2b172  ./logs/SQL-06-nginx-error-full.log
+80a45c4854758288ba2b9f507fadcf34b35c8767bc907254eeb344ae39e78d35  ./README.md
+d001133a6e4189e3a4ae4342f394df17b9a058307a6e142bbcd7be751a594dcf  ./SQL-06-metadata.txt
+eb3cc576a034c76f21c0d7dcfeedab94601b448c27f491038c227af0ad502f91  ./tool-output/SQL-06-blind-output.txt

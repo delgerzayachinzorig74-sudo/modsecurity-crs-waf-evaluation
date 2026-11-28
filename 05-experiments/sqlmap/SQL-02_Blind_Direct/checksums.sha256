@@ -1,0 +1,5 @@
+8de2c30dd6d113e622af411e0bac0e0298bc8b4e9ad5f26bf0471f41eacf4a11  README.md
+0d7f4542917f1625a6953166584b98b773dbc9b0ac5b5cd86f80fef1ef52046a  SQL-02-metadata-reconstructed.txt
+79bd2eec361932b76b078ed9e4f68511c2c5ad2220c9e1e1a6a93e4bbd344ae8  tool-output/SQL-02-blind-output.txt
+93bad3a12acf5fed6ef5e25d26e23edc547fd75d38718de7eecb46faf5f1257a  analysis/SQL-02-verified-summary.txt
+c95c190ab1acaba88203ab165a75b488c2a9a436a8c7df3f6e9706e7ce6dc088  evidence/SQL-02-source-checksum.sha256

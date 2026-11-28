@@ -1,0 +1,51 @@
+SQLmap Privacy Verification
+============================================================
+
+Verification date: 2026-11-28T17:01:50+08:00
+
+Scope:
+05-experiments/sqlmap/
+06-results/sqlmap/
+
+Method:
+Automated text pattern inspection and exact Cookie
+redaction value verification.
+
+Text files checked: 78
+Files containing Cookie headers: 17
+
+Total Cookie headers: 147
+Redacted Cookie headers: 147
+Unredacted Cookie headers: 0
+PHP session ID matches: 0
+
+Additional pattern inspection:
+Authorization header: 0
+Set-Cookie header: 0
+Bearer token: 0
+Password assignment: 0
+API key assignment: 0
+Access token assignment: 0
+Private key: 0
+
+Initial inspection:
+147 Cookie pattern matches were reported.
+
+Follow-up verification:
+All 147 Cookie values were confirmed to contain
+the exact redaction marker [REDACTED].
+
+The initial matches were false positives caused
+by regular expression backtracking.
+
+Cookie redaction verification: PASSED
+Automated privacy pre-check: PASSED
+
+Limitations:
+Pattern-based inspection does not guarantee the
+absence of all sensitive information.
+
+Final manual public-release review: PENDING
+
+Original source logs remain in the private archive.
+No source files were modified during verification.

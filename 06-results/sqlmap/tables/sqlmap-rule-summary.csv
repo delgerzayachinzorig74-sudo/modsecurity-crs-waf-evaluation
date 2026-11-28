@@ -1,0 +1,20 @@
+rule_id,rule_group,rule_group_name,total_requests,rule_occurrences,matched_requests,matched_requests_pct,additional_occurrences
+913100,913,Scanner Detection,134,134,134,100.00,0
+930100,930,Application Attack LFI,134,4,4,2.99,0
+930110,930,Application Attack LFI,134,16,4,2.99,12
+930120,930,Application Attack LFI,134,4,4,2.99,0
+932160,932,Application Attack RCE,134,4,4,2.99,0
+932235,932,Application Attack RCE,134,4,4,2.99,0
+933160,933,Application Attack PHP,134,2,2,1.49,0
+941100,941,Application Attack XSS,134,4,4,2.99,0
+941110,941,Application Attack XSS,134,4,4,2.99,0
+941160,941,Application Attack XSS,134,4,4,2.99,0
+941390,941,Application Attack XSS,134,4,4,2.99,0
+942100,942,Application Attack SQLi,134,112,112,83.58,0
+942140,942,Application Attack SQLi,134,7,7,5.22,0
+942151,942,Application Attack SQLi,134,25,25,18.66,0
+942190,942,Application Attack SQLi,134,26,26,19.40,0
+942230,942,Application Attack SQLi,134,16,16,11.94,0
+942270,942,Application Attack SQLi,134,5,5,3.73,0
+942360,942,Application Attack SQLi,134,18,18,13.43,0
+949110,949,Inbound Blocking Evaluation,134,134,134,100.00,0

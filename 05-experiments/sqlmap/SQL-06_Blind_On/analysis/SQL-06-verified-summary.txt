@@ -1,0 +1,177 @@
+SQL-06: Verified Experiment Summary
+==================================================
+
+Experiment Information
+----------------------
+Experiment ID: SQL-06
+Date: 2026-11-26
+Tool: sqlmap 1.10.4#stable
+Application: DVWA
+Module: SQL Injection (Blind)
+Security level: Low
+Technique: Boolean-based blind SQL Injection
+WAF condition: On
+CRS version: 4.30.0
+Blocking PL: 1
+Detection PL: 1
+Inbound threshold: 5
+Outbound threshold: 4
+
+HTTP Request Verification
+-------------------------
+NGINX HTTP requests: 21
+ModSecurity transactions: 21
+Matching request positions: 21
+Matching HTTP statuses: 21
+Identical request sequence: YES
+HTTP 403 responses: 21
+Sqlmap reported HTTP 403 responses: 21
+
+Blocking Verification
+---------------------
+Audit blocking records: 21
+Error blocking records: 21
+Matching blocking records: 21
+Matching unique IDs: 21
+Blocking rule ID: 949110
+Blocking phase: 2
+Blocked transactions: 21
+
+CRS Rule Analysis
+-----------------
+Distinct CRS rule IDs: 16
+CRS rule occurrences: 74
+Unique request-rule pairs: 71
+CRS version records: 74
+Custom score logging records: 21
+
+Rule ID    Occurrences    Matching requests
+913100     21             21
+949110     21             21
+942100     13             13
+930110     4              1
+942190     3              3
+942230     2              2
+930100     1              1
+930120     1              1
+932160     1              1
+932235     1              1
+941100     1              1
+941110     1              1
+941160     1              1
+941390     1              1
+942140     1              1
+942270     1              1
+
+Anomaly Score Statistics
+------------------------
+Minimum: 5
+Maximum: 90
+Mean: 12.86
+Median: 10
+
+Score    Requests
+5        8
+10       10
+20       2
+90       1
+
+Requests reaching inbound threshold: 21
+Matching blocking decision scores: 21
+
+Experiment Isolation
+--------------------
+Client IP: 192.168.1.33
+Request timestamp: 2026-11-26 15:13:20 +0800
+Blind SQL Injection module requests: 21
+Unique audit boundary IDs: 21
+
+Shared boundary IDs with SQL-03: 0
+Shared boundary IDs with SQL-04: 0
+Shared boundary IDs with SQL-05: 0
+
+Source Log Comparison
+---------------------
+Full access log copies: Byte-identical
+Full error log copies: Byte-identical
+Full audit log differences: Cookie lines only
+Short audit log: Empty
+Short access log: Contains line number prefixes
+Short access log line numbers: 213-233
+
+Exported full logs were selected for analysis.
+Alternative source files remain in the private archive.
+
+Sanitization and Integrity
+--------------------------
+Original audit size: 87286 bytes
+Sanitized audit size: 86824 bytes
+Redacted Cookie lines: 21
+Remaining PHPSESSID occurrences: 0
+
+Metadata copy: Identical
+Sqlmap output copy: Identical
+NGINX access log copy: Identical
+NGINX error log copy: Identical
+
+Original and sanitized transaction CSVs:
+Byte-identical
+
+Representative Evidence
+-----------------------
+Transaction 01: Score 5, HTTP 403
+Transaction 02: Score 90, HTTP 403
+Transaction 07: Score 10, HTTP 403
+Transaction 12: Score 20, HTTP 403
+
+All four evidence files exactly match their
+corresponding sanitized audit transactions.
+
+Interpretation
+--------------
+All 21 observed requests were blocked by
+ModSecurity during phase 2.
+
+Rule 913100 matched all 21 requests.
+Rule 942100 matched 13 requests.
+
+Eight requests reached the inbound threshold
+without a match from rule 942100.
+
+Sqlmap did not identify an injectable parameter
+under the tested blocking condition.
+
+Limitations
+-----------
+The exact original execution command was not
+independently verified.
+
+An original historical configuration snapshot
+was not available.
+
+Access and audit logs were correlated using
+request content, sequence and HTTP status.
+
+Audit and error blocking records were correlated
+using unique IDs, rule IDs, phases and scores.
+
+Backend application logs were not independently
+verified.
+
+Outbound anomaly scores and request processing
+latency were not measured.
+
+Requests blocked without rule 942100 cannot
+automatically be classified as false positives.
+
+The observed blocking results do not establish
+that the underlying application vulnerability
+has been removed.
+
+This automated tool experiment is separate from
+the controlled quantitative evaluation dataset.
+
+The 21 blocked requests must not be interpreted
+as the final Attack blocking efficiency metric.
+
+Final public-release privacy review is pending.

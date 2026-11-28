@@ -1,0 +1,32 @@
+Experiment ID: SQL-03
+Experiment date: 2026-11-26
+Application: DVWA
+Module: SQL Injection
+Security level: Low
+Technique: UNION-based SQL Injection
+Tool: sqlmap 1.10.4#stable
+
+WAF condition: DetectionOnly
+OWASP CRS version: 4.30.0
+Blocking paranoia level: 1
+Detection paranoia level: 1
+Inbound anomaly score threshold: 5
+Outbound anomaly score threshold: 4
+
+Configuration evidence:
+- Original experiment metadata
+- ModSecurity audit log
+- WAF_SCORE_TEST records
+- NGINX access log
+- sqlmap output
+
+Verification:
+- CRS version recorded in audit messages.
+- PL and threshold values confirmed in all 35 score records.
+- DetectionOnly condition documented in original metadata.
+- All 35 HTTP responses returned status 200.
+
+Limitation:
+This document summarizes the recorded experiment
+configuration. It is not an original configuration
+file or a historical configuration snapshot.

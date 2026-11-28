@@ -1,0 +1,12 @@
+Experiment ID: SQL-01
+Date: 2026-11-26T14:38:17+08:00
+Tool: sqlmap 1.10.4#stable
+Target: 192.168.1.10:4280
+Application: DVWA
+Module: SQL Injection
+Security level: Low
+Technique: UNION-based
+HTTP method: GET
+Parameter: id
+WAF condition: Direct
+Objective: Vulnerability identification

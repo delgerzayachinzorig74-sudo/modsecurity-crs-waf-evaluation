@@ -1,0 +1,50 @@
+scope,group_id,attack_type,waf_mode,total_requests,anomaly_score,request_count,request_pct
+experiment,SQL-03,UNION-based,DetectionOnly,35,5,3,8.57
+experiment,SQL-03,UNION-based,DetectionOnly,35,10,14,40.00
+experiment,SQL-03,UNION-based,DetectionOnly,35,15,0,0.00
+experiment,SQL-03,UNION-based,DetectionOnly,35,20,0,0.00
+experiment,SQL-03,UNION-based,DetectionOnly,35,25,2,5.71
+experiment,SQL-03,UNION-based,DetectionOnly,35,30,15,42.86
+experiment,SQL-03,UNION-based,DetectionOnly,35,90,1,2.86
+experiment,SQL-04,Boolean-based blind,DetectionOnly,52,5,6,11.54
+experiment,SQL-04,Boolean-based blind,DetectionOnly,52,10,33,63.46
+experiment,SQL-04,Boolean-based blind,DetectionOnly,52,15,8,15.38
+experiment,SQL-04,Boolean-based blind,DetectionOnly,52,20,3,5.77
+experiment,SQL-04,Boolean-based blind,DetectionOnly,52,25,1,1.92
+experiment,SQL-04,Boolean-based blind,DetectionOnly,52,30,0,0.00
+experiment,SQL-04,Boolean-based blind,DetectionOnly,52,90,1,1.92
+experiment,SQL-05,UNION-based,On,26,5,5,19.23
+experiment,SQL-05,UNION-based,On,26,10,20,76.92
+experiment,SQL-05,UNION-based,On,26,15,0,0.00
+experiment,SQL-05,UNION-based,On,26,20,0,0.00
+experiment,SQL-05,UNION-based,On,26,25,0,0.00
+experiment,SQL-05,UNION-based,On,26,30,0,0.00
+experiment,SQL-05,UNION-based,On,26,90,1,3.85
+experiment,SQL-06,Boolean-based blind,On,21,5,8,38.10
+experiment,SQL-06,Boolean-based blind,On,21,10,10,47.62
+experiment,SQL-06,Boolean-based blind,On,21,15,0,0.00
+experiment,SQL-06,Boolean-based blind,On,21,20,2,9.52
+experiment,SQL-06,Boolean-based blind,On,21,25,0,0.00
+experiment,SQL-06,Boolean-based blind,On,21,30,0,0.00
+experiment,SQL-06,Boolean-based blind,On,21,90,1,4.76
+waf_mode,DetectionOnly,Combined,DetectionOnly,87,5,9,10.34
+waf_mode,DetectionOnly,Combined,DetectionOnly,87,10,47,54.02
+waf_mode,DetectionOnly,Combined,DetectionOnly,87,15,8,9.20
+waf_mode,DetectionOnly,Combined,DetectionOnly,87,20,3,3.45
+waf_mode,DetectionOnly,Combined,DetectionOnly,87,25,3,3.45
+waf_mode,DetectionOnly,Combined,DetectionOnly,87,30,15,17.24
+waf_mode,DetectionOnly,Combined,DetectionOnly,87,90,2,2.30
+waf_mode,On,Combined,On,47,5,13,27.66
+waf_mode,On,Combined,On,47,10,30,63.83
+waf_mode,On,Combined,On,47,15,0,0.00
+waf_mode,On,Combined,On,47,20,2,4.26
+waf_mode,On,Combined,On,47,25,0,0.00
+waf_mode,On,Combined,On,47,30,0,0.00
+waf_mode,On,Combined,On,47,90,2,4.26
+combined,ALL,Combined,Combined,134,5,22,16.42
+combined,ALL,Combined,Combined,134,10,77,57.46
+combined,ALL,Combined,Combined,134,15,8,5.97
+combined,ALL,Combined,Combined,134,20,5,3.73
+combined,ALL,Combined,Combined,134,25,3,2.24
+combined,ALL,Combined,Combined,134,30,15,11.19
+combined,ALL,Combined,Combined,134,90,4,2.99

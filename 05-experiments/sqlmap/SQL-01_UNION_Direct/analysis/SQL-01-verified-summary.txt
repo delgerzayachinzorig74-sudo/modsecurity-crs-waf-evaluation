@@ -1,0 +1,40 @@
+Experiment ID: SQL-01
+Experiment date: 2026-11-26
+Metadata timestamp: 14:38:17 +0800
+Start time: 14:53:24
+End time: 14:53:25
+
+Tool: sqlmap 1.10.4#stable
+Target: 192.168.1.10:4280
+Application: DVWA
+Module: SQL Injection
+Security level: Low
+Technique: UNION-based
+WAF condition: Direct
+HTTP method: GET
+Parameter: id
+
+VERIFIED RESULTS
+
+Vulnerability identified: Yes
+Injection type: UNION query
+Number of query columns: 2
+Reported identification requests: 25
+DBMS: MySQL (MariaDB fork)
+Web server: Apache 2.4.69
+PHP version: 8.5.12
+Server OS: Linux Debian
+
+EVIDENCE
+
+SQL-01-metadata.txt
+SQL-01-union-output.txt
+
+LIMITATIONS
+
+The reported 25 requests refer to sqlmap's
+vulnerability identification output.
+Total HTTP traffic count is not independently verified.
+Per-request HTTP status codes are not verified.
+The complete HTTP request sequence is not available
+in the inspected files.

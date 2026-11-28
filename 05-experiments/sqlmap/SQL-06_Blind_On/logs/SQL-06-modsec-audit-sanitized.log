@@ -1,0 +1,746 @@
+---k9dvabkS---A--
+[26/Nov/2026:15:13:20 +0800] 179567720089.233566 192.168.1.33 58604 192.168.1.14 80
+---k9dvabkS---B--
+GET /vulnerabilities/sqli_blind/?id=1&Submit=Submit HTTP/1.1
+Host: dvwa.test
+Cookie: [REDACTED]
+User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)
+Accept: */*
+Accept-Encoding: gzip,deflate
+Connection: close
+
+---k9dvabkS---D--
+
+---k9dvabkS---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.31.6</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---k9dvabkS---F--
+HTTP/1.1 403
+Server: nginx/1.31.6
+Date: Thu, 26 Nov 2026 07:13:20 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: close
+
+---k9dvabkS---H--
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `scanners-user-agents.data' against variable `REQUEST_HEADERS:User-Agent' (Value: `sqlmap/1.10.4#stable (https://sqlmap.org)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-913-SCANNER-DETECTION.conf"] [line "38"] [id "913100"] [rev ""] [msg "Found User-Agent associated with security scanner"] [data "Matched Data: sqlmap found within REQUEST_HEADERS:User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-reputation-scanner"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/SCANNER-DETECTION"] [tag "capec/1000/118/224/541/310"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720089.233566"] [ref "o0,6v154,41"]
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Ge' with parameter `5' against variable `TX:BLOCKING_INBOUND_ANOMALY_SCORE' (Value: `5' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-949-BLOCKING-EVALUATION.conf"] [line "222"] [id "949110"] [rev ""] [msg "Inbound Anomaly Score Exceeded (Total Score: 5)"] [data ""] [severity "0"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "anomaly-evaluation"] [tag "OWASP_CRS"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720089.233566"] [ref ""]
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=5 detection=5 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720089.233566"] [ref ""]
+
+---k9dvabkS---I--
+
+---k9dvabkS---J--
+
+---k9dvabkS---Z--
+---YpP9YNxD---A--
+[26/Nov/2026:15:13:20 +0800] 179567720010.003385 192.168.1.33 58610 192.168.1.14 80
+---YpP9YNxD---B--
+GET /vulnerabilities/sqli_blind/?id=1&Submit=Submit&bLRE=7634%20AND%201%3D1%20UNION%20ALL%20SELECT%201%2CNULL%2C%27%3Cscript%3Ealert%28%22XSS%22%29%3C%2Fscript%3E%27%2Ctable_name%20FROM%20information_schema.tables%20WHERE%202%3E1--%2F%2A%2A%2F%3B%20EXEC%20xp_cmdshell%28%27cat%20..%2F..%2F..%2Fetc%2Fpasswd%27%29%23 HTTP/1.1
+Host: dvwa.test
+Cookie: [REDACTED]
+User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)
+Accept: */*
+Accept-Encoding: gzip,deflate
+Connection: close
+
+---YpP9YNxD---D--
+
+---YpP9YNxD---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.31.6</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---YpP9YNxD---F--
+HTTP/1.1 403
+Server: nginx/1.31.6
+Date: Thu, 26 Nov 2026 07:13:20 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: close
+
+---YpP9YNxD---H--
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `scanners-user-agents.data' against variable `REQUEST_HEADERS:User-Agent' (Value: `sqlmap/1.10.4#stable (https://sqlmap.org)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-913-SCANNER-DETECTION.conf"] [line "38"] [id "913100"] [rev ""] [msg "Found User-Agent associated with security scanner"] [data "Matched Data: sqlmap found within REQUEST_HEADERS:User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-reputation-scanner"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/SCANNER-DETECTION"] [tag "capec/1000/118/224/541/310"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720010.003385"] [ref "o0,6v418,41"]
+ModSecurity: Warning. Matched "Operator `Rx' with parameter `(?i)(?:[/\x5c]|%(?:2(?:f|5(?:2f|5c|c(?:1%259c|0%25af))|%46)|5c|c(?:0%(?:[2aq]f|5c|9v)|1%(?:[19p]c|8s|af))|(?:bg%q|(?:e|f(?:8%8)?0%8)0%80%a)f|u(?:221[56]|EFC8|F025|002f)|%3(?:2(?:%(?:%6|4)6|F)|5%%63)|1 (394 characters omitted)' against variable `ARGS:bLRE' (Value: `7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert("XSS")</script>',table_name FROM information_sch (72 characters omitted)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-930-APPLICATION-ATTACK-LFI.conf"] [line "35"] [id "930100"] [rev ""] [msg "Path Traversal Attack (/../) or (/.../)"] [data "Matched Data: /../ found within ARGS:bLRE: 7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert(\x22XSS\x22)</script>',table_name FROM information_schema.tables WHERE 2>1--/**/; EXEC xp_cmdshell('cat ../../. (15 characters omitted)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-lfi"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-LFI"] [tag "capec/1000/255/153/126"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720010.003385"] [ref "o277,8v4,311o152,4v57,172"]
+ModSecurity: Warning. Matched "Operator `Rx' with parameter `(?:^|[/;\x5c])\.{2,3}[/;\x5c]' against variable `REQUEST_URI_RAW' (Value: `/vulnerabilities/sqli_blind/?id=1&Submit=Submit&bLRE=7634%20AND%201%3D1%20UNION%20ALL%20SELECT%201%2 (211 characters omitted)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-930-APPLICATION-ATTACK-LFI.conf"] [line "73"] [id "930110"] [rev ""] [msg "Path Traversal Attack (/../) or (/.../)"] [data "Matched Data: /../ found within REQUEST_URI_RAW: /vulnerabilities/sqli_blind/?id=1&Submit=Submit&bLRE=7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert(\x22XSS\x22)</script>',table_name FROM information_s (74 characters omitted)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-lfi"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-LFI"] [tag "capec/1000/255/153/126"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720010.003385"] [ref "o205,4v4,311t:urlDecodeUni"]
+ModSecurity: Warning. Matched "Operator `Rx' with parameter `(?:^|[/;\x5c])\.{2,3}[/;\x5c]' against variable `REQUEST_URI_RAW' (Value: `/vulnerabilities/sqli_blind/?id=1&Submit=Submit&bLRE=7634%20AND%201%3D1%20UNION%20ALL%20SELECT%201%2 (211 characters omitted)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-930-APPLICATION-ATTACK-LFI.conf"] [line "73"] [id "930110"] [rev ""] [msg "Path Traversal Attack (/../) or (/.../)"] [data "Matched Data: /../ found within REQUEST_URI_RAW: /vulnerabilities/sqli_blind/?id=1&submit=submit&blre=7634 and 1=1 union all select 1 null <script>alert(xss)</script> table_name from information_schem (67 characters omitted)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-lfi"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-LFI"] [tag "capec/1000/255/153/126"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720010.003385"] [ref "o199,4v4,311t:cmdLine"]
+ModSecurity: Warning. Matched "Operator `Rx' with parameter `(?:^|[/;\x5c])\.{2,3}[/;\x5c]' against variable `ARGS:bLRE' (Value: `7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert("XSS")</script>',table_name FROM information_sch (72 characters omitted)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-930-APPLICATION-ATTACK-LFI.conf"] [line "73"] [id "930110"] [rev ""] [msg "Path Traversal Attack (/../) or (/.../)"] [data "Matched Data: /../ found within ARGS:bLRE: 7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert(\x22XSS\x22)</script>',table_name FROM information_schema.tables WHERE 2>1--/**/; EXEC xp_cmdshell('cat ../../. (15 characters omitted)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-lfi"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-LFI"] [tag "capec/1000/255/153/126"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720010.003385"] [ref "o152,4v57,172"]
+ModSecurity: Warning. Matched "Operator `Rx' with parameter `(?:^|[/;\x5c])\.{2,3}[/;\x5c]' against variable `ARGS:bLRE' (Value: `7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert("XSS")</script>',table_name FROM information_sch (72 characters omitted)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-930-APPLICATION-ATTACK-LFI.conf"] [line "73"] [id "930110"] [rev ""] [msg "Path Traversal Attack (/../) or (/.../)"] [data "Matched Data: /../ found within ARGS:bLRE: 7634 and 1=1 union all select 1 null <script>alert(xss)</script> table_name from information_schema.tables where 2>1--/**/ exec xp_cmdshell(cat ../../../etc/ (8 characters omitted)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-lfi"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-LFI"] [tag "capec/1000/255/153/126"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720010.003385"] [ref "o146,4v57,172t:cmdLine"]
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `lfi-os-files.data' against variable `ARGS:bLRE' (Value: `7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert("XSS")</script>',table_name FROM information_sch (72 characters omitted)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-930-APPLICATION-ATTACK-LFI.conf"] [line "104"] [id "930120"] [rev ""] [msg "OS File Access Attempt"] [data "Matched Data: etc/passwd found within ARGS:bLRE: 7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert(\x22XSS\x22)</etc/passwd')#"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-lfi"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-LFI"] [tag "capec/1000/255/153/126"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720010.003385"] [ref "o60,10v57,172t:utf8toUnicode,t:urlDecodeUni,t:normalizePathWin"]
+ModSecurity: Warning. Matched "Operator `Rx' with parameter `(?i)(?:b[\"'\)\[\x5c]*(?:(?:(?:\|\||&&)[\s\x0b]*)?\$[!#\(\*\-0-9\?@_a-\{]*)?\x5c?u[\"'\)\[\x5c]*(?:(?:(?:\|\||&&)[\s\x0b]*)?\$[!#\(\*\-0-9\?@_a-\{]*)?\x5c?s[\"'\)\[\x5c]*(?:(?:(?:\|\||&&)[\s\x0b]*)?\$ (10193 characters omitted)' against variable `ARGS:bLRE' (Value: `7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert("XSS")</script>',table_name FROM information_sch (72 characters omitted)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-932-APPLICATION-ATTACK-RCE.conf"] [line "186"] [id "932235"] [rev ""] [msg "Remote Command Execution: Unix Command Injection (command without evasion)"] [data "Matched Data: ; EXEC  found within ARGS:bLRE: 7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert(\x22XSS\x22)</script>',table_name FROM information_schema.tables WHERE 2>1--/**/; EXEC xp_cmdshell('cat ../. (18 characters omitted)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-shell"] [tag "platform-unix"] [tag "attack-rce"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-RCE"] [tag "capec/1000/152/248/88"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720010.003385"] [ref "o126,7v57,172"]
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `unix-shell.data' against variable `ARGS:bLRE' (Value: `7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert("XSS")</script>',table_name FROM information_sch (72 characters omitted)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-932-APPLICATION-ATTACK-RCE.conf"] [line "706"] [id "932160"] [rev ""] [msg "Remote Command Execution: Unix Shell Code Found"] [data "Matched Data: etc/passwd found within ARGS:bLRE: 7634 and 1=1 union all select 1 null <script>alert(xss)</etc/passwd)#"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-shell"] [tag "platform-unix"] [tag "attack-rce"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-RCE"] [tag "capec/1000/152/248/88"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720010.003385"] [ref "o57,10v57,172t:cmdLine,t:normalizePath"]
+ModSecurity: Warning. detected XSS using libinjection. [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-941-APPLICATION-ATTACK-XSS.conf"] [line "83"] [id "941100"] [rev ""] [msg "XSS Attack Detected via libinjection"] [data "Matched Data: XSS data found within ARGS:bLRE: 7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert(\x22XSS\x22)</script>',table_name FROM information_schema.tables WHERE 2>1--/**/; EXEC xp_cmdshell('cat ../ (19 characters omitted)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-xss"] [tag "xss-perf-disable"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-XSS"] [tag "capec/1000/152/242"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720010.003385"] [ref "v57,172t:utf8toUnicode,t:urlDecodeUni,t:htmlEntityDecode,t:jsDecode,t:cssDecode,t:removeNulls"]
+ModSecurity: Warning. Matched "Operator `Rx' with parameter `(?i)<script[^>]*>[\s\S]*?' against variable `ARGS:bLRE' (Value: `7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert("XSS")</script>',table_name FROM information_sch (72 characters omitted)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-941-APPLICATION-ATTACK-XSS.conf"] [line "110"] [id "941110"] [rev ""] [msg "XSS Filter - Category 1: Script Tag Vector"] [data "Matched Data: <script> found within ARGS:bLRE: 7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert(\x22XSS\x22)</script>',table_name FROM information_schema.tables WHERE 2>1--/**/; EXEC xp_cmdshell('cat ../ (19 characters omitted)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-xss"] [tag "xss-perf-disable"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-XSS"] [tag "capec/1000/152/242"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720010.003385"] [ref "o38,8v57,172t:utf8toUnicode,t:urlDecodeUni,t:htmlEntityDecode,t:jsDecode,t:cssDecode,t:removeNulls"]
+ModSecurity: Warning. Matched "Operator `Rx' with parameter `(?i)<[^0-9<>A-Z_a-z]*(?:[^\s\x0b\"'<>]*:)?[^0-9<>A-Z_a-z]*[^0-9A-Z_a-z]*?(?:s[^0-9A-Z_a-z]*?(?:c[^0-9A-Z_a-z]*?r[^0-9A-Z_a-z]*?i[^0-9A-Z_a-z]*?p[^0-9A-Z_a-z]*?t|t[^0-9A-Z_a-z]*?y[^0-9A-Z_a-z]*?l[^0-9A (4396 characters omitted)' against variable `ARGS:bLRE' (Value: `7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert("XSS")</script>',table_name FROM information_sch (72 characters omitted)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-941-APPLICATION-ATTACK-XSS.conf"] [line "253"] [id "941160"] [rev ""] [msg "NoScript XSS InjectionChecker: HTML Injection"] [data "Matched Data: <script found within ARGS:bLRE: 7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert(\x22XSS\x22)</script>',table_name FROM information_schema.tables WHERE 2>1--/**/; EXEC xp_cmdshell('cat ../. (18 characters omitted)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-xss"] [tag "xss-perf-disable"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-XSS"] [tag "capec/1000/152/242"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720010.003385"] [ref "o38,7v57,172t:utf8toUnicode,t:urlDecodeUni,t:htmlEntityDecode,t:jsDecode,t:cssDecode,t:removeNulls"]
+ModSecurity: Warning. Matched "Operator `Rx' with parameter `(?i)\b(?:eval|set(?:timeout|interval)|new[\s\x0b]+Function|a(?:lert|tob)|btoa|(?:promp|impor)t|con(?:firm|sole\.(?:log|dir))|fetch)[\s\x0b]*[\(\{]' against variable `ARGS:bLRE' (Value: `7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert("XSS")</script>',table_name FROM information_sch (72 characters omitted)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-941-APPLICATION-ATTACK-XSS.conf"] [line "826"] [id "941390"] [rev ""] [msg "Javascript method detected"] [data "Matched Data: alert( found within ARGS:bLRE: 7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert(\x22XSS\x22)</script>',table_name FROM information_schema.tables WHERE 2>1--/**/; EXEC xp_cmdshell('cat ../.. (17 characters omitted)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-nodejs"] [tag "attack-xss"] [tag "xss-perf-disable"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-XSS"] [tag "capec/1000/152/242"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720010.003385"] [ref "o46,6v57,172t:htmlEntityDecode,t:jsDecode"]
+ModSecurity: Warning. detected SQLi using libinjection. [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-942-APPLICATION-ATTACK-SQLI.conf"] [line "46"] [id "942100"] [rev ""] [msg "SQL Injection Attack Detected via libinjection"] [data "Matched Data: 1&1UE found within ARGS:bLRE: 7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert(\x22XSS\x22)</script>',table_name FROM information_schema.tables WHERE 2>1--/**/; EXEC xp_cmdshell('cat ../../ (16 characters omitted)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-sqli"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-SQLI"] [tag "capec/1000/152/248/66"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720010.003385"] [ref "v57,172"]
+ModSecurity: Warning. Matched "Operator `Rx' with parameter `(?i)\b(?:d(?:atabas|b_nam)e[^0-9A-Z_a-z]*\(|(?:information_schema|m(?:aster\.\.sysdatabases|s(?:db|ys(?:ac(?:cess(?:objects|storage|xml)|es)|modules2?|(?:object|querie|relationship)s))|ysql\.db)|north (130 characters omitted)' against variable `ARGS:bLRE' (Value: `7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert("XSS")</script>',table_name FROM information_sch (72 characters omitted)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-942-APPLICATION-ATTACK-SQLI.conf"] [line "77"] [id "942140"] [rev ""] [msg "SQL Injection Attack: Common DB Names Detected"] [data "Matched Data: information_schema found within ARGS:bLRE: 7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert(\x22XSS\x22)</script>',table_name FROM information_schema.tables WHERE 2>1--/**/; EXEC xp_cmdshel (29 characters omitted)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-sqli"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-SQLI"] [tag "capec/1000/152/248/66"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720010.003385"] [ref "o85,18v57,172t:urlDecodeUni"]
+ModSecurity: Warning. Matched "Operator `Rx' with parameter `(?i)[\"'`](?:[\s\x0b]*![\s\x0b]*[\"'<->`]|;?[\s\x0b]*(?:having|select|union\b[\s\x0b]*(?:all|(?:distin|sele)ct))\b[\s\x0b]*[^\s\x0b])|\b(?:(?:(?:c(?:onnection_id|urrent_user)|database|schema|user)[\s\ (306 characters omitted)' against variable `ARGS:bLRE' (Value: `7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert("XSS")</script>',table_name FROM information_sch (72 characters omitted)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-942-APPLICATION-ATTACK-SQLI.conf"] [line "206"] [id "942190"] [rev ""] [msg "Detects SQL code execution and information gathering attempts"] [data "Matched Data: UNION ALL SELECT found within ARGS:bLRE: 7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert(\x22XSS\x22)</script>',table_name FROM information_schema.tables WHERE 2>1; EXEC xp_cmdshell('cat . (20 characters omitted)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-sqli"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-SQLI"] [tag "capec/1000/152/248/66"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720010.003385"] [ref "o13,16v57,172t:urlDecodeUni,t:removeCommentsChar"]
+ModSecurity: Warning. Matched "Operator `Rx' with parameter `(?i)union.*?select.*?from' against variable `ARGS:bLRE' (Value: `7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert("XSS")</script>',table_name FROM information_sch (72 characters omitted)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-942-APPLICATION-ATTACK-SQLI.conf"] [line "334"] [id "942270"] [rev ""] [msg "Looking for basic sql injection. Common attack string for mysql, oracle and others"] [data "Matched Data: UNION ALL SELECT 1,NULL,'<script>alert(\x22XSS\x22)</script>',table_name FROM found within ARGS:bLRE: 7634 AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert(\x22XSS\x22)</script>',table_name FROM infor (82 characters omitted)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-sqli"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-SQLI"] [tag "capec/1000/152/248/66"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720010.003385"] [ref "o13,71v57,172t:urlDecodeUni"]
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Ge' with parameter `5' against variable `TX:BLOCKING_INBOUND_ANOMALY_SCORE' (Value: `90' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-949-BLOCKING-EVALUATION.conf"] [line "222"] [id "949110"] [rev ""] [msg "Inbound Anomaly Score Exceeded (Total Score: 90)"] [data ""] [severity "0"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "anomaly-evaluation"] [tag "OWASP_CRS"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720010.003385"] [ref ""]
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=90 detection=90 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720010.003385"] [ref ""]
+
+---YpP9YNxD---I--
+
+---YpP9YNxD---J--
+
+---YpP9YNxD---Z--
+---GF5rHGE0---A--
+[26/Nov/2026:15:13:20 +0800] 179567720074.211086 192.168.1.33 58620 192.168.1.14 80
+---GF5rHGE0---B--
+GET /vulnerabilities/sqli_blind/?id=1&Submit=Submit HTTP/1.1
+Host: dvwa.test
+Cookie: [REDACTED]
+User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)
+Accept: */*
+Accept-Encoding: gzip,deflate
+Connection: close
+
+---GF5rHGE0---D--
+
+---GF5rHGE0---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.31.6</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---GF5rHGE0---F--
+HTTP/1.1 403
+Server: nginx/1.31.6
+Date: Thu, 26 Nov 2026 07:13:20 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: close
+
+---GF5rHGE0---H--
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `scanners-user-agents.data' against variable `REQUEST_HEADERS:User-Agent' (Value: `sqlmap/1.10.4#stable (https://sqlmap.org)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-913-SCANNER-DETECTION.conf"] [line "38"] [id "913100"] [rev ""] [msg "Found User-Agent associated with security scanner"] [data "Matched Data: sqlmap found within REQUEST_HEADERS:User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-reputation-scanner"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/SCANNER-DETECTION"] [tag "capec/1000/118/224/541/310"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720074.211086"] [ref "o0,6v154,41"]
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Ge' with parameter `5' against variable `TX:BLOCKING_INBOUND_ANOMALY_SCORE' (Value: `5' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-949-BLOCKING-EVALUATION.conf"] [line "222"] [id "949110"] [rev ""] [msg "Inbound Anomaly Score Exceeded (Total Score: 5)"] [data ""] [severity "0"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "anomaly-evaluation"] [tag "OWASP_CRS"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720074.211086"] [ref ""]
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=5 detection=5 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720074.211086"] [ref ""]
+
+---GF5rHGE0---I--
+
+---GF5rHGE0---J--
+
+---GF5rHGE0---Z--
+---2PgR4EUm---A--
+[26/Nov/2026:15:13:20 +0800] 179567720057.967327 192.168.1.33 58622 192.168.1.14 80
+---2PgR4EUm---B--
+GET /vulnerabilities/sqli_blind/?id=1866&Submit=Submit HTTP/1.1
+Host: dvwa.test
+Cookie: [REDACTED]
+User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)
+Accept: */*
+Accept-Encoding: gzip,deflate
+Connection: close
+
+---2PgR4EUm---D--
+
+---2PgR4EUm---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.31.6</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---2PgR4EUm---F--
+HTTP/1.1 403
+Server: nginx/1.31.6
+Date: Thu, 26 Nov 2026 07:13:20 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: close
+
+---2PgR4EUm---H--
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `scanners-user-agents.data' against variable `REQUEST_HEADERS:User-Agent' (Value: `sqlmap/1.10.4#stable (https://sqlmap.org)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-913-SCANNER-DETECTION.conf"] [line "38"] [id "913100"] [rev ""] [msg "Found User-Agent associated with security scanner"] [data "Matched Data: sqlmap found within REQUEST_HEADERS:User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-reputation-scanner"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/SCANNER-DETECTION"] [tag "capec/1000/118/224/541/310"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720057.967327"] [ref "o0,6v157,41"]
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Ge' with parameter `5' against variable `TX:BLOCKING_INBOUND_ANOMALY_SCORE' (Value: `5' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-949-BLOCKING-EVALUATION.conf"] [line "222"] [id "949110"] [rev ""] [msg "Inbound Anomaly Score Exceeded (Total Score: 5)"] [data ""] [severity "0"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "anomaly-evaluation"] [tag "OWASP_CRS"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720057.967327"] [ref ""]
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=5 detection=5 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720057.967327"] [ref ""]
+
+---2PgR4EUm---I--
+
+---2PgR4EUm---J--
+
+---2PgR4EUm---Z--
+---O7iwgQMF---A--
+[26/Nov/2026:15:13:20 +0800] 179567720092.863350 192.168.1.33 58624 192.168.1.14 80
+---O7iwgQMF---B--
+GET /vulnerabilities/sqli_blind/?id=1%29%2C%29%22%27%28%29%28%29%28&Submit=Submit HTTP/1.1
+Host: dvwa.test
+Cookie: [REDACTED]
+User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)
+Accept: */*
+Accept-Encoding: gzip,deflate
+Connection: close
+
+---O7iwgQMF---D--
+
+---O7iwgQMF---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.31.6</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---O7iwgQMF---F--
+HTTP/1.1 403
+Server: nginx/1.31.6
+Date: Thu, 26 Nov 2026 07:13:20 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: close
+
+---O7iwgQMF---H--
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `scanners-user-agents.data' against variable `REQUEST_HEADERS:User-Agent' (Value: `sqlmap/1.10.4#stable (https://sqlmap.org)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-913-SCANNER-DETECTION.conf"] [line "38"] [id "913100"] [rev ""] [msg "Found User-Agent associated with security scanner"] [data "Matched Data: sqlmap found within REQUEST_HEADERS:User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-reputation-scanner"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/SCANNER-DETECTION"] [tag "capec/1000/118/224/541/310"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720092.863350"] [ref "o0,6v184,41"]
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Ge' with parameter `5' against variable `TX:BLOCKING_INBOUND_ANOMALY_SCORE' (Value: `5' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-949-BLOCKING-EVALUATION.conf"] [line "222"] [id "949110"] [rev ""] [msg "Inbound Anomaly Score Exceeded (Total Score: 5)"] [data ""] [severity "0"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "anomaly-evaluation"] [tag "OWASP_CRS"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720092.863350"] [ref ""]
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=5 detection=5 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720092.863350"] [ref ""]
+
+---O7iwgQMF---I--
+
+---O7iwgQMF---J--
+
+---O7iwgQMF---Z--
+---DjOl7JwL---A--
+[26/Nov/2026:15:13:20 +0800] 17956772003.280736 192.168.1.33 58628 192.168.1.14 80
+---DjOl7JwL---B--
+GET /vulnerabilities/sqli_blind/?id=1%27PSGdAX%3C%27%22%3EePmIlQ&Submit=Submit HTTP/1.1
+Host: dvwa.test
+Cookie: [REDACTED]
+User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)
+Accept: */*
+Accept-Encoding: gzip,deflate
+Connection: close
+
+---DjOl7JwL---D--
+
+---DjOl7JwL---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.31.6</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---DjOl7JwL---F--
+HTTP/1.1 403
+Server: nginx/1.31.6
+Date: Thu, 26 Nov 2026 07:13:20 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: close
+
+---DjOl7JwL---H--
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `scanners-user-agents.data' against variable `REQUEST_HEADERS:User-Agent' (Value: `sqlmap/1.10.4#stable (https://sqlmap.org)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-913-SCANNER-DETECTION.conf"] [line "38"] [id "913100"] [rev ""] [msg "Found User-Agent associated with security scanner"] [data "Matched Data: sqlmap found within REQUEST_HEADERS:User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-reputation-scanner"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/SCANNER-DETECTION"] [tag "capec/1000/118/224/541/310"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "17956772003.280736"] [ref "o0,6v181,41"]
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Ge' with parameter `5' against variable `TX:BLOCKING_INBOUND_ANOMALY_SCORE' (Value: `5' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-949-BLOCKING-EVALUATION.conf"] [line "222"] [id "949110"] [rev ""] [msg "Inbound Anomaly Score Exceeded (Total Score: 5)"] [data ""] [severity "0"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "anomaly-evaluation"] [tag "OWASP_CRS"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "17956772003.280736"] [ref ""]
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=5 detection=5 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "17956772003.280736"] [ref ""]
+
+---DjOl7JwL---I--
+
+---DjOl7JwL---J--
+
+---DjOl7JwL---Z--
+---W2CnGRlG---A--
+[26/Nov/2026:15:13:20 +0800] 17956772006.420921 192.168.1.33 58630 192.168.1.14 80
+---W2CnGRlG---B--
+GET /vulnerabilities/sqli_blind/?id=1%29%20AND%207189%3D5243%20AND%20%282851%3D2851&Submit=Submit HTTP/1.1
+Host: dvwa.test
+Cookie: [REDACTED]
+User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)
+Accept: */*
+Accept-Encoding: gzip,deflate
+Connection: close
+
+---W2CnGRlG---D--
+
+---W2CnGRlG---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.31.6</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---W2CnGRlG---F--
+HTTP/1.1 403
+Server: nginx/1.31.6
+Date: Thu, 26 Nov 2026 07:13:20 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: close
+
+---W2CnGRlG---H--
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `scanners-user-agents.data' against variable `REQUEST_HEADERS:User-Agent' (Value: `sqlmap/1.10.4#stable (https://sqlmap.org)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-913-SCANNER-DETECTION.conf"] [line "38"] [id "913100"] [rev ""] [msg "Found User-Agent associated with security scanner"] [data "Matched Data: sqlmap found within REQUEST_HEADERS:User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-reputation-scanner"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/SCANNER-DETECTION"] [tag "capec/1000/118/224/541/310"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "17956772006.420921"] [ref "o0,6v200,41"]
+ModSecurity: Warning. detected SQLi using libinjection. [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-942-APPLICATION-ATTACK-SQLI.conf"] [line "46"] [id "942100"] [rev ""] [msg "SQL Injection Attack Detected via libinjection"] [data "Matched Data: 1)&(1 found within ARGS:id: 1) AND 7189=5243 AND (2851=2851"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-sqli"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-SQLI"] [tag "capec/1000/152/248/66"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "17956772006.420921"] [ref "v36,31"]
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Ge' with parameter `5' against variable `TX:BLOCKING_INBOUND_ANOMALY_SCORE' (Value: `10' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-949-BLOCKING-EVALUATION.conf"] [line "222"] [id "949110"] [rev ""] [msg "Inbound Anomaly Score Exceeded (Total Score: 10)"] [data ""] [severity "0"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "anomaly-evaluation"] [tag "OWASP_CRS"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "17956772006.420921"] [ref ""]
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=10 detection=10 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "17956772006.420921"] [ref ""]
+
+---W2CnGRlG---I--
+
+---W2CnGRlG---J--
+
+---W2CnGRlG---Z--
+---qPhteCd0---A--
+[26/Nov/2026:15:13:20 +0800] 179567720078.730777 192.168.1.33 58646 192.168.1.14 80
+---qPhteCd0---B--
+GET /vulnerabilities/sqli_blind/?id=1%20AND%206815%3D1999&Submit=Submit HTTP/1.1
+Host: dvwa.test
+Cookie: [REDACTED]
+User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)
+Accept: */*
+Accept-Encoding: gzip,deflate
+Connection: close
+
+---qPhteCd0---D--
+
+---qPhteCd0---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.31.6</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---qPhteCd0---F--
+HTTP/1.1 403
+Server: nginx/1.31.6
+Date: Thu, 26 Nov 2026 07:13:20 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: close
+
+---qPhteCd0---H--
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `scanners-user-agents.data' against variable `REQUEST_HEADERS:User-Agent' (Value: `sqlmap/1.10.4#stable (https://sqlmap.org)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-913-SCANNER-DETECTION.conf"] [line "38"] [id "913100"] [rev ""] [msg "Found User-Agent associated with security scanner"] [data "Matched Data: sqlmap found within REQUEST_HEADERS:User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-reputation-scanner"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/SCANNER-DETECTION"] [tag "capec/1000/118/224/541/310"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720078.730777"] [ref "o0,6v174,41"]
+ModSecurity: Warning. detected SQLi using libinjection. [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-942-APPLICATION-ATTACK-SQLI.conf"] [line "46"] [id "942100"] [rev ""] [msg "SQL Injection Attack Detected via libinjection"] [data "Matched Data: 1&1 found within ARGS:id: 1 AND 6815=1999"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-sqli"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-SQLI"] [tag "capec/1000/152/248/66"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720078.730777"] [ref "v36,15"]
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Ge' with parameter `5' against variable `TX:BLOCKING_INBOUND_ANOMALY_SCORE' (Value: `10' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-949-BLOCKING-EVALUATION.conf"] [line "222"] [id "949110"] [rev ""] [msg "Inbound Anomaly Score Exceeded (Total Score: 10)"] [data ""] [severity "0"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "anomaly-evaluation"] [tag "OWASP_CRS"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720078.730777"] [ref ""]
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=10 detection=10 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720078.730777"] [ref ""]
+
+---qPhteCd0---I--
+
+---qPhteCd0---J--
+
+---qPhteCd0---Z--
+---HLwyjHDx---A--
+[26/Nov/2026:15:13:20 +0800] 179567720010.010906 192.168.1.33 58662 192.168.1.14 80
+---HLwyjHDx---B--
+GET /vulnerabilities/sqli_blind/?id=1%20AND%201053%3D4132--%20ihOm&Submit=Submit HTTP/1.1
+Host: dvwa.test
+Cookie: [REDACTED]
+User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)
+Accept: */*
+Accept-Encoding: gzip,deflate
+Connection: close
+
+---HLwyjHDx---D--
+
+---HLwyjHDx---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.31.6</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---HLwyjHDx---F--
+HTTP/1.1 403
+Server: nginx/1.31.6
+Date: Thu, 26 Nov 2026 07:13:20 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: close
+
+---HLwyjHDx---H--
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `scanners-user-agents.data' against variable `REQUEST_HEADERS:User-Agent' (Value: `sqlmap/1.10.4#stable (https://sqlmap.org)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-913-SCANNER-DETECTION.conf"] [line "38"] [id "913100"] [rev ""] [msg "Found User-Agent associated with security scanner"] [data "Matched Data: sqlmap found within REQUEST_HEADERS:User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-reputation-scanner"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/SCANNER-DETECTION"] [tag "capec/1000/118/224/541/310"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720010.010906"] [ref "o0,6v183,41"]
+ModSecurity: Warning. detected SQLi using libinjection. [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-942-APPLICATION-ATTACK-SQLI.conf"] [line "46"] [id "942100"] [rev ""] [msg "SQL Injection Attack Detected via libinjection"] [data "Matched Data: 1&1c found within ARGS:id: 1 AND 1053=4132-- ihOm"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-sqli"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-SQLI"] [tag "capec/1000/152/248/66"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720010.010906"] [ref "v36,22"]
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Ge' with parameter `5' against variable `TX:BLOCKING_INBOUND_ANOMALY_SCORE' (Value: `10' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-949-BLOCKING-EVALUATION.conf"] [line "222"] [id "949110"] [rev ""] [msg "Inbound Anomaly Score Exceeded (Total Score: 10)"] [data ""] [severity "0"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "anomaly-evaluation"] [tag "OWASP_CRS"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720010.010906"] [ref ""]
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=10 detection=10 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720010.010906"] [ref ""]
+
+---HLwyjHDx---I--
+
+---HLwyjHDx---J--
+
+---HLwyjHDx---Z--
+---0Zi5sdQO---A--
+[26/Nov/2026:15:13:20 +0800] 179567720080.224155 192.168.1.33 58664 192.168.1.14 80
+---0Zi5sdQO---B--
+GET /vulnerabilities/sqli_blind/?id=1%27%29%20AND%204491%3D4202%20AND%20%28%27ZrlQ%27%3D%27ZrlQ&Submit=Submit HTTP/1.1
+Host: dvwa.test
+Cookie: [REDACTED]
+User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)
+Accept: */*
+Accept-Encoding: gzip,deflate
+Connection: close
+
+---0Zi5sdQO---D--
+
+---0Zi5sdQO---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.31.6</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---0Zi5sdQO---F--
+HTTP/1.1 403
+Server: nginx/1.31.6
+Date: Thu, 26 Nov 2026 07:13:20 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: close
+
+---0Zi5sdQO---H--
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `scanners-user-agents.data' against variable `REQUEST_HEADERS:User-Agent' (Value: `sqlmap/1.10.4#stable (https://sqlmap.org)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-913-SCANNER-DETECTION.conf"] [line "38"] [id "913100"] [rev ""] [msg "Found User-Agent associated with security scanner"] [data "Matched Data: sqlmap found within REQUEST_HEADERS:User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-reputation-scanner"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/SCANNER-DETECTION"] [tag "capec/1000/118/224/541/310"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720080.224155"] [ref "o0,6v212,41"]
+ModSecurity: Warning. detected SQLi using libinjection. [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-942-APPLICATION-ATTACK-SQLI.conf"] [line "46"] [id "942100"] [rev ""] [msg "SQL Injection Attack Detected via libinjection"] [data "Matched Data: s)&(s found within ARGS:id: 1') AND 4491=4202 AND ('ZrlQ'='ZrlQ"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-sqli"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-SQLI"] [tag "capec/1000/152/248/66"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720080.224155"] [ref "v36,35"]
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Ge' with parameter `5' against variable `TX:BLOCKING_INBOUND_ANOMALY_SCORE' (Value: `10' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-949-BLOCKING-EVALUATION.conf"] [line "222"] [id "949110"] [rev ""] [msg "Inbound Anomaly Score Exceeded (Total Score: 10)"] [data ""] [severity "0"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "anomaly-evaluation"] [tag "OWASP_CRS"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720080.224155"] [ref ""]
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=10 detection=10 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720080.224155"] [ref ""]
+
+---0Zi5sdQO---I--
+
+---0Zi5sdQO---J--
+
+---0Zi5sdQO---Z--
+---fd9v4uBs---A--
+[26/Nov/2026:15:13:20 +0800] 17956772008.124422 192.168.1.33 58666 192.168.1.14 80
+---fd9v4uBs---B--
+GET /vulnerabilities/sqli_blind/?id=1%27%20AND%204180%3D4964%20AND%20%27kiHh%27%3D%27kiHh&Submit=Submit HTTP/1.1
+Host: dvwa.test
+Cookie: [REDACTED]
+User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)
+Accept: */*
+Accept-Encoding: gzip,deflate
+Connection: close
+
+---fd9v4uBs---D--
+
+---fd9v4uBs---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.31.6</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---fd9v4uBs---F--
+HTTP/1.1 403
+Server: nginx/1.31.6
+Date: Thu, 26 Nov 2026 07:13:20 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: close
+
+---fd9v4uBs---H--
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `scanners-user-agents.data' against variable `REQUEST_HEADERS:User-Agent' (Value: `sqlmap/1.10.4#stable (https://sqlmap.org)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-913-SCANNER-DETECTION.conf"] [line "38"] [id "913100"] [rev ""] [msg "Found User-Agent associated with security scanner"] [data "Matched Data: sqlmap found within REQUEST_HEADERS:User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-reputation-scanner"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/SCANNER-DETECTION"] [tag "capec/1000/118/224/541/310"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "17956772008.124422"] [ref "o0,6v206,41"]
+ModSecurity: Warning. detected SQLi using libinjection. [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-942-APPLICATION-ATTACK-SQLI.conf"] [line "46"] [id "942100"] [rev ""] [msg "SQL Injection Attack Detected via libinjection"] [data "Matched Data: s&sos found within ARGS:id: 1' AND 4180=4964 AND 'kiHh'='kiHh"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-sqli"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-SQLI"] [tag "capec/1000/152/248/66"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "17956772008.124422"] [ref "v36,33"]
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Ge' with parameter `5' against variable `TX:BLOCKING_INBOUND_ANOMALY_SCORE' (Value: `10' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-949-BLOCKING-EVALUATION.conf"] [line "222"] [id "949110"] [rev ""] [msg "Inbound Anomaly Score Exceeded (Total Score: 10)"] [data ""] [severity "0"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "anomaly-evaluation"] [tag "OWASP_CRS"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "17956772008.124422"] [ref ""]
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=10 detection=10 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "17956772008.124422"] [ref ""]
+
+---fd9v4uBs---I--
+
+---fd9v4uBs---J--
+
+---fd9v4uBs---Z--
+---Jtjv3NvK---A--
+[26/Nov/2026:15:13:20 +0800] 17956772000.813962 192.168.1.33 58674 192.168.1.14 80
+---Jtjv3NvK---B--
+GET /vulnerabilities/sqli_blind/?id=%28SELECT%20%28CASE%20WHEN%20%284719%3D2586%29%20THEN%201%20ELSE%20%28SELECT%202586%20UNION%20SELECT%207248%29%20END%29%29&Submit=Submit HTTP/1.1
+Host: dvwa.test
+Cookie: [REDACTED]
+User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)
+Accept: */*
+Accept-Encoding: gzip,deflate
+Connection: close
+
+---Jtjv3NvK---D--
+
+---Jtjv3NvK---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.31.6</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---Jtjv3NvK---F--
+HTTP/1.1 403
+Server: nginx/1.31.6
+Date: Thu, 26 Nov 2026 07:13:20 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: close
+
+---Jtjv3NvK---H--
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `scanners-user-agents.data' against variable `REQUEST_HEADERS:User-Agent' (Value: `sqlmap/1.10.4#stable (https://sqlmap.org)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-913-SCANNER-DETECTION.conf"] [line "38"] [id "913100"] [rev ""] [msg "Found User-Agent associated with security scanner"] [data "Matched Data: sqlmap found within REQUEST_HEADERS:User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-reputation-scanner"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/SCANNER-DETECTION"] [tag "capec/1000/118/224/541/310"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "17956772000.813962"] [ref "o0,6v275,41"]
+ModSecurity: Warning. detected SQLi using libinjection. [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-942-APPLICATION-ATTACK-SQLI.conf"] [line "46"] [id "942100"] [rev ""] [msg "SQL Injection Attack Detected via libinjection"] [data "Matched Data: E(Ek( found within ARGS:id: (SELECT (CASE WHEN (4719=2586) THEN 1 ELSE (SELECT 2586 UNION SELECT 7248) END))"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-sqli"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-SQLI"] [tag "capec/1000/152/248/66"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "17956772000.813962"] [ref "v36,80"]
+ModSecurity: Warning. Matched "Operator `Rx' with parameter `(?i)[\"'`](?:[\s\x0b]*![\s\x0b]*[\"'<->`]|;?[\s\x0b]*(?:having|select|union\b[\s\x0b]*(?:all|(?:distin|sele)ct))\b[\s\x0b]*[^\s\x0b])|\b(?:(?:(?:c(?:onnection_id|urrent_user)|database|schema|user)[\s\ (306 characters omitted)' against variable `ARGS:id' (Value: `(SELECT (CASE WHEN (4719=2586) THEN 1 ELSE (SELECT 2586 UNION SELECT 7248) END))' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-942-APPLICATION-ATTACK-SQLI.conf"] [line "206"] [id "942190"] [rev ""] [msg "Detects SQL code execution and information gathering attempts"] [data "Matched Data: UNION SELECT found within ARGS:id: (SELECT (CASE WHEN (4719=2586) THEN 1 ELSE (SELECT 2586 UNION SELECT 7248) END))"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-sqli"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-SQLI"] [tag "capec/1000/152/248/66"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "17956772000.813962"] [ref "o56,12v36,80t:urlDecodeUni,t:removeCommentsChar"]
+ModSecurity: Warning. Matched "Operator `Rx' with parameter `(?i)[\s\x0b\(\)]case[\s\x0b]+when.*?then|\)[\s\x0b]*?like[\s\x0b]*?\(|select.*?having[\s\x0b]*?[^\s\x0b]+[\s\x0b]*?[^\s\x0b0-9A-Z_a-z]|if[\s\x0b]?\([0-9A-Z_a-z]+[\s\x0b]*?[<->~]' against variable `ARGS:id' (Value: `(SELECT (CASE WHEN (4719=2586) THEN 1 ELSE (SELECT 2586 UNION SELECT 7248) END))' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-942-APPLICATION-ATTACK-SQLI.conf"] [line "261"] [id "942230"] [rev ""] [msg "Detects conditional SQL injection attempts"] [data "Matched Data: (CASE WHEN (4719=2586) THEN found within ARGS:id: (SELECT (CASE WHEN (4719=2586) THEN 1 ELSE (SELECT 2586 UNION SELECT 7248) END))"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-sqli"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-SQLI"] [tag "capec/1000/152/248/66"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "17956772000.813962"] [ref "o8,27v36,80t:urlDecodeUni"]
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Ge' with parameter `5' against variable `TX:BLOCKING_INBOUND_ANOMALY_SCORE' (Value: `20' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-949-BLOCKING-EVALUATION.conf"] [line "222"] [id "949110"] [rev ""] [msg "Inbound Anomaly Score Exceeded (Total Score: 20)"] [data ""] [severity "0"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "anomaly-evaluation"] [tag "OWASP_CRS"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "17956772000.813962"] [ref ""]
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=20 detection=20 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "17956772000.813962"] [ref ""]
+
+---Jtjv3NvK---I--
+
+---Jtjv3NvK---J--
+
+---Jtjv3NvK---Z--
+---gqIQ7VL5---A--
+[26/Nov/2026:15:13:20 +0800] 179567720053.228416 192.168.1.33 58688 192.168.1.14 80
+---gqIQ7VL5---B--
+GET /vulnerabilities/sqli_blind/?id=1&Submit=5527 HTTP/1.1
+Host: dvwa.test
+Cookie: [REDACTED]
+User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)
+Accept: */*
+Accept-Encoding: gzip,deflate
+Connection: close
+
+---gqIQ7VL5---D--
+
+---gqIQ7VL5---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.31.6</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---gqIQ7VL5---F--
+HTTP/1.1 403
+Server: nginx/1.31.6
+Date: Thu, 26 Nov 2026 07:13:20 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: close
+
+---gqIQ7VL5---H--
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `scanners-user-agents.data' against variable `REQUEST_HEADERS:User-Agent' (Value: `sqlmap/1.10.4#stable (https://sqlmap.org)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-913-SCANNER-DETECTION.conf"] [line "38"] [id "913100"] [rev ""] [msg "Found User-Agent associated with security scanner"] [data "Matched Data: sqlmap found within REQUEST_HEADERS:User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-reputation-scanner"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/SCANNER-DETECTION"] [tag "capec/1000/118/224/541/310"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720053.228416"] [ref "o0,6v152,41"]
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Ge' with parameter `5' against variable `TX:BLOCKING_INBOUND_ANOMALY_SCORE' (Value: `5' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-949-BLOCKING-EVALUATION.conf"] [line "222"] [id "949110"] [rev ""] [msg "Inbound Anomaly Score Exceeded (Total Score: 5)"] [data ""] [severity "0"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "anomaly-evaluation"] [tag "OWASP_CRS"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720053.228416"] [ref ""]
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=5 detection=5 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720053.228416"] [ref ""]
+
+---gqIQ7VL5---I--
+
+---gqIQ7VL5---J--
+
+---gqIQ7VL5---Z--
+---23BugbGJ---A--
+[26/Nov/2026:15:13:20 +0800] 179567720056.425607 192.168.1.33 58700 192.168.1.14 80
+---23BugbGJ---B--
+GET /vulnerabilities/sqli_blind/?id=1&Submit=Submit.%22%27%2C%28%2C%28..%28 HTTP/1.1
+Host: dvwa.test
+Cookie: [REDACTED]
+User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)
+Accept: */*
+Accept-Encoding: gzip,deflate
+Connection: close
+
+---23BugbGJ---D--
+
+---23BugbGJ---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.31.6</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---23BugbGJ---F--
+HTTP/1.1 403
+Server: nginx/1.31.6
+Date: Thu, 26 Nov 2026 07:13:20 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: close
+
+---23BugbGJ---H--
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `scanners-user-agents.data' against variable `REQUEST_HEADERS:User-Agent' (Value: `sqlmap/1.10.4#stable (https://sqlmap.org)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-913-SCANNER-DETECTION.conf"] [line "38"] [id "913100"] [rev ""] [msg "Found User-Agent associated with security scanner"] [data "Matched Data: sqlmap found within REQUEST_HEADERS:User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-reputation-scanner"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/SCANNER-DETECTION"] [tag "capec/1000/118/224/541/310"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720056.425607"] [ref "o0,6v178,41"]
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Ge' with parameter `5' against variable `TX:BLOCKING_INBOUND_ANOMALY_SCORE' (Value: `5' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-949-BLOCKING-EVALUATION.conf"] [line "222"] [id "949110"] [rev ""] [msg "Inbound Anomaly Score Exceeded (Total Score: 5)"] [data ""] [severity "0"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "anomaly-evaluation"] [tag "OWASP_CRS"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720056.425607"] [ref ""]
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=5 detection=5 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720056.425607"] [ref ""]
+
+---23BugbGJ---I--
+
+---23BugbGJ---J--
+
+---23BugbGJ---Z--
+---CNCEFO5X---A--
+[26/Nov/2026:15:13:20 +0800] 179567720049.781887 192.168.1.33 58708 192.168.1.14 80
+---CNCEFO5X---B--
+GET /vulnerabilities/sqli_blind/?id=1&Submit=Submit%27TNwfFS%3C%27%22%3EUiCjRA HTTP/1.1
+Host: dvwa.test
+Cookie: [REDACTED]
+User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)
+Accept: */*
+Accept-Encoding: gzip,deflate
+Connection: close
+
+---CNCEFO5X---D--
+
+---CNCEFO5X---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.31.6</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---CNCEFO5X---F--
+HTTP/1.1 403
+Server: nginx/1.31.6
+Date: Thu, 26 Nov 2026 07:13:20 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: close
+
+---CNCEFO5X---H--
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `scanners-user-agents.data' against variable `REQUEST_HEADERS:User-Agent' (Value: `sqlmap/1.10.4#stable (https://sqlmap.org)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-913-SCANNER-DETECTION.conf"] [line "38"] [id "913100"] [rev ""] [msg "Found User-Agent associated with security scanner"] [data "Matched Data: sqlmap found within REQUEST_HEADERS:User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-reputation-scanner"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/SCANNER-DETECTION"] [tag "capec/1000/118/224/541/310"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720049.781887"] [ref "o0,6v181,41"]
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Ge' with parameter `5' against variable `TX:BLOCKING_INBOUND_ANOMALY_SCORE' (Value: `5' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-949-BLOCKING-EVALUATION.conf"] [line "222"] [id "949110"] [rev ""] [msg "Inbound Anomaly Score Exceeded (Total Score: 5)"] [data ""] [severity "0"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "anomaly-evaluation"] [tag "OWASP_CRS"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720049.781887"] [ref ""]
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=5 detection=5 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720049.781887"] [ref ""]
+
+---CNCEFO5X---I--
+
+---CNCEFO5X---J--
+
+---CNCEFO5X---Z--
+---FoSI9Ocq---A--
+[26/Nov/2026:15:13:20 +0800] 179567720011.668238 192.168.1.33 58718 192.168.1.14 80
+---FoSI9Ocq---B--
+GET /vulnerabilities/sqli_blind/?id=1&Submit=Submit%27%29%20AND%205135%3D7645%20AND%20%28%27ieUC%27%3D%27ieUC HTTP/1.1
+Host: dvwa.test
+Cookie: [REDACTED]
+User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)
+Accept: */*
+Accept-Encoding: gzip,deflate
+Connection: close
+
+---FoSI9Ocq---D--
+
+---FoSI9Ocq---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.31.6</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---FoSI9Ocq---F--
+HTTP/1.1 403
+Server: nginx/1.31.6
+Date: Thu, 26 Nov 2026 07:13:20 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: close
+
+---FoSI9Ocq---H--
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `scanners-user-agents.data' against variable `REQUEST_HEADERS:User-Agent' (Value: `sqlmap/1.10.4#stable (https://sqlmap.org)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-913-SCANNER-DETECTION.conf"] [line "38"] [id "913100"] [rev ""] [msg "Found User-Agent associated with security scanner"] [data "Matched Data: sqlmap found within REQUEST_HEADERS:User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-reputation-scanner"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/SCANNER-DETECTION"] [tag "capec/1000/118/224/541/310"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720011.668238"] [ref "o0,6v212,41"]
+ModSecurity: Warning. detected SQLi using libinjection. [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-942-APPLICATION-ATTACK-SQLI.conf"] [line "46"] [id "942100"] [rev ""] [msg "SQL Injection Attack Detected via libinjection"] [data "Matched Data: s)&(s found within ARGS:Submit: Submit') AND 5135=7645 AND ('ieUC'='ieUC"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-sqli"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-SQLI"] [tag "capec/1000/152/248/66"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720011.668238"] [ref "v45,40"]
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Ge' with parameter `5' against variable `TX:BLOCKING_INBOUND_ANOMALY_SCORE' (Value: `10' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-949-BLOCKING-EVALUATION.conf"] [line "222"] [id "949110"] [rev ""] [msg "Inbound Anomaly Score Exceeded (Total Score: 10)"] [data ""] [severity "0"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "anomaly-evaluation"] [tag "OWASP_CRS"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720011.668238"] [ref ""]
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=10 detection=10 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720011.668238"] [ref ""]
+
+---FoSI9Ocq---I--
+
+---FoSI9Ocq---J--
+
+---FoSI9Ocq---Z--
+---CtEHOZMP---A--
+[26/Nov/2026:15:13:20 +0800] 179567720086.423555 192.168.1.33 58720 192.168.1.14 80
+---CtEHOZMP---B--
+GET /vulnerabilities/sqli_blind/?id=1&Submit=Submit%27%20AND%208205%3D7563%20AND%20%27Vjjq%27%3D%27Vjjq HTTP/1.1
+Host: dvwa.test
+Cookie: [REDACTED]
+User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)
+Accept: */*
+Accept-Encoding: gzip,deflate
+Connection: close
+
+---CtEHOZMP---D--
+
+---CtEHOZMP---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.31.6</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---CtEHOZMP---F--
+HTTP/1.1 403
+Server: nginx/1.31.6
+Date: Thu, 26 Nov 2026 07:13:20 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: close
+
+---CtEHOZMP---H--
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `scanners-user-agents.data' against variable `REQUEST_HEADERS:User-Agent' (Value: `sqlmap/1.10.4#stable (https://sqlmap.org)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-913-SCANNER-DETECTION.conf"] [line "38"] [id "913100"] [rev ""] [msg "Found User-Agent associated with security scanner"] [data "Matched Data: sqlmap found within REQUEST_HEADERS:User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-reputation-scanner"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/SCANNER-DETECTION"] [tag "capec/1000/118/224/541/310"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720086.423555"] [ref "o0,6v206,41"]
+ModSecurity: Warning. detected SQLi using libinjection. [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-942-APPLICATION-ATTACK-SQLI.conf"] [line "46"] [id "942100"] [rev ""] [msg "SQL Injection Attack Detected via libinjection"] [data "Matched Data: s&sos found within ARGS:Submit: Submit' AND 8205=7563 AND 'Vjjq'='Vjjq"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-sqli"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-SQLI"] [tag "capec/1000/152/248/66"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720086.423555"] [ref "v45,38"]
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Ge' with parameter `5' against variable `TX:BLOCKING_INBOUND_ANOMALY_SCORE' (Value: `10' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-949-BLOCKING-EVALUATION.conf"] [line "222"] [id "949110"] [rev ""] [msg "Inbound Anomaly Score Exceeded (Total Score: 10)"] [data ""] [severity "0"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "anomaly-evaluation"] [tag "OWASP_CRS"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720086.423555"] [ref ""]
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=10 detection=10 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720086.423555"] [ref ""]
+
+---CtEHOZMP---I--
+
+---CtEHOZMP---J--
+
+---CtEHOZMP---Z--
+---aVJF5YYH---A--
+[26/Nov/2026:15:13:20 +0800] 179567720060.458301 192.168.1.33 58734 192.168.1.14 80
+---aVJF5YYH---B--
+GET /vulnerabilities/sqli_blind/?id=1&Submit=Submit%29%20AND%204933%3D5358%20AND%20%284975%3D4975 HTTP/1.1
+Host: dvwa.test
+Cookie: [REDACTED]
+User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)
+Accept: */*
+Accept-Encoding: gzip,deflate
+Connection: close
+
+---aVJF5YYH---D--
+
+---aVJF5YYH---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.31.6</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---aVJF5YYH---F--
+HTTP/1.1 403
+Server: nginx/1.31.6
+Date: Thu, 26 Nov 2026 07:13:20 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: close
+
+---aVJF5YYH---H--
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `scanners-user-agents.data' against variable `REQUEST_HEADERS:User-Agent' (Value: `sqlmap/1.10.4#stable (https://sqlmap.org)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-913-SCANNER-DETECTION.conf"] [line "38"] [id "913100"] [rev ""] [msg "Found User-Agent associated with security scanner"] [data "Matched Data: sqlmap found within REQUEST_HEADERS:User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-reputation-scanner"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/SCANNER-DETECTION"] [tag "capec/1000/118/224/541/310"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720060.458301"] [ref "o0,6v200,41"]
+ModSecurity: Warning. detected SQLi using libinjection. [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-942-APPLICATION-ATTACK-SQLI.conf"] [line "46"] [id "942100"] [rev ""] [msg "SQL Injection Attack Detected via libinjection"] [data "Matched Data: n)&(1 found within ARGS:Submit: Submit) AND 4933=5358 AND (4975=4975"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-sqli"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-SQLI"] [tag "capec/1000/152/248/66"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720060.458301"] [ref "v45,36"]
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Ge' with parameter `5' against variable `TX:BLOCKING_INBOUND_ANOMALY_SCORE' (Value: `10' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-949-BLOCKING-EVALUATION.conf"] [line "222"] [id "949110"] [rev ""] [msg "Inbound Anomaly Score Exceeded (Total Score: 10)"] [data ""] [severity "0"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "anomaly-evaluation"] [tag "OWASP_CRS"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720060.458301"] [ref ""]
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=10 detection=10 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720060.458301"] [ref ""]
+
+---aVJF5YYH---I--
+
+---aVJF5YYH---J--
+
+---aVJF5YYH---Z--
+---tlW97bgK---A--
+[26/Nov/2026:15:13:20 +0800] 179567720015.122091 192.168.1.33 58742 192.168.1.14 80
+---tlW97bgK---B--
+GET /vulnerabilities/sqli_blind/?id=1&Submit=Submit%20AND%206839%3D7768 HTTP/1.1
+Host: dvwa.test
+Cookie: [REDACTED]
+User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)
+Accept: */*
+Accept-Encoding: gzip,deflate
+Connection: close
+
+---tlW97bgK---D--
+
+---tlW97bgK---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.31.6</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---tlW97bgK---F--
+HTTP/1.1 403
+Server: nginx/1.31.6
+Date: Thu, 26 Nov 2026 07:13:20 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: close
+
+---tlW97bgK---H--
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `scanners-user-agents.data' against variable `REQUEST_HEADERS:User-Agent' (Value: `sqlmap/1.10.4#stable (https://sqlmap.org)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-913-SCANNER-DETECTION.conf"] [line "38"] [id "913100"] [rev ""] [msg "Found User-Agent associated with security scanner"] [data "Matched Data: sqlmap found within REQUEST_HEADERS:User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-reputation-scanner"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/SCANNER-DETECTION"] [tag "capec/1000/118/224/541/310"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720015.122091"] [ref "o0,6v174,41"]
+ModSecurity: Warning. detected SQLi using libinjection. [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-942-APPLICATION-ATTACK-SQLI.conf"] [line "46"] [id "942100"] [rev ""] [msg "SQL Injection Attack Detected via libinjection"] [data "Matched Data: n&1 found within ARGS:Submit: Submit AND 6839=7768"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-sqli"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-SQLI"] [tag "capec/1000/152/248/66"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720015.122091"] [ref "v45,20"]
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Ge' with parameter `5' against variable `TX:BLOCKING_INBOUND_ANOMALY_SCORE' (Value: `10' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-949-BLOCKING-EVALUATION.conf"] [line "222"] [id "949110"] [rev ""] [msg "Inbound Anomaly Score Exceeded (Total Score: 10)"] [data ""] [severity "0"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "anomaly-evaluation"] [tag "OWASP_CRS"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720015.122091"] [ref ""]
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=10 detection=10 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720015.122091"] [ref ""]
+
+---tlW97bgK---I--
+
+---tlW97bgK---J--
+
+---tlW97bgK---Z--
+---N6cVUCLe---A--
+[26/Nov/2026:15:13:20 +0800] 179567720074.542120 192.168.1.33 58748 192.168.1.14 80
+---N6cVUCLe---B--
+GET /vulnerabilities/sqli_blind/?id=1&Submit=Submit%20AND%205942%3D7593--%20EfVf HTTP/1.1
+Host: dvwa.test
+Cookie: [REDACTED]
+User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)
+Accept: */*
+Accept-Encoding: gzip,deflate
+Connection: close
+
+---N6cVUCLe---D--
+
+---N6cVUCLe---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.31.6</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---N6cVUCLe---F--
+HTTP/1.1 403
+Server: nginx/1.31.6
+Date: Thu, 26 Nov 2026 07:13:20 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: close
+
+---N6cVUCLe---H--
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `scanners-user-agents.data' against variable `REQUEST_HEADERS:User-Agent' (Value: `sqlmap/1.10.4#stable (https://sqlmap.org)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-913-SCANNER-DETECTION.conf"] [line "38"] [id "913100"] [rev ""] [msg "Found User-Agent associated with security scanner"] [data "Matched Data: sqlmap found within REQUEST_HEADERS:User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-reputation-scanner"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/SCANNER-DETECTION"] [tag "capec/1000/118/224/541/310"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720074.542120"] [ref "o0,6v183,41"]
+ModSecurity: Warning. detected SQLi using libinjection. [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-942-APPLICATION-ATTACK-SQLI.conf"] [line "46"] [id "942100"] [rev ""] [msg "SQL Injection Attack Detected via libinjection"] [data "Matched Data: n&1c found within ARGS:Submit: Submit AND 5942=7593-- EfVf"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-sqli"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-SQLI"] [tag "capec/1000/152/248/66"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720074.542120"] [ref "v45,27"]
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Ge' with parameter `5' against variable `TX:BLOCKING_INBOUND_ANOMALY_SCORE' (Value: `10' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-949-BLOCKING-EVALUATION.conf"] [line "222"] [id "949110"] [rev ""] [msg "Inbound Anomaly Score Exceeded (Total Score: 10)"] [data ""] [severity "0"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "anomaly-evaluation"] [tag "OWASP_CRS"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720074.542120"] [ref ""]
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=10 detection=10 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720074.542120"] [ref ""]
+
+---N6cVUCLe---I--
+
+---N6cVUCLe---J--
+
+---N6cVUCLe---Z--
+---5XvS6Irg---A--
+[26/Nov/2026:15:13:20 +0800] 179567720046.621396 192.168.1.33 58758 192.168.1.14 80
+---5XvS6Irg---B--
+GET /vulnerabilities/sqli_blind/?id=1&Submit=%28SELECT%20%28CASE%20WHEN%20%282528%3D7841%29%20THEN%20%27Submit%27%20ELSE%20%28SELECT%207841%20UNION%20SELECT%204001%29%20END%29%29 HTTP/1.1
+Host: dvwa.test
+Cookie: [REDACTED]
+User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)
+Accept: */*
+Accept-Encoding: gzip,deflate
+Connection: close
+
+---5XvS6Irg---D--
+
+---5XvS6Irg---E--
+<html>\x0d\x0a<head><title>403 Forbidden</title></head>\x0d\x0a<body>\x0d\x0a<center><h1>403 Forbidden</h1></center>\x0d\x0a<hr><center>nginx/1.31.6</center>\x0d\x0a</body>\x0d\x0a</html>\x0d\x0a
+
+---5XvS6Irg---F--
+HTTP/1.1 403
+Server: nginx/1.31.6
+Date: Thu, 26 Nov 2026 07:13:20 GMT
+Content-Length: 153
+Content-Type: text/html
+Connection: close
+
+---5XvS6Irg---H--
+ModSecurity: Warning. Matched "Operator `PmFromFile' with parameter `scanners-user-agents.data' against variable `REQUEST_HEADERS:User-Agent' (Value: `sqlmap/1.10.4#stable (https://sqlmap.org)' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-913-SCANNER-DETECTION.conf"] [line "38"] [id "913100"] [rev ""] [msg "Found User-Agent associated with security scanner"] [data "Matched Data: sqlmap found within REQUEST_HEADERS:User-Agent: sqlmap/1.10.4#stable (https://sqlmap.org)"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-reputation-scanner"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/SCANNER-DETECTION"] [tag "capec/1000/118/224/541/310"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720046.621396"] [ref "o0,6v281,41"]
+ModSecurity: Warning. detected SQLi using libinjection. [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-942-APPLICATION-ATTACK-SQLI.conf"] [line "46"] [id "942100"] [rev ""] [msg "SQL Injection Attack Detected via libinjection"] [data "Matched Data: E(Ek( found within ARGS:Submit: (SELECT (CASE WHEN (2528=7841) THEN 'Submit' ELSE (SELECT 7841 UNION SELECT 4001) END))"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-sqli"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-SQLI"] [tag "capec/1000/152/248/66"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720046.621396"] [ref "v45,87"]
+ModSecurity: Warning. Matched "Operator `Rx' with parameter `(?i)[\"'`](?:[\s\x0b]*![\s\x0b]*[\"'<->`]|;?[\s\x0b]*(?:having|select|union\b[\s\x0b]*(?:all|(?:distin|sele)ct))\b[\s\x0b]*[^\s\x0b])|\b(?:(?:(?:c(?:onnection_id|urrent_user)|database|schema|user)[\s\ (306 characters omitted)' against variable `ARGS:Submit' (Value: `(SELECT (CASE WHEN (2528=7841) THEN 'Submit' ELSE (SELECT 7841 UNION SELECT 4001) END))' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-942-APPLICATION-ATTACK-SQLI.conf"] [line "206"] [id "942190"] [rev ""] [msg "Detects SQL code execution and information gathering attempts"] [data "Matched Data: UNION SELECT found within ARGS:Submit: (SELECT (CASE WHEN (2528=7841) THEN 'Submit' ELSE (SELECT 7841 UNION SELECT 4001) END))"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-sqli"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-SQLI"] [tag "capec/1000/152/248/66"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720046.621396"] [ref "o63,12v45,87t:urlDecodeUni,t:removeCommentsChar"]
+ModSecurity: Warning. Matched "Operator `Rx' with parameter `(?i)[\s\x0b\(\)]case[\s\x0b]+when.*?then|\)[\s\x0b]*?like[\s\x0b]*?\(|select.*?having[\s\x0b]*?[^\s\x0b]+[\s\x0b]*?[^\s\x0b0-9A-Z_a-z]|if[\s\x0b]?\([0-9A-Z_a-z]+[\s\x0b]*?[<->~]' against variable `ARGS:Submit' (Value: `(SELECT (CASE WHEN (2528=7841) THEN 'Submit' ELSE (SELECT 7841 UNION SELECT 4001) END))' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-942-APPLICATION-ATTACK-SQLI.conf"] [line "261"] [id "942230"] [rev ""] [msg "Detects conditional SQL injection attempts"] [data "Matched Data: (CASE WHEN (2528=7841) THEN found within ARGS:Submit: (SELECT (CASE WHEN (2528=7841) THEN 'Submit' ELSE (SELECT 7841 UNION SELECT 4001) END))"] [severity "2"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "application-multi"] [tag "language-multi"] [tag "platform-multi"] [tag "attack-sqli"] [tag "paranoia-level/1"] [tag "OWASP_CRS"] [tag "OWASP_CRS/ATTACK-SQLI"] [tag "capec/1000/152/248/66"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720046.621396"] [ref "o8,27v45,87t:urlDecodeUni"]
+ModSecurity: Access denied with code 403 (phase 2). Matched "Operator `Ge' with parameter `5' against variable `TX:BLOCKING_INBOUND_ANOMALY_SCORE' (Value: `20' ) [file "/etc/nginx/modsec/coreruleset/rules/REQUEST-949-BLOCKING-EVALUATION.conf"] [line "222"] [id "949110"] [rev ""] [msg "Inbound Anomaly Score Exceeded (Total Score: 20)"] [data ""] [severity "0"] [ver "OWASP_CRS/4.30.0"] [maturity "0"] [accuracy "0"] [tag "anomaly-evaluation"] [tag "OWASP_CRS"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720046.621396"] [ref ""]
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=20 detection=20 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/vulnerabilities/sqli_blind/"] [unique_id "179567720046.621396"] [ref ""]
+
+---5XvS6Irg---I--
+
+---5XvS6Irg---J--
+
+---5XvS6Irg---Z--

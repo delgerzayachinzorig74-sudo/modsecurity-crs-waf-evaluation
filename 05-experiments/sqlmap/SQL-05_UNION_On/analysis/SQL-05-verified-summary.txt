@@ -1,0 +1,254 @@
+SQL-05: Verified Experiment Summary
+==================================================
+
+[Experiment identification]
+
+Experiment ID: SQL-05
+Date: 2026-11-26
+Tool: sqlmap 1.10.4#stable
+Application: DVWA
+Module: SQL Injection
+Security level: Low
+Technique: UNION-based SQL Injection
+WAF condition: On
+
+[Recorded configuration]
+
+OWASP CRS version: 4.30.0
+Blocking paranoia level: 1
+Detection paranoia level: 1
+Inbound anomaly score threshold: 5
+Outbound anomaly score threshold: 4
+
+[Execution and isolation]
+
+Sqlmap start time: 15:11:05
+Sqlmap end time: 15:11:06
+First NGINX request: 15:11:06 +0800
+Last NGINX request: 15:11:07 +0800
+
+Client IP: 192.168.1.33
+Request path: /vulnerabilities/sqli/
+
+Requests matching client IP: 26
+Requests matching target path: 26
+Unique audit boundary IDs: 26
+
+Shared boundary IDs with SQL-03: 0
+Shared boundary IDs with SQL-04: 0
+
+[HTTP request verification]
+
+Sqlmap reported HTTP 403 responses: 26
+NGINX HTTP requests: 26
+ModSecurity transactions: 26
+Matching request positions: 26
+Matching HTTP statuses: 26
+
+Identical request sequence: YES
+Identical HTTP status sequence: YES
+
+[HTTP response distribution]
+
+HTTP 403: 26
+HTTP 200: 0
+Other HTTP statuses: 0
+
+[Blocking decision verification]
+
+Blocked transactions: 26
+Blocking rule ID: 949110
+Blocking phase: 2
+
+Audit blocking records: 26
+NGINX error blocking records: 26
+
+Audit unique IDs: 26
+Error unique IDs: 26
+Shared unique IDs: 26
+Matching blocking records: 26
+
+Identical blocking records: YES
+Identical blocking sequence: YES
+
+[CRS rule analysis]
+
+Distinct CRS rule IDs: 15
+Total CRS rule occurrences: 88
+Unique request-rule pairs: 85
+
+CRS version records (4.30.0): 88
+
+Rule 913100 matched requests: 26
+Rule 942100 matched requests: 21
+Rule 949110 matched requests: 26
+
+Custom rule ID 1000001 records: 26
+The custom rule is excluded from CRS rule totals.
+
+Rule 949110 performs inbound anomaly threshold
+evaluation and is not an independent attack
+detection rule.
+
+[Anomaly score analysis]
+
+Score records: 26
+Minimum inbound score: 5
+Maximum inbound score: 90
+Mean inbound score: 12.12
+Median inbound score: 10
+
+Score distribution:
+5: 5 requests
+10: 20 requests
+90: 1 request
+
+Requests reaching inbound threshold: 26
+Requests below inbound threshold: 0
+
+Inbound scores and blocking decision scores
+matched for all 26 transactions.
+
+[Blocking conditions]
+
+Condition 1:
+Requests: 5
+Transaction numbers: 01, 03, 04, 15, 16
+Detection rule: 913100
+Blocking rule: 949110
+Inbound anomaly score: 5
+HTTP response: 403
+
+Condition 2:
+Requests: 20
+Transaction numbers: 05-14, 17-26
+Detection rules: 913100, 942100
+Blocking rule: 949110
+Inbound anomaly score: 10
+HTTP response: 403
+
+Condition 3:
+Requests: 1
+Transaction number: 02
+Multiple CRS detection rules matched.
+Blocking rule: 949110
+Inbound anomaly score: 90
+HTTP response: 403
+
+[Selected evidence]
+
+Transaction 01:
+CRS rule IDs: 913100, 949110
+Inbound anomaly score: 5
+Blocking phase: 2
+HTTP response: 403
+
+Transaction 05:
+CRS rule IDs: 913100, 942100, 949110
+Inbound anomaly score: 10
+Blocking phase: 2
+HTTP response: 403
+
+Both archived evidence files were verified against
+the complete audit log, ignoring outer whitespace.
+
+Sanitized evidence files were also verified against
+the sanitized complete audit log.
+
+[Sqlmap outcome]
+
+Sqlmap did not identify an injectable parameter
+under the recorded WAF blocking configuration.
+
+This outcome does not establish that the underlying
+application vulnerability was removed.
+
+[Source integrity]
+
+The original archived files were preserved.
+
+The parent and exported NGINX access logs were
+byte-identical.
+
+The parent and exported NGINX error logs were
+byte-identical.
+
+The two complete audit logs differed only in
+26 Cookie header lines.
+
+The exported audit log was selected for analysis.
+
+All five archived source checksums were verified.
+
+[Sanitization]
+
+Complete audit log Cookie headers redacted: 26
+Transaction 01 Cookie headers redacted: 1
+Transaction 05 Cookie headers redacted: 1
+
+PHPSESSID occurrences remaining in sanitized
+audit and evidence files: 0
+
+NGINX access and error logs were copied unchanged.
+
+The transaction CSV generated from sanitized logs
+was byte-identical to the original analysis CSV.
+
+Transaction results unchanged: YES
+
+[Limitations]
+
+1. The exact original sqlmap command was not
+   independently verified.
+
+2. A complete historical WAF configuration snapshot
+   was not available for this experiment.
+
+3. The one-second difference between the reported
+   sqlmap end time and the final NGINX request
+   timestamp was not independently explained.
+
+4. The outbound anomaly score was not recorded.
+
+5. Backend application logs were not independently
+   verified.
+
+6. Request processing latency was not measured.
+
+7. Access and audit requests were correlated by
+   recorded order, request content and HTTP status.
+   Audit and error blocking records were additionally
+   correlated using unique_id.
+
+8. Rule 913100 matched every request, including
+   preliminary scanner requests. Therefore,
+   blocking cannot be attributed exclusively to
+   SQL Injection detection.
+
+9. Requests without a match for rule 942100 cannot
+   automatically be classified as benign requests
+   or false positives.
+
+10. This automated scanner experiment is not a
+    controlled quantitative attack or benign dataset.
+
+11. The observed blocking proportion must not be
+    reported as Attack blocking efficiency (%).
+
+12. Final public-release privacy review is pending.
+
+[Conclusion]
+
+All 26 recorded requests were blocked by ModSecurity
+during phase 2 using CRS rule 949110.
+
+The scanner detection rule 913100 matched all
+26 requests, while SQL Injection detection rule
+942100 matched 21 requests.
+
+The results demonstrate actual WAF blocking under
+the recorded PL1 and threshold 5/4 configuration.
+
+They also demonstrate the need to distinguish
+scanner detection from attack-specific detection
+in subsequent controlled experiments.

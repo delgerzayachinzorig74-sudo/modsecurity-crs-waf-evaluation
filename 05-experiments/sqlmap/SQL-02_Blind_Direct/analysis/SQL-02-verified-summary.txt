@@ -1,0 +1,38 @@
+Experiment ID: SQL-02
+Experiment date: 2026-11-26
+Start time: 14:56:59
+End time: 14:57:01
+
+VERIFIED TOOL RESULTS
+
+Tool: sqlmap 1.10.4#stable
+Vulnerability identified: Yes
+Injection type: Boolean-based Blind
+HTTP method: GET
+Parameter: id
+Response comparison string: exists
+Reported identification requests: 40
+Reported HTTP 404 responses: 6
+DBMS: MySQL (MariaDB fork)
+Web server: Apache 2.4.69
+PHP version: 8.5.12
+Server OS: Linux Debian
+
+EVIDENCE
+
+tool-output/SQL-02-blind-output.txt
+
+LIMITATIONS
+
+Original metadata is unavailable.
+Metadata was reconstructed after the experiment.
+The exact execution command is not verified.
+The complete target URL is not verified.
+Total HTTP traffic is not independently verified.
+Per-request HTTP status codes are not verified.
+The cause of the six HTTP 404 responses is unknown.
+Request processing latency was not measured.
+
+The shared sqlmap output directory contains
+information from SQL-01 and SQL-02.
+Shared files are excluded from this experiment package.

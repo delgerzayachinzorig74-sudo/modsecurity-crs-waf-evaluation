@@ -1,0 +1,107 @@
+SQL-03: Verified Experiment Summary
+====================================
+
+Experiment: UNION-based SQL Injection
+WAF condition: DetectionOnly
+CRS version: 4.30.0
+Paranoia level: 1
+Inbound threshold: 5
+Outbound threshold: 4
+
+Vulnerability identification
+----------------------------
+UNION-based SQL Injection: Identified
+Injectable parameter: id
+Number of query columns: 2
+DBMS: MySQL
+
+HTTP request verification
+-------------------------
+Requests reported by sqlmap: 25
+NGINX access log requests: 35
+ModSecurity audit transactions: 35
+Matching request positions: 35
+Identical request sequence: YES
+Matching HTTP statuses: 35
+HTTP 200 responses: 35
+
+Rule analysis
+-------------
+Distinct CRS rule IDs: 18
+CRS rule ID occurrences: 183
+Unique transaction-rule pairs: 180
+
+Transactions matching rule 913100: 35
+Transactions matching rule 942100: 32
+Transactions matching rule 949110: 35
+Transactions containing custom rule 1000001: 35
+
+Inbound anomaly score analysis
+------------------------------
+Score records: 35
+Minimum: 5
+Maximum: 90
+Mean: 21.29
+Median: 25
+
+Score distribution:
+5: 3 requests
+10: 14 requests
+25: 2 requests
+30: 15 requests
+90: 1 request
+
+Requests reaching or exceeding threshold: 35
+Observed HTTP 403 responses: 0
+
+Transaction 19
+--------------
+Matched CRS rules:
+913100, 942100, 942151, 942190, 942360, 949110
+
+Custom monitoring rule: 1000001
+Inbound anomaly score: 25
+Inbound threshold: 5
+HTTP status: 200
+Evidence content match: YES
+
+Data integrity
+--------------
+Original metadata comparison: OK
+Original tool output comparison: OK
+Source log SHA-256 verification: OK
+NGINX access log comparison: OK
+Cookie headers redacted from audit log: 35
+Cookie headers redacted from evidence file: 1
+Remaining PHPSESSID references: 0
+Transaction results unchanged after redaction: YES
+
+Limitations
+-----------
+The reason for the difference between the sqlmap
+reported request count and the server-side count
+has not been independently verified.
+
+Not all requests are attack requests.
+The request sequence includes scanner checks
+and vulnerability identification probes.
+
+Rule 913100 matched all 35 transactions.
+Scanner identification therefore affects
+the recorded anomaly scores.
+
+DetectionOnly results do not establish actual
+attack blocking efficiency.
+
+This experiment is not a controlled dataset for
+false positive identification rate or request
+processing latency overhead.
+
+The original historical configuration snapshot
+and exact execution command have not been verified.
+
+Request correlation is based on matching request
+lines, response statuses and recorded sequence.
+
+The outbound anomaly score was not included in
+the recorded WAF_SCORE_TEST fields.

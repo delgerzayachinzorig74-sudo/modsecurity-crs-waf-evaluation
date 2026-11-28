@@ -1,0 +1,6 @@
+experiment_id,total_requests,unique_crs_rule_ids,crs_rule_occurrences,unique_request_rule_pairs,additional_occurrences,custom_rule_occurrences
+SQL-03,35,18,183,180,3,35
+SQL-04,52,18,182,179,3,52
+SQL-05,26,15,88,85,3,26
+SQL-06,21,16,74,71,3,21
+ALL,134,19,527,515,12,134

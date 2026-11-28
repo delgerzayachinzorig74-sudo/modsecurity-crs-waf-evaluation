@@ -1,0 +1,8 @@
+scope,group_id,attack_type,waf_mode,total_requests,minimum_score,maximum_score,score_sum,mean_score,median_score,population_stddev,unique_score_values
+experiment,SQL-03,UNION-based,DetectionOnly,35,5,90,745,21.29,25.00,15.55,5
+experiment,SQL-04,Boolean-based blind,DetectionOnly,52,5,90,655,12.60,10.00,11.54,6
+experiment,SQL-05,UNION-based,On,26,5,90,315,12.12,10.00,15.70,3
+experiment,SQL-06,Boolean-based blind,On,21,5,90,270,12.86,10.00,17.77,4
+waf_mode,DetectionOnly,Combined,DetectionOnly,87,5,90,1400,16.09,10.00,13.97,7
+waf_mode,On,Combined,On,47,5,90,585,12.45,10.00,16.66,4
+combined,ALL,Combined,Combined,134,5,90,1985,14.81,10.00,15.07,7

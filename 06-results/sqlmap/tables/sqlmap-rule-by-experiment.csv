@@ -1,0 +1,68 @@
+experiment_id,attack_type,waf_mode,rule_id,rule_group,total_requests,rule_occurrences,matched_requests,matched_requests_pct,additional_occurrences
+SQL-03,UNION-based,DetectionOnly,913100,913,35,35,35,100.00,0
+SQL-03,UNION-based,DetectionOnly,930100,930,35,1,1,2.86,0
+SQL-03,UNION-based,DetectionOnly,930110,930,35,4,1,2.86,3
+SQL-03,UNION-based,DetectionOnly,930120,930,35,1,1,2.86,0
+SQL-03,UNION-based,DetectionOnly,932160,932,35,1,1,2.86,0
+SQL-03,UNION-based,DetectionOnly,932235,932,35,1,1,2.86,0
+SQL-03,UNION-based,DetectionOnly,941100,941,35,1,1,2.86,0
+SQL-03,UNION-based,DetectionOnly,941110,941,35,1,1,2.86,0
+SQL-03,UNION-based,DetectionOnly,941160,941,35,1,1,2.86,0
+SQL-03,UNION-based,DetectionOnly,941390,941,35,1,1,2.86,0
+SQL-03,UNION-based,DetectionOnly,942100,942,35,32,32,91.43,0
+SQL-03,UNION-based,DetectionOnly,942140,942,35,1,1,2.86,0
+SQL-03,UNION-based,DetectionOnly,942151,942,35,17,17,48.57,0
+SQL-03,UNION-based,DetectionOnly,942190,942,35,18,18,51.43,0
+SQL-03,UNION-based,DetectionOnly,942230,942,35,14,14,40.00,0
+SQL-03,UNION-based,DetectionOnly,942270,942,35,2,2,5.71,0
+SQL-03,UNION-based,DetectionOnly,942360,942,35,17,17,48.57,0
+SQL-03,UNION-based,DetectionOnly,949110,949,35,35,35,100.00,0
+SQL-04,Boolean-based blind,DetectionOnly,913100,913,52,52,52,100.00,0
+SQL-04,Boolean-based blind,DetectionOnly,930100,930,52,1,1,1.92,0
+SQL-04,Boolean-based blind,DetectionOnly,930110,930,52,4,1,1.92,3
+SQL-04,Boolean-based blind,DetectionOnly,930120,930,52,1,1,1.92,0
+SQL-04,Boolean-based blind,DetectionOnly,932160,932,52,1,1,1.92,0
+SQL-04,Boolean-based blind,DetectionOnly,932235,932,52,1,1,1.92,0
+SQL-04,Boolean-based blind,DetectionOnly,933160,933,52,2,2,3.85,0
+SQL-04,Boolean-based blind,DetectionOnly,941100,941,52,1,1,1.92,0
+SQL-04,Boolean-based blind,DetectionOnly,941110,941,52,1,1,1.92,0
+SQL-04,Boolean-based blind,DetectionOnly,941160,941,52,1,1,1.92,0
+SQL-04,Boolean-based blind,DetectionOnly,941390,941,52,1,1,1.92,0
+SQL-04,Boolean-based blind,DetectionOnly,942100,942,52,46,46,88.46,0
+SQL-04,Boolean-based blind,DetectionOnly,942140,942,52,4,4,7.69,0
+SQL-04,Boolean-based blind,DetectionOnly,942151,942,52,8,8,15.38,0
+SQL-04,Boolean-based blind,DetectionOnly,942190,942,52,4,4,7.69,0
+SQL-04,Boolean-based blind,DetectionOnly,942270,942,52,1,1,1.92,0
+SQL-04,Boolean-based blind,DetectionOnly,942360,942,52,1,1,1.92,0
+SQL-04,Boolean-based blind,DetectionOnly,949110,949,52,52,52,100.00,0
+SQL-05,UNION-based,On,913100,913,26,26,26,100.00,0
+SQL-05,UNION-based,On,930100,930,26,1,1,3.85,0
+SQL-05,UNION-based,On,930110,930,26,4,1,3.85,3
+SQL-05,UNION-based,On,930120,930,26,1,1,3.85,0
+SQL-05,UNION-based,On,932160,932,26,1,1,3.85,0
+SQL-05,UNION-based,On,932235,932,26,1,1,3.85,0
+SQL-05,UNION-based,On,941100,941,26,1,1,3.85,0
+SQL-05,UNION-based,On,941110,941,26,1,1,3.85,0
+SQL-05,UNION-based,On,941160,941,26,1,1,3.85,0
+SQL-05,UNION-based,On,941390,941,26,1,1,3.85,0
+SQL-05,UNION-based,On,942100,942,26,21,21,80.77,0
+SQL-05,UNION-based,On,942140,942,26,1,1,3.85,0
+SQL-05,UNION-based,On,942190,942,26,1,1,3.85,0
+SQL-05,UNION-based,On,942270,942,26,1,1,3.85,0
+SQL-05,UNION-based,On,949110,949,26,26,26,100.00,0
+SQL-06,Boolean-based blind,On,913100,913,21,21,21,100.00,0
+SQL-06,Boolean-based blind,On,930100,930,21,1,1,4.76,0
+SQL-06,Boolean-based blind,On,930110,930,21,4,1,4.76,3
+SQL-06,Boolean-based blind,On,930120,930,21,1,1,4.76,0
+SQL-06,Boolean-based blind,On,932160,932,21,1,1,4.76,0
+SQL-06,Boolean-based blind,On,932235,932,21,1,1,4.76,0
+SQL-06,Boolean-based blind,On,941100,941,21,1,1,4.76,0
+SQL-06,Boolean-based blind,On,941110,941,21,1,1,4.76,0
+SQL-06,Boolean-based blind,On,941160,941,21,1,1,4.76,0
+SQL-06,Boolean-based blind,On,941390,941,21,1,1,4.76,0
+SQL-06,Boolean-based blind,On,942100,942,21,13,13,61.90,0
+SQL-06,Boolean-based blind,On,942140,942,21,1,1,4.76,0
+SQL-06,Boolean-based blind,On,942190,942,21,3,3,14.29,0
+SQL-06,Boolean-based blind,On,942230,942,21,2,2,9.52,0
+SQL-06,Boolean-based blind,On,942270,942,21,1,1,4.76,0
+SQL-06,Boolean-based blind,On,949110,949,21,21,21,100.00,0

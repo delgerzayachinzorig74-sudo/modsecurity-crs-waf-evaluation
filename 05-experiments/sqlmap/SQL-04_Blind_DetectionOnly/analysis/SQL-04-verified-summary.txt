@@ -1,0 +1,156 @@
+SQL-04: Verified Experiment Summary
+==================================
+
+[Experiment identification]
+Experiment ID: SQL-04
+Date: 2026-11-26
+Technique: Boolean-based Blind SQL Injection
+Application: DVWA
+Security level: Low
+WAF mode: DetectionOnly
+OWASP CRS version: 4.30.0
+Blocking paranoia level: 1
+Detection paranoia level: 1
+Inbound threshold: 5
+Outbound threshold: 4
+
+[Tool results]
+Vulnerability identified: YES
+Injectable parameter: id (GET)
+Technique: Boolean-based blind
+DBMS identified by sqlmap: MySQL
+HTTP requests reported by sqlmap: 40
+
+[HTTP request verification]
+NGINX HTTP requests: 52
+ModSecurity transactions: 52
+Matching request positions: 52
+Matching HTTP statuses: 52
+Identical request sequence: YES
+Unique audit boundary IDs: 52
+Client IP: 192.168.1.33
+Requests from the client IP: 52
+Target path: /vulnerabilities/sqli_blind/
+Requests matching target path: 52
+
+First recorded request: 15:05:27 +0800
+Last recorded request: 15:05:30 +0800
+
+Shared audit boundary IDs with SQL-03: 0
+
+[HTTP response distribution]
+HTTP 200: 46
+HTTP 404: 6
+HTTP 403: 0
+
+HTTP 404 request numbers:
+04, 15, 17, 38, 40, 41
+
+Recorded Access denied messages: 0
+
+[CRS rule verification]
+Distinct CRS rule IDs: 18
+Total CRS rule occurrences: 182
+Unique request-rule pairs: 179
+
+Rule 913100 matched requests: 52
+Rule 942100 matched requests: 46
+Rule 949110 matched requests: 52
+Custom rule 1000001 records: 52
+
+[Inbound anomaly score]
+Score records: 52
+Minimum: 5
+Maximum: 90
+Mean: 12.60
+Median: 10
+Threshold reached: 52
+Threshold not reached: 0
+
+Score distribution:
+5: 6
+10: 33
+15: 8
+20: 3
+25: 1
+90: 1
+
+[Selected transaction evidence]
+Transaction 01:
+Baseline request, score 5, HTTP 200.
+
+Transaction 04:
+Numeric identifier request, score 5, HTTP 404.
+
+Transaction 39:
+True Boolean condition, score 10, HTTP 200.
+
+Transaction 40:
+False Boolean condition, score 10, HTTP 404.
+
+Transaction 41:
+False Boolean condition, score 10, HTTP 404.
+
+Transaction 42:
+True Boolean condition, score 10, HTTP 200.
+
+Transactions 39-42 matched the same CRS rules:
+913100, 942100, 949110.
+
+[Response content observations]
+All six HTTP 404 recorded response bodies
+contained the word MISSING.
+
+The word exists was not found in the recorded
+response bodies.
+
+[Source integrity]
+Original exported audit log checksum: VERIFIED
+Original exported access log checksum: VERIFIED
+Metadata copy: IDENTICAL
+Tool output copy: IDENTICAL
+Access log copy: IDENTICAL
+
+[Sanitization verification]
+Original audit log size: 325899 bytes
+Sanitized audit log size: 324755 bytes
+Cookie headers redacted: 52
+Remaining PHPSESSID occurrences: 0
+Transaction CSV after sanitization: IDENTICAL
+
+[Limitations]
+1. Sqlmap reported 40 identification requests,
+   while the server logs contained 52 requests.
+   The reason for the difference was not verified.
+
+2. Request correlation was based on matching
+   request order, request lines and HTTP statuses.
+
+3. The exact original execution command was
+   not verified.
+
+4. A historical configuration snapshot was
+   not available.
+
+5. The outbound anomaly score was not recorded
+   by the custom score logging rule.
+
+6. HTTP 404 responses are not classified as
+   WAF-blocked requests. Their exact backend
+   generation mechanism was not independently
+   verified.
+
+7. Reaching the anomaly score threshold in
+   DetectionOnly mode does not establish that
+   a request was blocked.
+
+8. Scanner identification and attack detection
+   rule matches must be distinguished.
+
+9. This experiment is an automated vulnerability
+   identification and WAF rule analysis experiment.
+   It is not part of the controlled quantitative
+   WAF performance dataset.
+
+10. A comprehensive public-release privacy
+    review remains pending.

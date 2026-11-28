@@ -1,0 +1,135 @@
+SQLMAP: INTEGRITY VERIFICATION
+============================================================
+Verification date: 2026-11-28T16:35:34.184075+08:00
+
+============================================================
+Experiment: SQL-01_UNION_Direct
+============================================================
+README.md: OK
+SQL-01-metadata.txt: OK
+tool-output/SQL-01-union-output.txt: OK
+analysis/SQL-01-verified-summary.txt: OK
+evidence/SQL-01-checksums.sha256: OK
+
+Total files: 6
+Checksum entries: 5
+Verified files: 5
+Verification: PASSED
+
+============================================================
+Experiment: SQL-02_Blind_Direct
+============================================================
+README.md: OK
+SQL-02-metadata-reconstructed.txt: OK
+tool-output/SQL-02-blind-output.txt: OK
+analysis/SQL-02-verified-summary.txt: OK
+evidence/SQL-02-source-checksum.sha256: OK
+
+Total files: 6
+Checksum entries: 5
+Verified files: 5
+Verification: PASSED
+
+============================================================
+Experiment: SQL-03_UNION_DetectionOnly
+============================================================
+./analysis/parse_transactions.py: OK
+./analysis/SQL-03-transactions.csv: OK
+./analysis/SQL-03-verified-summary.txt: OK
+./configuration/SQL-03-configuration.txt: OK
+./evidence/SQL-03-source-checksums.sha256: OK
+./evidence/SQL-03-transaction-19-sanitized.txt: OK
+./logs/SQL-03-modsec-audit-sanitized.log: OK
+./logs/SQL-03-nginx-access-full.log: OK
+./README.md: OK
+./SQL-03-metadata.txt: OK
+./tool-output/SQL-03-union-output.txt: OK
+
+Total files: 12
+Checksum entries: 11
+Verified files: 11
+Verification: PASSED
+
+============================================================
+Experiment: SQL-04_Blind_DetectionOnly
+============================================================
+./analysis/parse_transactions.py: OK
+./analysis/SQL-04-transactions.csv: OK
+./analysis/SQL-04-verified-summary.txt: OK
+./configuration/SQL-04-configuration.txt: OK
+./evidence/SQL-04-source-checksums.sha256: OK
+./evidence/SQL-04-transaction-01-sanitized.txt: OK
+./evidence/SQL-04-transaction-04-sanitized.txt: OK
+./evidence/SQL-04-transaction-39-sanitized.txt: OK
+./evidence/SQL-04-transaction-40-sanitized.txt: OK
+./evidence/SQL-04-transaction-41-sanitized.txt: OK
+./evidence/SQL-04-transaction-42-sanitized.txt: OK
+./logs/SQL-04-modsec-audit-sanitized.log: OK
+./logs/SQL-04-nginx-access-full.log: OK
+./README.md: OK
+./SQL-04-metadata.txt: OK
+./tool-output/SQL-04-blind-output.txt: OK
+
+Total files: 17
+Checksum entries: 16
+Verified files: 16
+Verification: PASSED
+
+============================================================
+Experiment: SQL-05_UNION_On
+============================================================
+./analysis/parse_transactions.py: OK
+./analysis/SQL-05-transactions.csv: OK
+./analysis/SQL-05-verified-summary.txt: OK
+./configuration/SQL-05-configuration.txt: OK
+./evidence/SQL-05-source-checksums.sha256: OK
+./evidence/SQL-05-transaction-01-sanitized.txt: OK
+./evidence/SQL-05-transaction-05-sanitized.txt: OK
+./logs/SQL-05-modsec-audit-sanitized.log: OK
+./logs/SQL-05-nginx-access-full.log: OK
+./logs/SQL-05-nginx-error-full.log: OK
+./README.md: OK
+./SQL-05-metadata.txt: OK
+./tool-output/SQL-05-union-output.txt: OK
+
+Total files: 14
+Checksum entries: 13
+Verified files: 13
+Verification: PASSED
+
+============================================================
+Experiment: SQL-06_Blind_On
+============================================================
+./analysis/parse_transactions.py: OK
+./analysis/SQL-06-transactions.csv: OK
+./analysis/SQL-06-verified-summary.txt: OK
+./configuration/SQL-06-configuration.txt: OK
+./evidence/SQL-06-source-checksums.sha256: OK
+./evidence/SQL-06-transaction-01-sanitized.txt: OK
+./evidence/SQL-06-transaction-02-sanitized.txt: OK
+./evidence/SQL-06-transaction-07-sanitized.txt: OK
+./evidence/SQL-06-transaction-12-sanitized.txt: OK
+./logs/SQL-06-modsec-audit-sanitized.log: OK
+./logs/SQL-06-nginx-access-full.log: OK
+./logs/SQL-06-nginx-error-full.log: OK
+./README.md: OK
+./SQL-06-metadata.txt: OK
+./tool-output/SQL-06-blind-output.txt: OK
+
+Total files: 16
+Checksum entries: 15
+Verified files: 15
+Verification: PASSED
+
+============================================================
+FINAL VERIFICATION SUMMARY
+============================================================
+Experiment directories: 6
+Total files: 71
+Checksum entries: 65
+Verified files: 65
+Verification failures: 0
+Overall verification: PASSED
+
+Scope: File integrity verification.
+Public-release privacy review: Pending.

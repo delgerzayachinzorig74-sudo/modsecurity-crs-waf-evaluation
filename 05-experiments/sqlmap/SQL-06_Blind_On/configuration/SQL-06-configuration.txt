@@ -1,0 +1,46 @@
+Experiment ID: SQL-06
+Experiment date: 2026-11-26
+Application: DVWA
+Module: SQL Injection (Blind)
+Security level: Low
+Technique: Boolean-based blind SQL Injection
+
+WAF Configuration
+-----------------
+ModSecurity engine mode: On
+OWASP CRS version: 4.30.0
+Blocking paranoia level: 1
+Detection paranoia level: 1
+Inbound anomaly score threshold: 5
+Outbound anomaly score threshold: 4
+
+Observed Blocking Behavior
+--------------------------
+Blocking rule ID: 949110
+Blocking phase: 2
+HTTP response status: 403 Forbidden
+
+Verification
+------------
+Configuration records verified: 21/21
+CRS version records verified: 74
+Blocking decisions verified: 21/21
+
+Evidence Sources
+----------------
+SQL-06-metadata.txt
+logs/SQL-06-modsec-audit-sanitized.log
+logs/SQL-06-nginx-access-full.log
+logs/SQL-06-nginx-error-full.log
+analysis/SQL-06-transactions.csv
+
+Limitations
+-----------
+This file documents the recorded and verified
+experiment configuration.
+
+It is not an original historical configuration
+file snapshot.
+
+The outbound threshold was recorded, but outbound
+anomaly scores were not independently verified.

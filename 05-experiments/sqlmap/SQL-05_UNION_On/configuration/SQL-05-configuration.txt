@@ -1,0 +1,45 @@
+Experiment ID: SQL-05
+Experiment date: 2026-11-26
+
+[Application]
+Application: DVWA
+Module: SQL Injection
+Security level: Low
+Technique: UNION-based SQL Injection
+
+[WAF configuration]
+WAF engine: ModSecurity v3
+Rule engine mode: On
+OWASP CRS version: 4.30.0
+Blocking paranoia level: 1
+Detection paranoia level: 1
+Inbound anomaly score threshold: 5
+Outbound anomaly score threshold: 4
+
+[Blocking configuration verification]
+Blocking rule ID: 949110
+Blocking phase: 2
+Blocking response status: HTTP 403 Forbidden
+
+[Evidence]
+Original experiment metadata
+ModSecurity audit log
+NGINX access log
+NGINX error log
+WAF_SCORE_TEST records (custom rule ID 1000001)
+
+[Verification]
+Configuration values were consistent across all
+26 recorded transactions.
+
+All 26 transactions reached the inbound threshold.
+All 26 transactions were blocked by rule 949110
+during phase 2.
+
+[Limitation]
+This document records verified experiment settings.
+It is not an original historical configuration
+snapshot captured at the time of execution.
+
+The outbound threshold was recorded, but the
+outbound anomaly score was not recorded.

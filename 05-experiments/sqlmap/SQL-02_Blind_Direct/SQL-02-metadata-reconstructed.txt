@@ -1,0 +1,29 @@
+Experiment ID: SQL-02
+Metadata status: Reconstructed
+Reconstruction date: 2026-11-28T14:18:25+08:00
+Experiment date: 2026-11-26
+Start time: 14:56:59
+End time: 14:57:01
+
+Tool: sqlmap 1.10.4#stable
+Target IP: 192.168.1.10
+Target port: Not independently verified
+Application: DVWA (experiment context)
+Module: SQL Injection (Blind) (experiment context)
+Security level: Not independently verified
+Technique: Boolean-based Blind
+HTTP method: GET
+Parameter: id
+Response comparison string: exists
+WAF condition: Direct (experiment context)
+Objective: Vulnerability identification
+
+Source:
+SQL-02-blind-output.txt
+
+Original metadata: Unavailable
+Exact execution command: Not verified
+
+Note:
+This metadata was reconstructed after the experiment.
+It is not an original experiment-time record.

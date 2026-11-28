@@ -1,0 +1,10 @@
+Experiment ID: SQL-05
+Date: 2026-11-26T15:11:04+08:00
+Tool: sqlmap 1.10.4#stable
+Target: http://192.168.1.14/vulnerabilities/sqli/?id=1&Submit=Submit (Host: dvwa.test)
+Application: DVWA
+Module: SQL Injection
+Security level: Low
+Technique: UNION-based
+WAF condition: On (PL1, Inbound threshold: 5, Outbound threshold: 4)
+Objective: Actual blocking verification on UNION-based SQLi

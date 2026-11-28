@@ -1,0 +1,5 @@
+experiment_id,attack_type,waf_mode,total_requests,http_200,http_403,http_404,other_http_status,http_200_pct,http_403_pct,http_404_pct,other_http_status_pct,verified_blocking_decisions
+SQL-03,UNION-based,DetectionOnly,35,35,0,0,0,100.00,0.00,0.00,0.00,0
+SQL-04,Boolean-based blind,DetectionOnly,52,46,0,6,0,88.46,0.00,11.54,0.00,0
+SQL-05,UNION-based,On,26,0,26,0,0,0.00,100.00,0.00,0.00,26
+SQL-06,Boolean-based blind,On,21,0,21,0,0,0.00,100.00,0.00,0.00,21

@@ -1,0 +1,8 @@
+rule_group,rule_group_name,total_requests,unique_rule_ids,rule_occurrences,unique_request_rule_pairs,matched_requests,matched_requests_pct
+913,Scanner Detection,134,1,134,134,134,100.00
+930,Application Attack LFI,134,3,24,12,4,2.99
+932,Application Attack RCE,134,2,8,8,4,2.99
+933,Application Attack PHP,134,1,2,2,2,1.49
+941,Application Attack XSS,134,4,16,16,4,2.99
+942,Application Attack SQLi,134,7,209,209,112,83.58
+949,Inbound Blocking Evaluation,134,1,134,134,134,100.00

@@ -1,0 +1,16 @@
+e2f1d51be96f03504eee11cf7ac28ddf951d7237dc1b61be865ea8be51309c4d  ./analysis/parse_transactions.py
+45682f4f86d9326b3853c9e50ef790e77c816f0aad33f7e24cf818f42d0d186e  ./analysis/SQL-04-transactions.csv
+2dd65d5df00ffda91b2ee0c2df360f0423ec9f6c925c13858e59c77a59cc13ef  ./analysis/SQL-04-verified-summary.txt
+3abd75105dbf0464ed949f3209d493b54817d7f4acd848bb7da32a534171ab7c  ./configuration/SQL-04-configuration.txt
+9f1f97498aae3174dfa011fcbfe9e111f9bb26bbd39b047b1834f7727a02c6f6  ./evidence/SQL-04-source-checksums.sha256
+bc6c4c968431b7a4182d09d80bb3847396e0b68cf1dc15c3331eb67bd0fd38a5  ./evidence/SQL-04-transaction-01-sanitized.txt
+2d9328d67b799e65972d203e0dee899b7a80ecd8bbc0fd1acfe774f96a9ff806  ./evidence/SQL-04-transaction-04-sanitized.txt
+bc2177722ec9f858907d5b87e33dd6eb7e3b244f696028567523885e175e4030  ./evidence/SQL-04-transaction-39-sanitized.txt
+978ddbfe8f792ca52f43939e6d46eb5d479657b2c91e4595822f9f6eff815bdf  ./evidence/SQL-04-transaction-40-sanitized.txt
+e4a1a3bbf67fd7d0398f6daa027545ee6cd37fa42facbcbbd2238694553a87cd  ./evidence/SQL-04-transaction-41-sanitized.txt
+5be127ae8dff285258382c56a4966b931f214e33dfc8aedb20967455bde35b0e  ./evidence/SQL-04-transaction-42-sanitized.txt
+3f5803476bad0027aa80908fef77e6d2b09270e0ef0b49f1723c3bc1274d8c75  ./logs/SQL-04-modsec-audit-sanitized.log
+cd1e3276f3abe21cf30ed657b14f5b55cb118e611f35a6564c03ed3bfffcbb3a  ./logs/SQL-04-nginx-access-full.log
+1051bc0a6bc23c5eea96cb0f715385c06b73848525b3bc524b924c205d5cb1e2  ./README.md
+f28b978dcfe091b0d24fb40071722d427732bff46f4dd7e96e8609d11c9a8bac  ./SQL-04-metadata.txt
+74ef11b81a6979e1649f921730d3c30e7146cb5a01346c2ff05681c61ff43d00  ./tool-output/SQL-04-blind-output.txt
