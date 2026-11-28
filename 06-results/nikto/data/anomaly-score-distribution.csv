@@ -1,0 +1,5 @@
+experiment_id,waf_condition,inbound_score,count,percentage
+NIK-02,DetectionOnly,0,32,88.89
+NIK-02,DetectionOnly,5,4,11.11
+NIK-03,On,0,32,88.89
+NIK-03,On,5,4,11.11

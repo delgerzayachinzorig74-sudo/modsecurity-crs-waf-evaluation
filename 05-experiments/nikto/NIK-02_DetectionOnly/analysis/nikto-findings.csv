@@ -1,0 +1,7 @@
+finding_number,nikto_id,method,url,message,references
+1,999986,GET,/,Retrieved x-powered-by header: PHP/8.5.12.,
+2,013587,GET,/,Suggested security header missing: strict-transport-security.,https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Strict-Transport-Security
+3,013587,GET,/,Suggested security header missing: permissions-policy.,https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Permissions-Policy
+4,013587,GET,/,Suggested security header missing: x-content-type-options.,https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Content-Type-Options
+5,013587,GET,/,Suggested security header missing: content-security-policy.,https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP
+6,013587,GET,/,Suggested security header missing: referrer-policy.,https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referrer-Policy

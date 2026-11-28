@@ -1,0 +1,4 @@
+2975450a5cacfae6f8394352051cf39852a44b4340014b4bafc4ce5ca375a3bd  logs/NIK-03-modsec-audit-full.log
+b16c524fdc8d4323d6b84e34f4c071e0e95238dd0c56e0546aedc21bd099d810  logs/NIK-03-nginx-access.log
+48c435ed2dbcb6a809c9b4ec6f6099d7bf1f7e24136259e861af036fd4546854  logs/NIK-03-nginx-error.log
+78294c0182cc6473625bf444f000a94c83c85f1818e76e832fe21cb41a3c9a6a  logs/NIK-03-waf-test-access.log

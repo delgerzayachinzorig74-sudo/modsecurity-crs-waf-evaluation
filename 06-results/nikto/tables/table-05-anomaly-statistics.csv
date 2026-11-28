@@ -1,0 +1,8 @@
+metric,DetectionOnly,On
+audited_transactions,36,36
+score_sum,20,20
+mean,0.5556,0.5556
+median,0.0,0.0
+minimum,0,0
+maximum,5,5
+threshold_reached,4,4

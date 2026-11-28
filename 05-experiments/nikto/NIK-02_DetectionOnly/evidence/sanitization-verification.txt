@@ -1,0 +1,19 @@
+NIK-02 DetectionOnly - Sanitization verification
+Verification time: 2026-11-28T23:07:59.792476+08:00
+
+Original SHA-256: 50e2d955f3383ba405d6475dddd379c52aa28583eae0ec609711cb76a7447042
+Sanitized SHA-256: 3cb65d19d612f54b75b149e494a570bc7d9accc1718c3b274a296dd16059911a
+Original bytes: 52419
+Sanitized bytes: 50079
+Original lines: 1144
+Sanitized lines: 1144
+Changed lines: 40
+Unchanged lines: 1104
+Cookie headers redacted: 34
+Set-Cookie headers redacted: 6
+Remaining PHPSESSID: 0
+Unexpected line changes: 0
+Original audit log retained in private archive: YES
+Manual public-release review: PENDING
+
+VERIFICATION: PASSED

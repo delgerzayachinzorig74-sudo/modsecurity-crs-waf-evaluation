@@ -1,0 +1,16 @@
+metric,value
+experiment_id,NIK-02
+waf_mode,DetectionOnly
+nginx_requests,42
+audit_transactions,36
+backend_requests,36
+without_audit_record,6
+nikto_findings,6
+unique_crs_rules,2
+crs_rule_occurrences,8
+threshold_reached,4
+waf_blocking_actions,0
+apache_http_403,1
+protocol_differences,20
+wall_clock_duration_ns,1896904803
+wall_clock_duration_ms,1896.904803

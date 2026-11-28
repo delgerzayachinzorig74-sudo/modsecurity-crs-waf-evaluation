@@ -1,0 +1,5 @@
+experiment_id,http_status,request_count,percentage
+NIK-01,302,12,29.27
+NIK-01,400,4,9.76
+NIK-01,404,23,56.10
+NIK-01,405,2,4.88

@@ -1,0 +1,19 @@
+2026-11-29T00:50:44+08:00
+
+========== CHART FORMATS ==========
+06-results/nikto/charts/figure-01-http-request-processing.pdf:    PDF document, version 1.4, 1 page(s)
+06-results/nikto/charts/figure-01-http-request-processing.png:    PNG image data, 2369 x 1449, 8-bit/color RGBA, non-interlaced
+06-results/nikto/charts/figure-02-http-status-distribution.pdf:   PDF document, version 1.4, 1 page(s)
+06-results/nikto/charts/figure-02-http-status-distribution.png:   PNG image data, 2369 x 1449, 8-bit/color RGBA, non-interlaced
+06-results/nikto/charts/figure-03-anomaly-score-distribution.pdf: PDF document, version 1.4, 1 page(s)
+06-results/nikto/charts/figure-03-anomaly-score-distribution.png: PNG image data, 2369 x 1449, 8-bit/color RGBA, non-interlaced
+06-results/nikto/charts/figure-04-threshold-and-blocking.pdf:     PDF document, version 1.4, 1 page(s)
+06-results/nikto/charts/figure-04-threshold-and-blocking.png:     PNG image data, 2369 x 1449, 8-bit/color RGBA, non-interlaced
+06-results/nikto/charts/figure-05-http-403-origins.pdf:           PDF document, version 1.4, 1 page(s)
+06-results/nikto/charts/figure-05-http-403-origins.png:           PNG image data, 2369 x 1449, 8-bit/color RGBA, non-interlaced
+
+========== PNG COUNT ==========
+5
+
+========== PDF COUNT ==========
+5

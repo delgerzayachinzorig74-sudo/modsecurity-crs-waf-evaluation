@@ -1,0 +1,37 @@
+Experiment ID: NIK-03
+Experiment name: NIK-03_On
+Experiment type: Main
+Experiment date: 2026-11-28
+Tool: Nikto 2.6.0
+Plugins: headers;httpoptions;report_json
+Client: 192.168.1.33
+Target: http://192.168.1.14:80
+Virtual host: dvwa.test
+Backend: http://192.168.1.10:4280
+Application: DVWA
+Authentication: Unauthenticated
+WAF mode: On
+NGINX version: 1.31.6
+ModSecurity version: 3.0.17
+OWASP CRS version: 4.30.0
+Blocking paranoia level: 1
+Detection paranoia level: 1
+Inbound threshold: 5
+Outbound threshold: 4
+Nikto exit code: 0
+Tee exit code: 0
+Nikto requests: 42
+Nikto errors: 0
+Nikto reported items: 6
+NGINX requests: 42
+Audit transactions: 36
+Backend requests: 32
+Without audit record: 6
+Unique CRS rules: 2
+CRS rule occurrences: 8
+Threshold reached: 4
+WAF blocking actions: 4
+Apache HTTP 403: 1
+Wall-clock duration ns: 779202825
+Wall-clock duration ms: 779.202825
+Execution status: COMPLETED

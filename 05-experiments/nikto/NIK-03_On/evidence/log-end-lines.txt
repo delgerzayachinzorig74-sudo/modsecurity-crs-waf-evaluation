@@ -1,0 +1,5 @@
+     109 /var/log/nginx/access.log
+     296 /var/log/nginx/error.log
+     109 /var/log/nginx/waf_test_access.log
+  157056 /var/log/modsec_audit.log
+  157570 total

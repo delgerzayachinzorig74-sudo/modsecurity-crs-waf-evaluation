@@ -1,0 +1,4 @@
+experiment_id,waf_condition,nikto_requests,nikto_errors,nikto_findings,nginx_requests,audit_transactions,apache_requests,without_audit_record,unique_crs_rules,crs_rule_occurrences,threshold_reached,waf_blocking_actions,apache_http_403,protocol_differences,wall_clock_duration_ns,wall_clock_duration_ms
+NIK-01,Direct,41,0,6,,,41,,,,,,0,,712734078,712.734078
+NIK-02,DetectionOnly,42,0,6,42,36,36,6,2,8,4,0,1,20,1896904803,1896.904803
+NIK-03,On,42,0,6,42,36,32,6,2,8,4,4,1,19,779202825,779.202825

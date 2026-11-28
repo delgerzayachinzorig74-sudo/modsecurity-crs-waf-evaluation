@@ -1,0 +1,16 @@
+NIK-03 Blocking Verification
+------------------------------------------------------------
+Audit blocking records: 4
+Error blocking records: 4
+Unique audit IDs: 4
+Unique error IDs: 4
+Matching records: 4
+Identical sequence: YES
+
+Unique ID | Rule | Phase | Score | Status
+179587926453.634862 | 949110 | 2 | 5 | 403
+179587926459.152657 | 949110 | 2 | 5 | 403
+179587926419.356201 | 949110 | 2 | 5 | 403
+179587926471.168246 | 949110 | 2 | 5 | 403
+
+BLOCKING VERIFICATION: PASSED

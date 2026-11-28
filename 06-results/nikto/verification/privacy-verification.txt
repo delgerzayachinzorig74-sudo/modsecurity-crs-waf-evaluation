@@ -1,0 +1,51 @@
+2026-11-29T00:54:22.943846+08:00
+
+NIKTO FINAL PRIVACY VERIFICATION
+
+Text files scanned: 189
+UTF-8 files: 164
+UTF-8 BOM files: 5
+UTF-16 files: 20
+Binary files excluded: 10
+Administrative exclusions: 2
+Text decoding errors: 0
+Raw audit files: 0
+
+========== SENSITIVE PATTERN COUNTS ==========
+Unredacted Cookie: 0
+Unredacted Set-Cookie: 0
+PHP session value: 0
+Authorization value: 0
+Proxy authorization value: 0
+Bearer token: 0
+Password assignment: 0
+API key assignment: 0
+Access token assignment: 0
+Private key: 0
+
+Total pattern matches: 0
+Verified false positives: 2
+
+========== VERIFIED EXCEPTIONS ==========
+05-experiments/nikto/NIK-03_On/evidence/privacy-verification.txt:10: verified count
+05-experiments/nikto/NIK-03_On/evidence/privacy-verification.txt:11: verified count
+
+========== BINARY FILES ==========
+06-results/nikto/charts/figure-01-http-request-processing.pdf
+06-results/nikto/charts/figure-01-http-request-processing.png
+06-results/nikto/charts/figure-02-http-status-distribution.pdf
+06-results/nikto/charts/figure-02-http-status-distribution.png
+06-results/nikto/charts/figure-03-anomaly-score-distribution.pdf
+06-results/nikto/charts/figure-03-anomaly-score-distribution.png
+06-results/nikto/charts/figure-04-threshold-and-blocking.pdf
+06-results/nikto/charts/figure-04-threshold-and-blocking.png
+06-results/nikto/charts/figure-05-http-403-origins.pdf
+06-results/nikto/charts/figure-05-http-403-origins.png
+
+========== ADMINISTRATIVE EXCLUSIONS ==========
+06-results/nikto/scripts/verify-privacy.py
+06-results/nikto/verification/privacy-verification.txt
+
+Source files modified: NO
+Manual review: REQUIRED
+PRIVACY VERIFICATION: PASSED

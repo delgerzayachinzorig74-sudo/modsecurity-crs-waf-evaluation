@@ -1,0 +1,4 @@
+response_origin,Direct,DetectionOnly,On
+Apache,0,1,1
+WAF,N/A,0,4
+Total,0,1,5

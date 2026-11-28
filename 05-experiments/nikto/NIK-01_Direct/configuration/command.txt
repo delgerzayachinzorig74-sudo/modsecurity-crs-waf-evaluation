@@ -1,0 +1,22 @@
+cd ~/waf-thesis-research
+
+EXP="05-experiments/nikto/NIK-02_Direct"
+
+date -Iseconds > "$EXP/configuration/start-time.txt"
+date +%s%N > "$EXP/configuration/start-time-ns.txt"
+
+nikto \
+    -host http://192.168.1.10:4280 \
+    -Plugins 'headers;httpoptions;report_json' \
+    -ipv4 \
+    -nointeractive \
+    -ask no \
+    -nocheck \
+    -nolookup \
+    -timeout 10 \
+    -Format json \
+    -output "$EXP/tool-output/NIK-02-nikto.json" \
+    2>&1 | tee "$EXP/tool-output/NIK-02-terminal.txt"
+
+date +%s%N > "$EXP/configuration/end-time-ns.txt"
+date -Iseconds > "$EXP/configuration/end-time.txt"

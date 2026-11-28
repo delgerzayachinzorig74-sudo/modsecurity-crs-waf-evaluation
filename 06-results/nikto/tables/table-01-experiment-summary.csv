@@ -1,0 +1,15 @@
+metric,Direct,DetectionOnly,On
+nikto_requests,41,42,42
+nikto_errors,0,0,0
+nikto_findings,6,6,6
+nginx_requests,N/A,42,42
+audit_transactions,N/A,36,36
+apache_requests,41,36,32
+without_audit_record,N/A,6,6
+unique_crs_rules,N/A,2,2
+crs_rule_occurrences,N/A,8,8
+threshold_reached,N/A,4,4
+waf_blocking_actions,N/A,0,4
+apache_http_403,0,1,1
+protocol_differences,N/A,20,19
+wall_clock_duration_ms,712.734078,1896.904803,779.202825

@@ -1,0 +1,6 @@
+http_status,nginx_count,nginx_percentage,modsecurity_count,apache_count
+302,12,28.57,12,12
+400,4,9.52,0,0
+403,1,2.38,1,1
+404,23,54.76,23,23
+405,2,4.76,0,0

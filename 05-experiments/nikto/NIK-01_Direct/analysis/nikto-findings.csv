@@ -1,0 +1,7 @@
+experiment_id,finding_number,finding_id,method,url,message,references
+NIK-01,1,999986,GET,/,Retrieved x-powered-by header: PHP/8.5.12.,
+NIK-01,2,013587,GET,/,Suggested security header missing: content-security-policy.,https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP
+NIK-01,3,013587,GET,/,Suggested security header missing: referrer-policy.,https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referrer-Policy
+NIK-01,4,013587,GET,/,Suggested security header missing: permissions-policy.,https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Permissions-Policy
+NIK-01,5,013587,GET,/,Suggested security header missing: x-content-type-options.,https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Content-Type-Options
+NIK-01,6,013587,GET,/,Suggested security header missing: strict-transport-security.,https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Strict-Transport-Security

@@ -1,0 +1,4 @@
+50e2d955f3383ba405d6475dddd379c52aa28583eae0ec609711cb76a7447042  logs/NIK-02-modsec-audit-full.log
+5289b166023d6d0a2b7bed6f57b8497d02117a98853de404958a2c96078ba8db  logs/NIK-02-nginx-access.log
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  logs/NIK-02-nginx-error.log
+695bd7feeda5056ee3f1e0b3ee80e9f489305d9373c283bdd0020901ed3e26c6  logs/NIK-02-waf-test-access.log

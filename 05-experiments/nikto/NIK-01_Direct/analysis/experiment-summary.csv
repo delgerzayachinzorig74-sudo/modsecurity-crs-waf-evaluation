@@ -1,0 +1,2 @@
+experiment_id,waf_condition,nikto_requests,apache_requests,request_count_match,reported_findings,nikto_reported_errors,duration_ns,duration_ms,duration_s
+NIK-01,Direct,41,41,YES,6,0,712734078,712.734078,0.712734078

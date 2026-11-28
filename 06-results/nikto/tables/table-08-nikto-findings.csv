@@ -1,0 +1,7 @@
+nikto_id,message,Direct,DetectionOnly,On
+013587,Suggested security header missing: content-security-policy.,YES,YES,YES
+013587,Suggested security header missing: permissions-policy.,YES,YES,YES
+013587,Suggested security header missing: referrer-policy.,YES,YES,YES
+013587,Suggested security header missing: strict-transport-security.,YES,YES,YES
+013587,Suggested security header missing: x-content-type-options.,YES,YES,YES
+999986,Retrieved x-powered-by header: PHP/8.5.12.,YES,YES,YES

@@ -1,0 +1,15 @@
+experiment_id,waf_condition,metric,value
+NIK-02,DetectionOnly,audited_transactions,36
+NIK-02,DetectionOnly,score_sum,20
+NIK-02,DetectionOnly,mean,0.5556
+NIK-02,DetectionOnly,median,0.0
+NIK-02,DetectionOnly,minimum,0
+NIK-02,DetectionOnly,maximum,5
+NIK-02,DetectionOnly,threshold_reached,4
+NIK-03,On,audited_transactions,36
+NIK-03,On,score_sum,20
+NIK-03,On,mean,0.5556
+NIK-03,On,median,0.0
+NIK-03,On,minimum,0
+NIK-03,On,maximum,5
+NIK-03,On,threshold_reached,4

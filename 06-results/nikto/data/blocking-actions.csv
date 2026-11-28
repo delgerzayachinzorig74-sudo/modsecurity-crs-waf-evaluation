@@ -1,0 +1,5 @@
+waf_condition,experiment_id,request_number,audit_transaction_number,audit_boundary_id,http_request,http_method,request_uri,client_http_protocol,backend_http_protocol,nginx_http_status,modsecurity_http_status,apache_http_status,nginx_request_time_ms,audit_recorded,backend_recorded,matched_rule_ids,matched_crs_rule_ids,crs_rule_occurrences,blocking_pl,detection_pl,inbound_anomaly_score,detection_score,inbound_threshold,outbound_threshold,threshold_reached,waf_blocked,response_origin
+On,NIK-03,34,33,LwLvCAVB,DIUUPHIG / HTTP/1.1,DIUUPHIG,/,HTTP/1.1,,403,403,,0.000,YES,NO,911100;949110;1000001,911100;949110,2,1,1,5,5,5,4,YES,YES,WAF
+On,NIK-03,35,34,mXmnaocD,DEBUG / HTTP/1.1,DEBUG,/,HTTP/1.1,,403,403,,0.000,YES,NO,911100;949110;1000001,911100;949110,2,1,1,5,5,5,4,YES,YES,WAF
+On,NIK-03,41,35,vaFel99f,TRACK / HTTP/1.0,TRACK,/,HTTP/1.0,,403,403,,0.000,YES,NO,911100;949110;1000001,911100;949110,2,1,1,5,5,5,4,YES,YES,WAF
+On,NIK-03,42,36,fozm5UnQ,TRACK / HTTP/1.1,TRACK,/,HTTP/1.1,,403,403,,0.000,YES,NO,911100;949110;1000001,911100;949110,2,1,1,5,5,5,4,YES,YES,WAF

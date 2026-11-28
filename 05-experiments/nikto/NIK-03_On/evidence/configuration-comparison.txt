@@ -1,0 +1,27 @@
+NIK-02 vs NIK-03 Configuration Comparison
+2026-11-28T23:14:13+08:00
+
+========== ENGINE CONFIGURATION DIFFERENCE ==========
+--- /home/vboxuser/waf-thesis/experiments/nikto/NIK-02_DetectionOnly/configuration/modsecurity.conf	2026-11-28 21:29:21.667339143 +0800
++++ /home/vboxuser/waf-thesis/experiments/nikto/NIK-03_On/configuration/modsecurity.conf	2026-11-28 23:13:30.239349698 +0800
+@@ -4,7 +4,7 @@
+ # only to start with, because that minimises the chances of post-installation
+ # disruption.
+ #
+-SecRuleEngine DetectionOnly
++SecRuleEngine On
+ 
+ 
+ # -- Request body handling ---------------------------------------------------
+
+========== OTHER CONFIGURATIONS ==========
+main.conf: IDENTICAL
+crs-setup.conf: IDENTICAL
+waf-phase5-test.conf: IDENTICAL
+nginx-full-config.txt: IDENTICAL
+
+========== CRS DEFAULT SETTINGS ==========
+83:    setvar:'tx.inbound_anomaly_score_threshold=5'"
+93:    setvar:'tx.outbound_anomaly_score_threshold=4'"
+123:    setvar:'tx.blocking_paranoia_level=1'"
+133:    setvar:'tx.detection_paranoia_level=%{TX.blocking_paranoia_level}'"

@@ -1,0 +1,4 @@
+﻿apache-version.txt: IDENTICAL
+php-version.txt: IDENTICAL
+dvwa-image-id.txt: IDENTICAL
+docker-log-driver.txt: IDENTICAL

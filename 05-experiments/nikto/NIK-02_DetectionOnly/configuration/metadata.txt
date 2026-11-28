@@ -1,0 +1,28 @@
+Туршилтын дугаар: NIK-02
+Огноо: 2026-11-28
+Туршилтын төрөл: Веб серверийн аюулгүй байдлын автоматжуулсан шалгалт
+Хэрэгсэл: Nikto 2.6.0
+Клиент: Kali Linux
+Клиентийн IP: 192.168.1.33
+Зорилтот IP: 192.168.1.14
+Зорилтот порт: 80
+Virtual host: dvwa.test
+Backend: 192.168.1.10:4280
+Веб аппликейшн: DVWA
+Нэвтрэлтийн төлөв: Нэвтрээгүй
+Урвуу прокси: NGINX 1.31.6
+ModSecurity: 3.0.17
+OWASP CRS: 4.30.0
+SecRuleEngine: DetectionOnly
+Blocking paranoia level: 1
+Detection paranoia level: 1
+Оролтын аномалийн босго: 5
+Гаралтын аномалийн босго: 4
+Nikto plugins: headers;httpoptions;report_json
+Timeout: 10 секунд
+Эхэлсэн хугацаа: 2026-11-28T22:32:05+08:00
+Дууссан хугацаа: 2026-11-28T22:32:06+08:00
+Nikto exit code: 0
+Tee exit code: 0
+Туршилтын нийт хугацаа: 1896.904803 ms
+Төлөв: Амжилттай

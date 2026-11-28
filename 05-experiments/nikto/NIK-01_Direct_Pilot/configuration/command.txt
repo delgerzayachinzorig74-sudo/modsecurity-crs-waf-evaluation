@@ -1,0 +1,11 @@
+nikto \
+    -host http://192.168.1.10:4280 \
+    -Plugins 'headers;httpoptions' \
+    -ipv4 \
+    -nointeractive \
+    -ask no \
+    -nolookup \
+    -timeout 10 \
+    -Format json \
+    -output "$EXP/tool-output/NIK-01-nikto.json" \
+    2>&1 | tee "$EXP/tool-output/NIK-01-terminal.txt"

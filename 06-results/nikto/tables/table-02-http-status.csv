@@ -1,0 +1,7 @@
+http_status,Direct,DetectionOnly,On
+302,12,12,8
+400,4,4,4
+403,0,1,5
+404,23,23,23
+405,2,2,2
+Total,41,42,42

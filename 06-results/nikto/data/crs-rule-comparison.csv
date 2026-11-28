@@ -1,0 +1,5 @@
+experiment_id,waf_condition,rule_id,matched_transactions,percentage_of_audited
+NIK-02,DetectionOnly,911100,4,11.11
+NIK-02,DetectionOnly,949110,4,11.11
+NIK-03,On,911100,4,11.11
+NIK-03,On,949110,4,11.11

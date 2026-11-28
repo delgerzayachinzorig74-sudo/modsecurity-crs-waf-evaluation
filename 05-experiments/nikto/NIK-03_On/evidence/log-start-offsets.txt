@@ -1,0 +1,4 @@
+/var/log/nginx/access.log|156164|12759
+/var/log/nginx/error.log|156177|21559
+/var/log/nginx/waf_test_access.log|156204|11801
+/var/log/modsec_audit.log|135084|19677084

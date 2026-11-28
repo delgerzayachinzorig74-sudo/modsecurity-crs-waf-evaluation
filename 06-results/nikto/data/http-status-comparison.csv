@@ -1,0 +1,16 @@
+experiment_id,waf_condition,http_status,client_facing_count,client_facing_percentage,nginx_count,modsecurity_count,apache_count
+NIK-01,Direct,302,12,29.27,,,12
+NIK-01,Direct,400,4,9.76,,,4
+NIK-01,Direct,403,0,0.00,,,0
+NIK-01,Direct,404,23,56.10,,,23
+NIK-01,Direct,405,2,4.88,,,2
+NIK-02,DetectionOnly,302,12,28.57,12,12,12
+NIK-02,DetectionOnly,400,4,9.52,4,0,0
+NIK-02,DetectionOnly,403,1,2.38,1,1,1
+NIK-02,DetectionOnly,404,23,54.76,23,23,23
+NIK-02,DetectionOnly,405,2,4.76,2,0,0
+NIK-03,On,302,8,19.05,8,8,8
+NIK-03,On,400,4,9.52,4,0,0
+NIK-03,On,403,5,11.90,5,5,1
+NIK-03,On,404,23,54.76,23,23,23
+NIK-03,On,405,2,4.76,2,0,0

@@ -1,0 +1,9 @@
+NIK-03 On - Precheck
+
+========== NGINX ACCESS LOG ==========
+time="2026-11-28T23:15:23+08:00" test_id="NIK-03-PRECHECK" nginx_id="eeeb1b603ef48e4a4660af017d335dca" client="192.168.1.33" method="GET" uri="/" status="302" request_time="0.031"
+
+========== MODSECURITY SCORE LOG ==========
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=0 detection=0 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/"] [unique_id "179587892391.229848"] [ref ""]
+
+Excluded from main experiment statistics: YES

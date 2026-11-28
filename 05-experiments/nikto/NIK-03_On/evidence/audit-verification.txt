@@ -1,0 +1,41 @@
+Audit transactions: 36
+01 | nIW8vVf4 | GET / HTTP/1.1 | HTTP/1.1 302 | score=0 | rules=1000001 | blocked=NO
+02 | VyRPYL9x | GET / HTTP/1.1 | HTTP/1.1 302 | score=0 | rules=1000001 | blocked=NO
+03 | V4d9Ls0y | GET / HTTP/1.1 | HTTP/1.1 302 | score=0 | rules=1000001 | blocked=NO
+04 | Ug0zXl0I | GET /server-status HTTP/1.1 | HTTP/1.1 403 | score=0 | rules=1000001 | blocked=NO
+05 | 1VRv04zT | GET /index.asp HTTP/1.1 | HTTP/1.1 404 | score=0 | rules=1000001 | blocked=NO
+06 | 2OsZjzUD | GET /njkk999.asp HTTP/1.1 | HTTP/1.1 404 | score=0 | rules=1000001 | blocked=NO
+07 | 28MNyLKS | GET /index.aspx HTTP/1.1 | HTTP/1.1 404 | score=0 | rules=1000001 | blocked=NO
+08 | 1KSY4Sp3 | GET /jkl988.aspx HTTP/1.1 | HTTP/1.1 404 | score=0 | rules=1000001 | blocked=NO
+09 | xEyvIxPI | GET /login.asp HTTP/1.1 | HTTP/1.1 404 | score=0 | rules=1000001 | blocked=NO
+10 | MFr3DKGF | GET /login.aspx HTTP/1.1 | HTTP/1.1 404 | score=0 | rules=1000001 | blocked=NO
+11 | QbaOwsqv | GET / HTTP/1.0 | HTTP/1.0 302 | score=0 | rules=1000001 | blocked=NO
+12 | DGRFjGIe | GET /images HTTP/1.0 | HTTP/1.0 404 | score=0 | rules=1000001 | blocked=NO
+13 | UHYmCx5W | GET /Autodiscover/Autodiscover.xml HTTP/1.0 | HTTP/1.0 404 | score=0 | rules=1000001 | blocked=NO
+14 | AuaLEoYc | GET /Autodiscover/ HTTP/1.0 | HTTP/1.0 404 | score=0 | rules=1000001 | blocked=NO
+15 | P90LzrGA | GET /Microsoft-Server-ActiveSync HTTP/1.0 | HTTP/1.0 404 | score=0 | rules=1000001 | blocked=NO
+16 | 7gPowiRR | GET /Microsoft-Server-ActiveSync/default.css HTTP/1.0 | HTTP/1.0 404 | score=0 | rules=1000001 | blocked=NO
+17 | xzD7wGe4 | GET /ECP HTTP/1.0 | HTTP/1.0 404 | score=0 | rules=1000001 | blocked=NO
+18 | 9EQL2yyQ | GET /EWS HTTP/1.0 | HTTP/1.0 404 | score=0 | rules=1000001 | blocked=NO
+19 | 5yl5n0Fv | GET /EWS/Exchange.asmx HTTP/1.0 | HTTP/1.0 404 | score=0 | rules=1000001 | blocked=NO
+20 | gdhaJ81G | GET /Exchange HTTP/1.0 | HTTP/1.0 404 | score=0 | rules=1000001 | blocked=NO
+21 | 7DN1R16a | GET /OWA HTTP/1.0 | HTTP/1.0 404 | score=0 | rules=1000001 | blocked=NO
+22 | DWwESueY | GET /Microsoft-Server-ActiveSync/default.eas HTTP/1.0 | HTTP/1.0 404 | score=0 | rules=1000001 | blocked=NO
+23 | qPbeNqX1 | GET /Rpc HTTP/1.0 | HTTP/1.0 404 | score=0 | rules=1000001 | blocked=NO
+24 | TEcmNd0S | GET /EWS/Services.wsdl HTTP/1.0 | HTTP/1.0 404 | score=0 | rules=1000001 | blocked=NO
+25 | oMUGLYqZ | GET /ecp HTTP/1.0 | HTTP/1.0 404 | score=0 | rules=1000001 | blocked=NO
+26 | 2knUcR0T | GET /OAB HTTP/1.0 | HTTP/1.0 404 | score=0 | rules=1000001 | blocked=NO
+27 | ob5CQcBr | GET /aspnet_client HTTP/1.0 | HTTP/1.0 404 | score=0 | rules=1000001 | blocked=NO
+28 | oncBPccD | GET /PowerShell HTTP/1.0 | HTTP/1.0 404 | score=0 | rules=1000001 | blocked=NO
+29 | w4RIaGrc | GET / HTTP/1.1 | HTTP/1.1 302 | score=0 | rules=1000001 | blocked=NO
+30 | 0c4b334p | GET / HTTP/1.0 | HTTP/1.0 302 | score=0 | rules=1000001 | blocked=NO
+31 | e7z4jBuX | GET / HTTP/1.1 | HTTP/1.1 302 | score=0 | rules=1000001 | blocked=NO
+32 | wWhJ6HV3 | OPTIONS / HTTP/1.1 | HTTP/1.1 302 | score=0 | rules=1000001 | blocked=NO
+33 | LwLvCAVB | DIUUPHIG / HTTP/1.1 | HTTP/1.1 403 | score=5 | rules=1000001,911100,949110 | blocked=YES
+34 | mXmnaocD | DEBUG / HTTP/1.1 | HTTP/1.1 403 | score=5 | rules=1000001,911100,949110 | blocked=YES
+35 | vaFel99f | TRACK / HTTP/1.0 | HTTP/1.0 403 | score=5 | rules=1000001,911100,949110 | blocked=YES
+36 | fozm5UnQ | TRACK / HTTP/1.1 | HTTP/1.1 403 | score=5 | rules=1000001,911100,949110 | blocked=YES
+
+Threshold reached: 4
+WAF blocked: 4
+AUDIT VERIFICATION: PASSED

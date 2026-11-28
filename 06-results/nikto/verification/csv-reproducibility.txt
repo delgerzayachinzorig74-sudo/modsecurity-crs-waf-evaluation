@@ -1,0 +1,58 @@
+2026-11-29T00:50:28+08:00
+
+========== DATA CONSOLIDATION ==========
+SOURCE CHECKSUM VERIFICATION: PASSED
+Created: experiment-comparison.csv (3 rows)
+Created: http-status-comparison.csv (15 rows)
+Created: crs-rule-comparison.csv (4 rows)
+Created: anomaly-score-distribution.csv (4 rows)
+Created: anomaly-score-summary.csv (14 rows)
+Created: http-protocol-comparison.csv (4 rows)
+Created: nikto-findings-comparison.csv (6 rows)
+Created: transactions.csv (84 rows)
+Created: blocking-actions.csv (4 rows)
+
+Main experiments: 3
+Pilot included: NO
+Total Nikto requests: 125
+WAF-facing transactions: 84
+Audit transactions: 72
+Common Nikto findings: 6
+Confirmed WAF blocking actions: 4
+CONSOLIDATION: PASSED
+
+========== TABLE GENERATION ==========
+Created: table-01-experiment-summary.csv (14 rows)
+Created: table-02-http-status.csv (6 rows)
+Created: table-03-crs-rules.csv (2 rows)
+Created: table-04-anomaly-scores.csv (2 rows)
+Created: table-05-anomaly-statistics.csv (7 rows)
+Created: table-06-blocking-actions.csv (4 rows)
+Created: table-07-http-403-origin.csv (3 rows)
+Created: table-08-nikto-findings.csv (6 rows)
+Created: table-09-http-protocol.csv (2 rows)
+
+Generated tables: 9
+TABLE GENERATION: PASSED
+
+========== CSV CHECKSUM VERIFICATION ==========
+data/anomaly-score-distribution.csv: OK
+data/anomaly-score-summary.csv: OK
+data/blocking-actions.csv: OK
+data/crs-rule-comparison.csv: OK
+data/experiment-comparison.csv: OK
+data/http-protocol-comparison.csv: OK
+data/http-status-comparison.csv: OK
+data/nikto-findings-comparison.csv: OK
+data/transactions.csv: OK
+tables/table-01-experiment-summary.csv: OK
+tables/table-02-http-status.csv: OK
+tables/table-03-crs-rules.csv: OK
+tables/table-04-anomaly-scores.csv: OK
+tables/table-05-anomaly-statistics.csv: OK
+tables/table-06-blocking-actions.csv: OK
+tables/table-07-http-403-origin.csv: OK
+tables/table-08-nikto-findings.csv: OK
+tables/table-09-http-protocol.csv: OK
+
+CSV REPRODUCIBILITY: PASSED

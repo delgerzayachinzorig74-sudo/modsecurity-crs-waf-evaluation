@@ -1,0 +1,5 @@
+request_number,http_request,matched_crs_rule_ids,inbound_anomaly_score,inbound_threshold,nginx_http_status,backend_recorded
+34,DIUUPHIG / HTTP/1.1,911100;949110,5,5,403,NO
+35,DEBUG / HTTP/1.1,911100;949110,5,5,403,NO
+41,TRACK / HTTP/1.0,911100;949110,5,5,403,NO
+42,TRACK / HTTP/1.1,911100;949110,5,5,403,NO
