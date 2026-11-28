@@ -1,0 +1,11 @@
+SQLMAP INTEGRITY VERIFICATION
+Date: 2026-11-29T02:17:19+08:00
+
+========== PACKAGE VERIFICATION ==========
+Verification exit code: 0
+
+========== COMPONENT VERIFICATION ==========
+Manifest entries:
+581
+Verification exit code: 0
+COMPONENT VERIFICATION: PASSED

@@ -1,0 +1,35 @@
+WAF ENVIRONMENT VERIFICATION
+Date: 2026-11-29T02:25:01+08:00
+
+========== NGINX VERSION ==========
+nginx version: nginx/1.31.6
+
+========== SERVICE STATUS ==========
+active
+
+========== CONFIGURATION TEST ==========
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+
+========== PREVIOUS CONFIGURATION INTEGRITY ==========
+configuration/crs-setup.conf: OK
+configuration/main.conf: OK
+configuration/modsecurity.conf: OK
+configuration/nginx-full-config.txt: OK
+configuration/waf-phase5-test.conf: OK
+
+========== CURRENT CONFIGURATION HASHES ==========
+385253e4f9c23b4a226cb1d53ab3bc50bed36fafb097e38117e854952575cc00  /etc/nginx/modsec/main.conf
+4db99a6252303f263e91c620e145b24f9971d1152b834d8e34661d103247cbea  /etc/nginx/modsec/modsecurity.conf
+d9b2e2efb1c5bc8dc8464a48768f1c08b2ec5fa857eab99c4da36f0888f810c3  /etc/nginx/modsec/waf-phase5-test.conf
+47ff3fdf903da536e32374293e6ec6fbf1eb72c07067f05b3e6aff9571911573  /etc/nginx/modsec/coreruleset/crs-setup.conf
+
+========== NGINX CONFIGURATION HASH ==========
+db803ac95736cf85dffa24dcb934c115da2115c357122215d24913d30e93324e  -
+
+========== MODSECURITY COMPONENT HASHES ==========
+0b5ccaf82c730405a71c5c757fe1ffb73a27b60807b0da351d37b57b9a915fe8  /usr/lib/nginx/modules/ngx_http_modsecurity_module.so
+93f6893c1421ceb77be50af57dd54d2944e1f67b2607e6d70a345b16542b45bd  /usr/local/modsecurity/lib/libmodsecurity.so.3.0.17
+
+========== CRS COMPONENT VERIFICATION ==========
+Verification exit code: 0

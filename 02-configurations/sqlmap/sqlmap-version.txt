@@ -1,0 +1,2 @@
+1.10.4#stable
+[02:09:29] [WARNING] your sqlmap version is outdated
