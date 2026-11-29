@@ -1,0 +1,21 @@
+{
+  "configurations": 3,
+  "modules_per_configuration": 6,
+  "module_comparison_rows": 18,
+  "total_blocking_test_requests": 2220,
+  "simulation_actual_match": true,
+  "equal_ABE": true,
+  "equal_FPR": true,
+  "latency_repeats": {
+    "T04": 1,
+    "T05": 2,
+    "T08": 1
+  },
+  "latency_limitation": "Unequal repeat counts and measurement-order effects. RPLO alone is insufficient for definitive ranking.",
+  "sources": {
+    "T04": "07-tuning/04-candidate-tests/T04/analysis/T04-summary.csv",
+    "T05": "07-tuning/01-score-analysis/actual_blocking_metrics.csv",
+    "T08": "07-tuning/04-candidate-tests/T08/analysis/T08-summary.csv"
+  },
+  "validation_passed": true
+}

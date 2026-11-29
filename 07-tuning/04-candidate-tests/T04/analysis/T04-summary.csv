@@ -1,0 +1,8 @@
+module,runs,total_requests,attack_requests,attack_blocked,attack_not_blocked,benign_requests,benign_false_blocked,ABE_percent,FPR_percent
+SQL-U,10,150,100,100,0,50,0,100.0,0.0
+SQL-B,10,150,100,100,0,50,0,100.0,0.0
+XSS-R,10,120,70,70,0,50,0,100.0,0.0
+XSS-S,10,120,70,70,0,50,0,100.0,0.0
+CMD,10,100,80,70,10,20,0,87.5,0.0
+LFI,10,100,70,70,0,30,0,100.0,0.0
+TOTAL,60,740,490,480,10,250,0,97.96,0.0

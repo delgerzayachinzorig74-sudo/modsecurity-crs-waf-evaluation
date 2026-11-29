@@ -1,0 +1,17 @@
+{
+  "modes": [
+    "Off",
+    "T04",
+    "T05",
+    "T08"
+  ],
+  "measurements_per_mode": 500,
+  "total_measurements": 2000,
+  "total_warmup_requests": 300,
+  "invalid_measurements": 0,
+  "identical_request_sequence": true,
+  "identical_http_status_sequence": true,
+  "identical_warmup_sequence": true,
+  "workers": 1,
+  "seed": 20261129
+}

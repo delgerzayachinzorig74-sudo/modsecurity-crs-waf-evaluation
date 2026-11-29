@@ -1,0 +1,116 @@
+{
+  "configuration": {
+    "mode": "On",
+    "paranoia_level": 1,
+    "inbound_threshold": 4,
+    "outbound_threshold": 4,
+    "workers": 5,
+    "runs_per_module": 10
+  },
+  "configuration_source": "Previously verified server configuration",
+  "summary": [
+    {
+      "module": "SQL-U",
+      "runs": 10,
+      "total_requests": 150,
+      "attack_requests": 100,
+      "attack_blocked": 100,
+      "attack_not_blocked": 0,
+      "benign_requests": 50,
+      "benign_false_blocked": 0,
+      "ABE_percent": 100.0,
+      "FPR_percent": 0.0
+    },
+    {
+      "module": "SQL-B",
+      "runs": 10,
+      "total_requests": 150,
+      "attack_requests": 100,
+      "attack_blocked": 100,
+      "attack_not_blocked": 0,
+      "benign_requests": 50,
+      "benign_false_blocked": 0,
+      "ABE_percent": 100.0,
+      "FPR_percent": 0.0
+    },
+    {
+      "module": "XSS-R",
+      "runs": 10,
+      "total_requests": 120,
+      "attack_requests": 70,
+      "attack_blocked": 70,
+      "attack_not_blocked": 0,
+      "benign_requests": 50,
+      "benign_false_blocked": 0,
+      "ABE_percent": 100.0,
+      "FPR_percent": 0.0
+    },
+    {
+      "module": "XSS-S",
+      "runs": 10,
+      "total_requests": 120,
+      "attack_requests": 70,
+      "attack_blocked": 70,
+      "attack_not_blocked": 0,
+      "benign_requests": 50,
+      "benign_false_blocked": 0,
+      "ABE_percent": 100.0,
+      "FPR_percent": 0.0
+    },
+    {
+      "module": "CMD",
+      "runs": 10,
+      "total_requests": 100,
+      "attack_requests": 80,
+      "attack_blocked": 70,
+      "attack_not_blocked": 10,
+      "benign_requests": 20,
+      "benign_false_blocked": 0,
+      "ABE_percent": 87.5,
+      "FPR_percent": 0.0
+    },
+    {
+      "module": "LFI",
+      "runs": 10,
+      "total_requests": 100,
+      "attack_requests": 70,
+      "attack_blocked": 70,
+      "attack_not_blocked": 0,
+      "benign_requests": 30,
+      "benign_false_blocked": 0,
+      "ABE_percent": 100.0,
+      "FPR_percent": 0.0
+    },
+    {
+      "module": "TOTAL",
+      "runs": 60,
+      "total_requests": 740,
+      "attack_requests": 490,
+      "attack_blocked": 480,
+      "attack_not_blocked": 10,
+      "benign_requests": 250,
+      "benign_false_blocked": 0,
+      "ABE_percent": 97.96,
+      "FPR_percent": 0.0
+    }
+  ],
+  "http_status_distribution": {
+    "200": 220,
+    "403": 480,
+    "404": 40
+  },
+  "error_distribution": {
+    "none": 220,
+    "HTTPError:403": 480,
+    "HTTPError:404": 40
+  },
+  "started_at": "2026-11-29T19:06:05.095753+00:00",
+  "finished_at": "2026-11-29T19:19:02.556161+00:00",
+  "validation": {
+    "all_60_runs_present": true,
+    "all_740_results_present": true,
+    "attack_count_correct": true,
+    "benign_count_correct": true,
+    "individual_server_log_correlation": "pending"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "repeat_01_order": [
+    "Off",
+    "T05"
+  ],
+  "repeat_02_order": [
+    "T05",
+    "Off"
+  ],
+  "measurements_per_mode_per_repeat": 500,
+  "total_comparable_measurements": 2000,
+  "total_comparable_warmups": 300,
+  "invalid_measurements": 0,
+  "identical_request_sequence": true,
+  "identical_http_status_sequence": true,
+  "identical_warmup_sequence": true,
+  "workers": 1,
+  "seed": 20261129
+}

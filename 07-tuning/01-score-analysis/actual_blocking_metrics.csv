@@ -1,0 +1,8 @@
+module,PL,inbound_threshold,outbound_threshold,TP,FN,FP,TN,actual_ABE_pct,actual_FPR_pct,prediction_mismatches
+SQL-U,1,5,4,100,0,0,50,100.0,0.0,0
+SQL-B,1,5,4,100,0,0,50,100.0,0.0,0
+XSS-R,1,5,4,70,0,0,50,100.0,0.0,0
+XSS-S,1,5,4,70,0,0,50,100.0,0.0,0
+CMD,1,5,4,70,10,0,20,87.5,0.0,0
+LFI,1,5,4,70,0,0,30,100.0,0.0,0
+ALL,1,5,4,480,10,0,250,97.9592,0.0,0

@@ -1,0 +1,4 @@
+configuration,module,PL,inbound_threshold,outbound_threshold,total_requests,attack_requests,benign_requests,TP,FN,FP,TN,ABE_percent,FPR_percent,r01_off_mean_ms,r01_on_mean_ms,r01_RPLO_ms,r02_RPLO_ms,combined_RPLO_ms,simulation_matched
+T04,ALL,1,4,4,740,490,250,480,10,0,250,97.9592,0.0,287.0102,293.8524,6.8423,,,True
+T05,ALL,1,5,4,740,490,250,480,10,0,250,97.9592,0.0,287.0102,273.4551,-13.555,17.4865,1.9657,True
+T08,ALL,1,8,4,740,490,250,480,10,0,250,97.9592,0.0,287.0102,305.0669,18.0568,,,True
