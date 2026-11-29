@@ -1,0 +1,19 @@
+XSS-S NGINX Error Log Correlation
+Date: 2026-11-29
+Mode: On
+Paranoia level: 1
+Inbound anomaly threshold: 5
+
+NGINX blocking records: 70
+NGINX unique IDs: 70
+ModSecurity unique blocking IDs: 70
+Matching IDs: 70
+Missing in audit: 0
+Missing in error log: 0
+NGINX duplicate IDs: 0
+
+Anomaly score 18: 10
+Anomaly score 23: 50
+Anomaly score 28: 10
+
+Result: PASS
