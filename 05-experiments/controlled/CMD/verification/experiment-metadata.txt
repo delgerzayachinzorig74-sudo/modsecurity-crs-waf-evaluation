@@ -1,0 +1,31 @@
+Experiment: OS Command Injection
+Date: 2026-11-29
+Timezone: UTC+08:00
+
+Modes: Direct, DetectionOnly, On
+Runs per mode: 10
+Workers: 5
+Attack cases: 8
+Benign cases: 2
+Requests per run: 10
+Requests per mode: 100
+Total requests: 300
+Unique request IDs: 300
+
+Direct:
+Start: 22:00:17
+End: 22:04:55
+
+DetectionOnly:
+Start: 22:06:50
+End: 22:12:37
+
+On:
+Start: 22:16:58
+End: 22:18:04
+
+Observed errors:
+DetectionOnly run_07 BEN-CMD-01: Timeout
+DetectionOnly run_07 BEN-CMD-02: HTTP 502
+
+Original results retained.

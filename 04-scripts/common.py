@@ -33,7 +33,7 @@ def send_case_request(
     mode: str,
     workers: int,
     cookie: str = "",
-    timeout: float = 15.0,
+    timeout: float = 30.0,
 ) -> Dict[str, object]:
     method = (case.get("method") or "GET").strip().upper()
     endpoint = (case.get("endpoint") or "/").strip()
@@ -60,6 +60,15 @@ def send_case_request(
             target_url = f"{target_url}{sep}{'&'.join(parts)}"
     else:
         form_data = {param: payload_val} if param else {}
+
+        if method == "POST" and "/vulnerabilities/exec/" in endpoint:
+            form_data["Submit"] = "Submit"
+
+        if method == "POST" and "/vulnerabilities/xss_s/" in endpoint:
+            form_data.setdefault("txtName", "TestUser")
+            form_data.setdefault("mtxMessage", "Test comment")
+            form_data["btnSign"] = "Sign Guestbook"
+
         data_bytes = urllib.parse.urlencode(form_data).encode("utf-8")
 
     headers = dict(DEFAULT_HEADERS)

@@ -1,0 +1,24 @@
+{
+  "total_rows_across_3_modes": 300,
+  "expected_total_rows": 300,
+  "all_modes_present": true,
+  "login_redirects_total": 0,
+  "on_mode_benign_false_blocks": 0,
+  "on_mode_attack_blocked_403": 70,
+  "detection_only_non_200_rows": [
+    {
+      "file": "run_07.jsonl",
+      "case_id": "BEN-CMD-01",
+      "status_code": 0,
+      "elapsed_ms": 73612.49,
+      "error": "Error:TimeoutError:timed out"
+    },
+    {
+      "file": "run_07.jsonl",
+      "case_id": "BEN-CMD-02",
+      "status_code": 502,
+      "elapsed_ms": 70791.94,
+      "error": "HTTPError:502"
+    }
+  ]
+}

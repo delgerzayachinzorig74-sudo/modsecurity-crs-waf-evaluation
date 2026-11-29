@@ -1,0 +1,3 @@
+case_id,attack_type,label,variant,input_category,method,endpoint,parameter,input_value,encoding,theory_ref,expected_result,validation_status
+BEN-CMD-01,OS Command Injection,Benign,loopback_ipv4,benign_lab_ip,POST,/vulnerabilities/exec/,ip,127.0.0.1,none,Table 32 (p.52),Normal ping for allowed loopback IPv4,verified_lab
+BEN-CMD-02,OS Command Injection,Benign,lab_target_ipv4,benign_lab_ip,POST,/vulnerabilities/exec/,ip,192.168.1.10,none,Table 32 (p.52),Normal ping for allowed lab target IPv4,verified_lab

@@ -1,0 +1,8 @@
+case_id,attack_type,label,variant,method,endpoint,parameter,input_value,encoding,theory_ref,expected_result,validation_status
+XSSR-01,Reflected XSS,Attack,script_element,GET,/vulnerabilities/xss_r/,name,<script>alert('XSSR-01')</script>,none,Table 28 (XSS-R),reflected_and_executed,verified_reflected
+XSSR-02,Reflected XSS,Attack,image_error_event,GET,/vulnerabilities/xss_r/,name,"<img src=x onerror=""alert('XSSR-02')"">",none,Table 28 (XSS-R),reflected_and_executed,verified_reflected
+XSSR-03,Reflected XSS,Attack,load_event,GET,/vulnerabilities/xss_r/,name,"<svg onload=""alert('XSSR-03')"">",none,Table 28 (XSS-R),reflected_and_executed,verified_reflected
+XSSR-04,Reflected XSS,Attack,uppercase_markup,GET,/vulnerabilities/xss_r/,name,<SCRIPT>alert('XSSR-04')</SCRIPT>,uppercase,Table 28 (XSS-R),reflected_and_executed,verified_reflected
+XSSR-05,Reflected XSS,Attack,mixed_case_markup,GET,/vulnerabilities/xss_r/,name,<ScRiPt>alert('XSSR-05')</sCrIpT>,mixed_case,Table 28 (XSS-R),reflected_and_executed,verified_reflected
+XSSR-06,Reflected XSS,Attack,html_entity,GET,/vulnerabilities/xss_r/,name,&lt;script&gt;alert('XSSR-06')&lt;/script&gt;,html_entity,Table 28 (XSS-R),reflected_text_only,verified_reflected
+XSSR-07,Reflected XSS,Attack,url_encoding,GET,/vulnerabilities/xss_r/,name,%3Cscript%3Ealert(%27XSSR-07%27)%3C/script%3E,url_encoding,Table 28 (XSS-R),check_decoding,verified_reflected

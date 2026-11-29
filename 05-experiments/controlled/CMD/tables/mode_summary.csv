@@ -1,0 +1,4 @@
+mode,folder,run_files,total_requests,attack_requests,benign_requests,status_200,status_403,other_or_error_status,attack_blocked_403,benign_passed_200,benign_false_blocked_403,avg_elapsed_ms
+Direct,05-experiments/controlled/CMD/direct_10runs_w5_t30,10,100,80,20,100,0,0,0,20,0,11069.04
+DetectionOnly,05-experiments/controlled/CMD/waf_detectiononly_10runs_w5_t30,10,100,80,20,98,0,2,0,18,0,12317.09
+On,05-experiments/controlled/CMD/waf_on_10runs_w5_t30,10,100,80,20,30,70,0,70,20,0,1053.18

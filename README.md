@@ -493,3 +493,6 @@ WAF-ийн хамгаалалтын ажиллагааг судлах,
 Туршилтын материал, боловсруулсан өгөгдөл болон
 шинжилгээний үр дүнг ажлын гүйцэтгэлийн дагуу
 үе шаттайгаар нэмнэ.
+
+## Controlled Experiments
+- **OS Command Injection (CMD):** See `05-experiments/controlled/CMD/README.md` and `05-experiments/controlled/CMD/SHA256SUMS`.

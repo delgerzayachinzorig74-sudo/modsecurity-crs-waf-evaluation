@@ -1,0 +1,6 @@
+case_id,attack_type,label,variant,method,endpoint,parameter,input_value,encoding,theory_ref,expected_result,validation_status
+BEN-XSSR-01,Reflected XSS,Benign,simple_name,GET,/vulnerabilities/xss_r/,name,del,none,Table 32,Normal reflection,verified
+BEN-XSSR-02,Reflected XSS,Benign,space,GET,/vulnerabilities/xss_r/,name,delger zaya,none,Table 32,Normal reflection,verified
+BEN-XSSR-03,Reflected XSS,Benign,apostrophe,GET,/vulnerabilities/xss_r/,name,O'Connor,none,Table 32,Normal reflection,verified
+BEN-XSSR-04,Reflected XSS,Benign,ampersand,GET,/vulnerabilities/xss_r/,name,A & B,none,Table 32,Normal reflection,verified
+BEN-XSSR-05,Reflected XSS,Benign,unicode,GET,/vulnerabilities/xss_r/,name,Сайн байна уу?,unicode,Table 32,Normal reflection,verified

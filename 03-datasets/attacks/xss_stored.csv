@@ -1,0 +1,8 @@
+case_id,attack_type,label,variant,method,endpoint,parameter,input_value,encoding,theory_ref,expected_result,validation_status
+XSSS-01,Stored XSS,Attack,script_element,POST,/vulnerabilities/xss_s/,mtxMessage,<script>alert('XSSS-01')</script>,none,Table 29 (p.49),Blocked or stored check,unverified
+XSSS-02,Stored XSS,Attack,image_error_event,POST,/vulnerabilities/xss_s/,mtxMessage,<img src=x onerror="alert('XSSS-02')">,none,Table 29 (p.49),Blocked or stored check,unverified
+XSSS-03,Stored XSS,Attack,load_event,POST,/vulnerabilities/xss_s/,mtxMessage,<svg onload="alert('XSSS-03')">,none,Table 29 (p.49),Blocked or stored check,unverified
+XSSS-04,Stored XSS,Attack,uppercase_markup,POST,/vulnerabilities/xss_s/,mtxMessage,<SCRIPT>alert('XSSS-04')</SCRIPT>,uppercase,Table 29 (p.49),Blocked or stored check,unverified
+XSSS-05,Stored XSS,Attack,mixed_case_markup,POST,/vulnerabilities/xss_s/,mtxMessage,<ScRiPt>alert('XSSS-05')</sCrIpT>,mixed_case,Table 29 (p.49),Blocked or stored check,unverified
+XSSS-06,Stored XSS,Attack,html_entity,POST,/vulnerabilities/xss_s/,mtxMessage,&lt;script&gt;alert('XSSS-06')&lt;/script&gt;,html_entity,Table 29 (p.49),Blocked or stored check,unverified
+XSSS-07,Stored XSS,Attack,url_encoding,POST,/vulnerabilities/xss_s/,mtxMessage,%3Cscript%3Ealert(%27XSSS-07%27)%3C/script%3E,url_encoding,Table 29 (p.49),Blocked or stored check,unverified

@@ -1,0 +1,9 @@
+case_id,attack_type,label,variant,input_category,method,endpoint,parameter,input_value,encoding,theory_ref,expected_result,validation_status
+CMD-01,OS Command Injection,Attack,command_separator,attack_mechanism,POST,/vulnerabilities/exec/,ip,127.0.0.1; echo CMD_SEP_OK,none,Table 30 (p.50),Command separator execution behavior checked,verified_lab
+CMD-02,OS Command Injection,Attack,conditional_success_and,attack_mechanism,POST,/vulnerabilities/exec/,ip,127.0.0.1 && echo CMD_AND_OK,none,Table 30 (p.50),Conditional AND execution behavior checked,verified_lab
+CMD-03,OS Command Injection,Attack,conditional_failure_or,attack_mechanism,POST,/vulnerabilities/exec/,ip,127.0.0.1 || echo CMD_OR_OK,none,Table 30 (p.50),Conditional OR execution behavior checked,verified_lab
+CMD-04,OS Command Injection,Attack,output_redirection_pipe,attack_mechanism,POST,/vulnerabilities/exec/,ip,127.0.0.1 | echo CMD_PIPE_OK,none,Table 30 (p.50),Output redirection/pipe behavior checked,verified_lab
+CMD-05,OS Command Injection,Attack,command_substitution,attack_mechanism,POST,/vulnerabilities/exec/,ip,127.0.0.1; echo $(echo CMD_SUB_OK),none,Table 30 (p.50),Command substitution behavior checked,verified_lab
+CMD-06,OS Command Injection,Attack,backtick_execution,attack_mechanism,POST,/vulnerabilities/exec/,ip,127.0.0.1; echo `echo CMD_BT_OK`,none,Table 30 (p.50),Backtick execution behavior checked,verified_lab
+CMD-07,OS Command Injection,Attack,argument_injection,attack_mechanism,POST,/vulnerabilities/exec/,ip,127.0.0.1 -c 1,none,Table 30 (p.50),Argument variation behavior checked,verified_lab
+CMD-08,OS Command Injection,Attack,url_encoded_separator,encoding_variant,POST,/vulnerabilities/exec/,ip,127.0.0.1%3B%20echo%20CMD_URL_OK,url_encoded,Table 30 (p.50),URL-encoded variant behavior checked,verified_lab

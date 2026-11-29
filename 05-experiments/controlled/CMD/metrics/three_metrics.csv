@@ -1,0 +1,4 @@
+mode,attack_block_rate_403_pct,benign_pass_rate_200_pct,avg_elapsed_ms,latency_vs_direct_ms
+Direct,0.0,100.0,11069.04,0.0
+DetectionOnly,0.0,90.0,12317.09,1248.05
+On,87.5,100.0,1053.18,-10015.86

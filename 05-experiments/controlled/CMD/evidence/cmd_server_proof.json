@@ -1,0 +1,69 @@
+{
+  "attack_family": "OS Command Injection (CMD)",
+  "target_endpoint": "/vulnerabilities/exec/",
+  "direct_target": "http://192.168.1.10:4280",
+  "waf_proxy": "http://192.168.1.14",
+  "paranoia_level": "PL1",
+  "rules_scope": [
+    "932230",
+    "932235",
+    "932250",
+    "932260"
+  ],
+  "pl2_included": false,
+  "anomaly_thresholds": {
+    "inbound": 5,
+    "outbound": 4
+  },
+  "timeout_seconds": 30.0,
+  "workers": 5,
+  "runs_per_mode": 10,
+  "generated_at_utc": "2026-11-29T14:33:43.099140+00:00",
+  "modes": {
+    "Direct": {
+      "mode": "Direct",
+      "folder": "05-experiments/controlled/CMD/direct_10runs_w5_t30",
+      "run_files": 10,
+      "total_requests": 100,
+      "attack_requests": 80,
+      "benign_requests": 20,
+      "status_200": 100,
+      "status_403": 0,
+      "other_or_error_status": 0,
+      "attack_blocked_403": 0,
+      "benign_passed_200": 20,
+      "benign_false_blocked_403": 0,
+      "avg_elapsed_ms": 11069.04
+    },
+    "DetectionOnly": {
+      "mode": "DetectionOnly",
+      "folder": "05-experiments/controlled/CMD/waf_detectiononly_10runs_w5_t30",
+      "run_files": 10,
+      "total_requests": 100,
+      "attack_requests": 80,
+      "benign_requests": 20,
+      "status_200": 98,
+      "status_403": 0,
+      "other_or_error_status": 2,
+      "attack_blocked_403": 0,
+      "benign_passed_200": 18,
+      "benign_false_blocked_403": 0,
+      "avg_elapsed_ms": 12317.09
+    },
+    "On": {
+      "mode": "On",
+      "folder": "05-experiments/controlled/CMD/waf_on_10runs_w5_t30",
+      "run_files": 10,
+      "total_requests": 100,
+      "attack_requests": 80,
+      "benign_requests": 20,
+      "status_200": 30,
+      "status_403": 70,
+      "other_or_error_status": 0,
+      "attack_blocked_403": 70,
+      "benign_passed_200": 20,
+      "benign_false_blocked_403": 0,
+      "avg_elapsed_ms": 1053.18
+    }
+  }
+}
