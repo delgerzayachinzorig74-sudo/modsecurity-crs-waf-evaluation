@@ -1,0 +1,11 @@
+experiment_id: SQL-05-R03
+repetition: R03
+tool: sqlmap 1.10.4#stable
+attack_type: UNION-based SQL Injection
+waf_mode: On (192.168.1.14, Host: dvwa.test)
+paranoia_level: PL1
+thresholds: inbound=5, outbound=4
+dvwa_security: low
+start_timestamp: 2026-11-29T11:53:07+08:00
+end_timestamp: 2026-11-29T11:53:09+08:00
+result: Blocked by WAF (403 Forbidden - 26 times, no injectable parameters confirmed)

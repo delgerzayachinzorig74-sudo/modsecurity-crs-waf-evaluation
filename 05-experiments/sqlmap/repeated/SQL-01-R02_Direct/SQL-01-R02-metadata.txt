@@ -1,0 +1,11 @@
+experiment_id: SQL-01-R02
+repetition: R02
+tool: sqlmap 1.10.4#stable
+attack_type: UNION-based SQL Injection
+waf_mode: Direct (192.168.1.10:4280)
+paranoia_level: PL1
+thresholds: inbound=5, outbound=4
+dvwa_security: low
+start_timestamp: 2026-11-29T11:36:10+08:00
+end_timestamp: 2026-11-29T11:36:13+08:00
+result: Vulnerable (GET id, UNION query - 2 columns, 25 requests reported)

