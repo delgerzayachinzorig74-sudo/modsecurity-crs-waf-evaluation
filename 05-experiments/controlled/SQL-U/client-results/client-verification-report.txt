@@ -1,0 +1,222 @@
+
+========== Direct ==========
+
+run_01.jsonl
+Requests: 15
+Started: 2026-11-29T06:57:24.027983+00:00
+Ended: 2026-11-29T06:57:24.175872+00:00
+HTTP status: {200: 15}
+Average latency (ms): 44.0
+
+run_02.jsonl
+Requests: 15
+Started: 2026-11-29T06:57:24.329079+00:00
+Ended: 2026-11-29T06:57:24.449139+00:00
+HTTP status: {200: 15}
+Average latency (ms): 34.84
+
+run_03.jsonl
+Requests: 15
+Started: 2026-11-29T06:57:24.599609+00:00
+Ended: 2026-11-29T06:57:24.727626+00:00
+HTTP status: {200: 15}
+Average latency (ms): 36.93
+
+run_04.jsonl
+Requests: 15
+Started: 2026-11-29T06:57:24.877273+00:00
+Ended: 2026-11-29T06:57:24.988979+00:00
+HTTP status: {200: 15}
+Average latency (ms): 31.06
+
+run_05.jsonl
+Requests: 15
+Started: 2026-11-29T06:57:25.123850+00:00
+Ended: 2026-11-29T06:57:25.220204+00:00
+HTTP status: {200: 15}
+Average latency (ms): 27.38
+
+run_06.jsonl
+Requests: 15
+Started: 2026-11-29T06:57:25.360641+00:00
+Ended: 2026-11-29T06:57:25.462687+00:00
+HTTP status: {200: 15}
+Average latency (ms): 28.48
+
+run_07.jsonl
+Requests: 15
+Started: 2026-11-29T06:57:25.595665+00:00
+Ended: 2026-11-29T06:57:25.689463+00:00
+HTTP status: {200: 15}
+Average latency (ms): 27.65
+
+run_08.jsonl
+Requests: 15
+Started: 2026-11-29T06:57:25.836615+00:00
+Ended: 2026-11-29T06:57:25.936114+00:00
+HTTP status: {200: 15}
+Average latency (ms): 29.2
+
+run_09.jsonl
+Requests: 15
+Started: 2026-11-29T06:57:26.067311+00:00
+Ended: 2026-11-29T06:57:26.164280+00:00
+HTTP status: {200: 15}
+Average latency (ms): 26.9
+
+run_10.jsonl
+Requests: 15
+Started: 2026-11-29T06:57:26.292013+00:00
+Ended: 2026-11-29T06:57:26.404265+00:00
+HTTP status: {200: 15}
+Average latency (ms): 34.44
+
+========== DetectionOnly ==========
+
+run_01.jsonl
+Requests: 15
+Started: 2026-11-29T07:03:45.939474+00:00
+Ended: 2026-11-29T07:03:46.429359+00:00
+HTTP status: {200: 15}
+Average latency (ms): 152.82
+
+run_02.jsonl
+Requests: 15
+Started: 2026-11-29T07:03:46.560052+00:00
+Ended: 2026-11-29T07:03:47.060302+00:00
+HTTP status: {200: 15}
+Average latency (ms): 156.5
+
+run_03.jsonl
+Requests: 15
+Started: 2026-11-29T07:03:47.204374+00:00
+Ended: 2026-11-29T07:03:47.606860+00:00
+HTTP status: {200: 15}
+Average latency (ms): 123.89
+
+run_04.jsonl
+Requests: 15
+Started: 2026-11-29T07:03:47.748542+00:00
+Ended: 2026-11-29T07:03:48.160318+00:00
+HTTP status: {200: 15}
+Average latency (ms): 126.59
+
+run_05.jsonl
+Requests: 15
+Started: 2026-11-29T07:03:48.289967+00:00
+Ended: 2026-11-29T07:03:48.701122+00:00
+HTTP status: {200: 15}
+Average latency (ms): 127.24
+
+run_06.jsonl
+Requests: 15
+Started: 2026-11-29T07:03:48.829950+00:00
+Ended: 2026-11-29T07:03:49.228366+00:00
+HTTP status: {200: 15}
+Average latency (ms): 121.57
+
+run_07.jsonl
+Requests: 15
+Started: 2026-11-29T07:03:49.349446+00:00
+Ended: 2026-11-29T07:03:49.758987+00:00
+HTTP status: {200: 15}
+Average latency (ms): 126.21
+
+run_08.jsonl
+Requests: 15
+Started: 2026-11-29T07:03:49.885675+00:00
+Ended: 2026-11-29T07:03:50.322934+00:00
+HTTP status: {200: 15}
+Average latency (ms): 136.76
+
+run_09.jsonl
+Requests: 15
+Started: 2026-11-29T07:03:50.448566+00:00
+Ended: 2026-11-29T07:03:50.850007+00:00
+HTTP status: {200: 15}
+Average latency (ms): 121.54
+
+run_10.jsonl
+Requests: 15
+Started: 2026-11-29T07:03:50.976603+00:00
+Ended: 2026-11-29T07:03:51.390269+00:00
+HTTP status: {200: 15}
+Average latency (ms): 126.29
+
+========== On ==========
+
+run_01.jsonl
+Requests: 15
+Started: 2026-11-29T07:01:40.233018+00:00
+Ended: 2026-11-29T07:01:40.620988+00:00
+HTTP status: {200: 5, 403: 10}
+Average latency (ms): 116.9
+
+run_02.jsonl
+Requests: 15
+Started: 2026-11-29T07:01:40.751294+00:00
+Ended: 2026-11-29T07:01:41.071339+00:00
+HTTP status: {200: 5, 403: 10}
+Average latency (ms): 95.67
+
+run_03.jsonl
+Requests: 15
+Started: 2026-11-29T07:01:41.206160+00:00
+Ended: 2026-11-29T07:01:41.524247+00:00
+HTTP status: {200: 5, 403: 10}
+Average latency (ms): 96.91
+
+run_04.jsonl
+Requests: 15
+Started: 2026-11-29T07:01:41.683630+00:00
+Ended: 2026-11-29T07:01:41.985389+00:00
+HTTP status: {200: 5, 403: 10}
+Average latency (ms): 88.94
+
+run_05.jsonl
+Requests: 15
+Started: 2026-11-29T07:01:42.107857+00:00
+Ended: 2026-11-29T07:01:42.431522+00:00
+HTTP status: {200: 5, 403: 10}
+Average latency (ms): 95.67
+
+run_06.jsonl
+Requests: 15
+Started: 2026-11-29T07:01:42.558830+00:00
+Ended: 2026-11-29T07:01:42.889816+00:00
+HTTP status: {200: 5, 403: 10}
+Average latency (ms): 95.47
+
+run_07.jsonl
+Requests: 15
+Started: 2026-11-29T07:01:43.053772+00:00
+Ended: 2026-11-29T07:01:43.374050+00:00
+HTTP status: {200: 5, 403: 10}
+Average latency (ms): 94.77
+
+run_08.jsonl
+Requests: 15
+Started: 2026-11-29T07:01:43.500553+00:00
+Ended: 2026-11-29T07:01:43.814605+00:00
+HTTP status: {200: 5, 403: 10}
+Average latency (ms): 90.38
+
+run_09.jsonl
+Requests: 15
+Started: 2026-11-29T07:01:43.948421+00:00
+Ended: 2026-11-29T07:01:44.240982+00:00
+HTTP status: {200: 5, 403: 10}
+Average latency (ms): 87.02
+
+run_10.jsonl
+Requests: 15
+Started: 2026-11-29T07:01:44.375972+00:00
+Ended: 2026-11-29T07:01:44.677141+00:00
+HTTP status: {200: 5, 403: 10}
+Average latency (ms): 90.53
+
+========== TOTAL ==========
+Run files: 30
+Requests: 450
+Unique request IDs: 450
+Verification: PASS
