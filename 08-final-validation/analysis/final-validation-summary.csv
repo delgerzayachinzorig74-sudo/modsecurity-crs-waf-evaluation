@@ -1,0 +1,9 @@
+metric,value,unit,qualification
+Total requests per mode,43,requests,
+Attack-labelled requests,21,requests,
+Benign requests,22,requests,
+Blocked attack-labelled requests,16,requests,
+Attack-labelled blocking rate,76.1905,%,Mechanism validation pending
+FPR,0,%,0 of 22 benign requests blocked
+Audit correlation,100,%,43 of 43
+RPLO,1.9657,ms,Previous dedicated T05 measurement
