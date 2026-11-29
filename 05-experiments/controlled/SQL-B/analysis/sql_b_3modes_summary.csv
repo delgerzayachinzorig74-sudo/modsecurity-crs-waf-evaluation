@@ -1,0 +1,7 @@
+mode,label,requests,http_200,http_403,http_404,avg_ms
+Direct,Attack,100,70,0,30,31.32
+Direct,Benign,50,10,0,40,20.15
+DetectionOnly,Attack,100,70,0,30,169.6
+DetectionOnly,Benign,50,10,0,40,160.46
+On,Attack,100,0,100,0,90.64
+On,Benign,50,10,0,40,162.09

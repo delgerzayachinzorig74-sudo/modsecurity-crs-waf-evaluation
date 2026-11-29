@@ -1,0 +1,5 @@
+mode,label,requests,waf_denied,blocking_rate_pct,threshold_exceeded,threshold_exceeded_pct,direct_avg_ms,waf_avg_ms,latency_overhead_ms
+DetectionOnly,Attack,100,0,0.0,100,100.0,31.32,169.6,138.27
+DetectionOnly,Benign,50,0,0.0,0,0.0,20.15,160.46,140.32
+On,Attack,100,100,100.0,100,100.0,31.32,90.64,59.31
+On,Benign,50,0,0.0,0,0.0,20.15,162.09,141.94
