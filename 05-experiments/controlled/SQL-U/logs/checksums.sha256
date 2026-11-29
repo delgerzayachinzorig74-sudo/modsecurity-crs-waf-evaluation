@@ -1,0 +1,4 @@
+7dd5aaf5e7ab85787e84ccc4911f757458ce6cc69ec86570231edf790133cc74  detectiononly/nginx-access.log
+cf3f1f69fbf5dc677b5d31f808ebe9d736d17a6e0b81531b30e8cc4b26596dde  detectiononly/modsec-audit.log
+3303456e1ba70bb85f5561102b2112e9a47161e94c8f555dd97cd78cf4d161e8  on/nginx-access.log
+71d431a7a6f41232101f6c65f44b501e75666685c9a8e9cdbddf2fe432b88f7e  on/modsec-audit.log
