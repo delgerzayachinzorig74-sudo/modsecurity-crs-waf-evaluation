@@ -1,0 +1,7 @@
+dataset,mode,label,requests,http_200,http_403,avg_ms,p50_ms,max_ms
+SQL-U,Direct,Attack,100,100,0,37.02,33.48,104.95
+SQL-U,Direct,Benign,50,50,0,22.22,21.87,36.52
+SQL-U,DetectionOnly,Attack,100,100,0,139.32,132.21,240.87
+SQL-U,DetectionOnly,Benign,50,50,0,117.18,119.25,158.63
+SQL-U,On,Attack,100,0,100,76.18,79.63,130.63
+SQL-U,On,Benign,50,50,0,133.3,130.87,162.95

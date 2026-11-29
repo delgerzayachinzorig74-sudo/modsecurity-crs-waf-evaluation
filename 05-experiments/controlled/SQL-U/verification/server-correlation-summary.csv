@@ -1,0 +1,3 @@
+mode,client_requests,nginx_matched,nginx_missing,nginx_duplicates,modsec_matched,modsec_missing,modsec_duplicates
+DetectionOnly,150,150,0,0,150,0,0
+On,150,150,0,0,150,0,0

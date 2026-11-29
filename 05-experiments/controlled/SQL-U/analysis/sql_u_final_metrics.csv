@@ -1,0 +1,11 @@
+metric,mode,value,unit
+Attack blocking efficiency,On,100,percent
+Request processing latency overhead - benign,DetectionOnly,94.96,ms
+Request processing latency overhead - benign,On,111.08,ms
+Request processing latency overhead - attack,DetectionOnly,102.30,ms
+Request processing latency overhead - attack,On,39.16,ms
+False positive rate - blocking decision,On,0,percent
+False positive rate - threshold crossing,DetectionOnly,0,percent
+False positive rate - threshold crossing,On,0,percent
+Benign protocol rule match rate,DetectionOnly,100,percent
+Benign protocol rule match rate,On,100,percent

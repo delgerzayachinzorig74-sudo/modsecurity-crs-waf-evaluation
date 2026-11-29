@@ -1,0 +1,58 @@
+Total audit records: 300
+Complete transactions: 300
+Score records: 300
+HTTP status matches: 300
+
+========== DetectionOnly / Attack ==========
+Requests: 100
+WAF denied: 0
+Rule 920350: 100
+Rule 949110: 100
+Score distribution: {18: 60, 28: 40}
+Rule frequencies:
+  1000001: 100
+  920350: 100
+  942100: 100
+  942140: 40
+  942151: 40
+  942190: 100
+  942360: 100
+  949110: 100
+
+========== DetectionOnly / Benign ==========
+Requests: 50
+WAF denied: 0
+Rule 920350: 50
+Rule 949110: 0
+Score distribution: {3: 50}
+Rule frequencies:
+  1000001: 50
+  920350: 50
+
+========== On / Attack ==========
+Requests: 100
+WAF denied: 100
+Rule 920350: 100
+Rule 949110: 100
+Score distribution: {18: 60, 28: 40}
+Rule frequencies:
+  1000001: 100
+  920350: 100
+  942100: 100
+  942140: 40
+  942151: 40
+  942190: 100
+  942360: 100
+  949110: 100
+
+========== On / Benign ==========
+Requests: 50
+WAF denied: 0
+Rule 920350: 50
+Rule 949110: 0
+Score distribution: {3: 50}
+Rule frequencies:
+  1000001: 50
+  920350: 50
+
+Saved: 05-experiments/controlled/SQL-U/analysis/sql_u_audit_analysis.csv

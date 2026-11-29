@@ -1,0 +1,7 @@
+rule_id,phase,severity,inbound_score,category
+920350,1,WARNING,3,Protocol enforcement
+942100,2,CRITICAL,5,SQL Injection
+942140,2,CRITICAL,5,SQL Injection
+942151,2,CRITICAL,5,SQL Injection
+942190,2,CRITICAL,5,SQL Injection
+942360,2,CRITICAL,5,SQL Injection

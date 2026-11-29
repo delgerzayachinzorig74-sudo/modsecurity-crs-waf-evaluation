@@ -39,3 +39,12 @@ secrets.json
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Controlled experiment private evidence
+*.log
+*.pcap
+*.pcapng
+*.har
+
+# Raw experiment data
+*.jsonl
