@@ -1,0 +1,27 @@
+Experiment: Local File Inclusion
+Date: 2026-11-29
+Container: dvwa-dvwa-1
+PHP version: 8.5.12
+DVWA module: /var/www/html/vulnerabilities/fi
+Parameter: page
+Function: include($file)
+
+PHP CLI configuration:
+allow_url_fopen: On
+allow_url_include: Off
+open_basedir: no value
+
+Laboratory directory: /tmp/waf-lfi-lab
+
+File: marker.txt
+Size: 26 bytes
+Content: WAF_LFI_LAB_TEXT_20261129
+SHA256: ae6dba31eb4ea990205377254966266d57120edcdffcb11baf2fcfeb034c44a2
+
+File: marker.php
+Size: 25 bytes
+Content: WAF_LFI_LAB_PHP_20261129
+SHA256: df0d3279c5d509dac0a469457afedb794f8fcb12a1de75f7d62c754ae9ddf1e0
+
+Read access by www-data: PASS
+HTTP inclusion validation: PENDING

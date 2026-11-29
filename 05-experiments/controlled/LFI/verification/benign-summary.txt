@@ -1,0 +1,13 @@
+Module: Local File Inclusion
+Condition: Direct
+DVWA security level: Low
+
+Total benign cases: 3
+HTTP 200 responses: 3
+Response size: 5211 bytes per case
+Identical response SHA256: YES
+PHP warning or fatal error detected: NO
+Login redirect detected: NO
+
+Application response validation: PASS
+Server-side raw URI verification: PENDING

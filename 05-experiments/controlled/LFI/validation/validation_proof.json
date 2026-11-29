@@ -1,0 +1,13 @@
+{
+  "total_rows_across_3_modes": 300,
+  "expected_total_rows": 300,
+  "all_300_requests_completed": true,
+  "login_redirects_total": 0,
+  "transport_errors_total": 0,
+  "waf_blocked_403_total": 70,
+  "on_mode_waf_blocked_403": 70,
+  "on_mode_benign_passed_200": 30,
+  "on_mode_benign_false_blocks_403": 0,
+  "on_mode_false_positive_rate_pct": 0.0,
+  "extra_benign_measurement_excluded_from_main_300": true
+}

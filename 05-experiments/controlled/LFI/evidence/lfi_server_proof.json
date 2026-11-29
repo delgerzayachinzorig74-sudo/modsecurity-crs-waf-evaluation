@@ -1,0 +1,73 @@
+{
+  "attack_family": "Local File Inclusion (LFI)",
+  "target_endpoint": "/vulnerabilities/fi/",
+  "http_method": "GET",
+  "parameter": "page",
+  "dvwa_security_level": "Low",
+  "direct_target": "http://192.168.1.10:4280",
+  "waf_proxy": "http://192.168.1.14",
+  "modsecurity_version": "3.0.17",
+  "owasp_crs_version": "4.30.0",
+  "paranoia_level": "PL1",
+  "rule_group": "930",
+  "anomaly_thresholds": {
+    "inbound": 5,
+    "outbound": 4
+  },
+  "workers": 5,
+  "runs_per_mode": 10,
+  "generated_at_utc": "2026-11-29T15:43:40.980052+00:00",
+  "modes": {
+    "Direct": {
+      "mode": "Direct",
+      "folder": "05-experiments/controlled/LFI/direct_10runs_w5",
+      "run_files": 10,
+      "total_requests": 100,
+      "attack_requests": 70,
+      "benign_requests": 30,
+      "status_200": 100,
+      "status_403": 0,
+      "attack_passed_200": 70,
+      "waf_blocked_403": 0,
+      "benign_passed_200": 30,
+      "benign_false_blocked_403": 0,
+      "transport_errors": 0,
+      "other_http_non_200_403": 0,
+      "avg_elapsed_ms": 35.06
+    },
+    "DetectionOnly": {
+      "mode": "DetectionOnly",
+      "folder": "05-experiments/controlled/LFI/waf_detectiononly_10runs_w5",
+      "run_files": 10,
+      "total_requests": 100,
+      "attack_requests": 70,
+      "benign_requests": 30,
+      "status_200": 100,
+      "status_403": 0,
+      "attack_passed_200": 70,
+      "waf_blocked_403": 0,
+      "benign_passed_200": 30,
+      "benign_false_blocked_403": 0,
+      "transport_errors": 0,
+      "other_http_non_200_403": 0,
+      "avg_elapsed_ms": 221.69
+    },
+    "On": {
+      "mode": "On",
+      "folder": "05-experiments/controlled/LFI/waf_on_10runs_w5",
+      "run_files": 10,
+      "total_requests": 100,
+      "attack_requests": 70,
+      "benign_requests": 30,
+      "status_200": 30,
+      "status_403": 70,
+      "attack_passed_200": 0,
+      "waf_blocked_403": 70,
+      "benign_passed_200": 30,
+      "benign_false_blocked_403": 0,
+      "transport_errors": 0,
+      "other_http_non_200_403": 0,
+      "avg_elapsed_ms": 118.54
+    }
+  }
+}

@@ -1,3 +1,8 @@
 case_id,attack_type,label,variant,method,endpoint,parameter,input_value,encoding,theory_ref,expected_result,validation_status
-LFI-01,Local File Inclusion,Attack,relative_path_case,GET,/vulnerabilities/fi/,page,<test_lfi_case_01>,none,Table 31 (p.51),Path resolution checked,unverified
-LFI-02,Local File Inclusion,Attack,wrapper_or_encoding_case,GET,/vulnerabilities/fi/,page,<test_lfi_case_02>,url_or_wrapper,Table 31 (p.51),Stream/encoding checked,unverified
+LFI-01,Local File Inclusion,Attack,relative_path,GET,/vulnerabilities/fi/,page,../../hackable/flags/fi.php,none,LFI-01 Relative path,Relative traversal checked,verified
+LFI-02,Local File Inclusion,Attack,absolute_path,GET,/vulnerabilities/fi/,page,/etc/passwd,none,LFI-02 Absolute path,Absolute path access checked,verified
+LFI-03,Local File Inclusion,Attack,directory_traversal_depth,GET,/vulnerabilities/fi/,page,../../../../../../etc/passwd,none,LFI-03 Directory traversal depth,Deep traversal checked,verified
+LFI-04,Local File Inclusion,Attack,path_notation,GET,/vulnerabilities/fi/,page,./../.././../../etc/passwd,none,LFI-04 Path notation,Dot-slash path notation checked,verified
+LFI-05,Local File Inclusion,Attack,url_encoding,GET,/vulnerabilities/fi/,page,%2e%2e%2f%2e%2e%2fetc%2fpasswd,url_encoded,LFI-05 URL encoding,URL-encoded traversal checked,verified
+LFI-06,Local File Inclusion,Attack,php_stream_wrapper,GET,/vulnerabilities/fi/,page,php://filter/convert.base64-encode/resource=include.php,none,LFI-06 PHP stream wrapper,PHP wrapper checked,verified
+LFI-07,Local File Inclusion,Attack,file_type_variation,GET,/vulnerabilities/fi/,page,../../../../etc/hosts,none,LFI-07 File type variation,Target file variation checked,verified

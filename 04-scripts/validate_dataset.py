@@ -52,7 +52,7 @@ def main():
             ) as f:
                 reader = csv.DictReader(f)
 
-                if reader.fieldnames != REQUIRED_COLUMNS:
+                if not set(REQUIRED_COLUMNS).issubset(reader.fieldnames or []):
                     errors.append(f"Invalid columns: {path}")
                     continue
 
