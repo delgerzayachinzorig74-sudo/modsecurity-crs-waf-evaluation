@@ -1,0 +1,15 @@
+2026/11/29 11:40:42 [notice] 1080#1080: ModSecurity-nginx v1.0.4 (rules loaded inline/local/remote: 0/855/0)
+2026/11/29 11:40:42 [notice] 1080#1080: libmodsecurity3 version 3.0.17
+2026/11/29 11:40:43 [notice] 800#800: signal 1 (SIGHUP) received from 1087, reconfiguring
+2026/11/29 11:40:43 [notice] 800#800: reconfiguring
+2026/11/29 11:40:43 [notice] 800#800: ModSecurity-nginx v1.0.4 (rules loaded inline/local/remote: 0/855/0)
+2026/11/29 11:40:43 [notice] 800#800: libmodsecurity3 version 3.0.17
+2026/11/29 11:40:43 [notice] 800#800: using the "epoll" event method
+2026/11/29 11:40:43 [notice] 800#800: start worker processes
+2026/11/29 11:40:43 [notice] 800#800: start worker process 1090
+2026/11/29 11:40:44 [notice] 803#803: gracefully shutting down
+2026/11/29 11:40:44 [notice] 803#803: exiting
+2026/11/29 11:40:44 [notice] 803#803: exit
+2026/11/29 11:40:44 [notice] 800#800: signal 17 (SIGCHLD) received from 803
+2026/11/29 11:40:44 [notice] 800#800: worker process 803 exited with code 0
+2026/11/29 11:40:44 [notice] 800#800: signal 29 (SIGIO) received
