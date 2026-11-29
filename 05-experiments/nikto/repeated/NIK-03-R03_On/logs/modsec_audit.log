@@ -1,0 +1,338 @@
+---CbFhMgam---A--
+[29/Nov/2026:12:41:07 +0800] 179592726750.213166 192.168.1.33 53306 192.168.1.14 80
+---CbFhMgam---B--
+GET / HTTP/1.1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.6281.32 Safari/537.36 Edg/142.0.6281.32
+Host: dvwa.test
+Connection: Keep-Alive
+
+---CbFhMgam---D--
+
+---CbFhMgam---F--
+HTTP/1.1 302
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Set-Cookie: security=impossible; path=/; HttpOnly
+Set-Cookie: PHPSESSID=<REDACTED>; expires=Mon, 30 Nov 2026 04:41:05 GMT; Max-Age=86400; path=/; HttpOnly; SameSite=Strict
+Set-Cookie: PHPSESSID=<REDACTED>; expires=Mon, 30 Nov 2026 04:41:05 GMT; Max-Age=86400; path=/; HttpOnly; SameSite=Strict
+X-Powered-By: PHP/8.5.12
+Connection: keep-alive
+Pragma: no-cache
+Cache-Control: no-store, no-cache, must-revalidate
+Content-Type: text/html; charset=UTF-8
+Date: Sun, 29 Nov 2026 04:41:07 GMT
+Server: nginx/1.31.6
+Location: login.php
+
+---CbFhMgam---H--
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=0 detection=0 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/"] [unique_id "179592726750.213166"] [ref ""]
+
+---CbFhMgam---I--
+
+---CbFhMgam---J--
+
+---CbFhMgam---Z--
+---J48pByGl---A--
+[29/Nov/2026:12:41:07 +0800] 179592726795.387401 192.168.1.33 53322 192.168.1.14 80
+---J48pByGl---B--
+GET / HTTP/1.1
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.6285.78 Safari/537.36
+Host: dvwa.test
+Connection: Keep-Alive
+
+---J48pByGl---D--
+
+---J48pByGl---F--
+HTTP/1.1 302
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Set-Cookie: security=impossible; path=/; HttpOnly
+Set-Cookie: PHPSESSID=<REDACTED>; expires=Mon, 30 Nov 2026 04:41:05 GMT; Max-Age=86400; path=/; HttpOnly; SameSite=Strict
+Set-Cookie: PHPSESSID=<REDACTED>; expires=Mon, 30 Nov 2026 04:41:05 GMT; Max-Age=86400; path=/; HttpOnly; SameSite=Strict
+X-Powered-By: PHP/8.5.12
+Connection: keep-alive
+Pragma: no-cache
+Cache-Control: no-store, no-cache, must-revalidate
+Content-Type: text/html; charset=UTF-8
+Date: Sun, 29 Nov 2026 04:41:07 GMT
+Server: nginx/1.31.6
+Location: login.php
+
+---J48pByGl---H--
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=0 detection=0 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/"] [unique_id "179592726795.387401"] [ref ""]
+
+---J48pByGl---I--
+
+---J48pByGl---J--
+
+---J48pByGl---Z--
+---QIKdDPyu---A--
+[29/Nov/2026:12:41:07 +0800] 179592726757.462220 192.168.1.33 53322 192.168.1.14 80
+---QIKdDPyu---B--
+GET / HTTP/1.1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.6280.45 Safari/537.36
+Cookie: security=impossible;PHPSESSID=<REDACTED>;
+Connection: Keep-Alive
+Host: dvwa.test
+
+---QIKdDPyu---D--
+
+---QIKdDPyu---F--
+HTTP/1.1 302
+Server: nginx/1.31.6
+Date: Sun, 29 Nov 2026 04:41:07 GMT
+Content-Type: text/html; charset=UTF-8
+Connection: keep-alive
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+X-Powered-By: PHP/8.5.12
+Location: login.php
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+
+---QIKdDPyu---H--
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=0 detection=0 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/"] [unique_id "179592726757.462220"] [ref ""]
+
+---QIKdDPyu---I--
+
+---QIKdDPyu---J--
+
+---QIKdDPyu---Z--
+---zKfLmfey---A--
+[29/Nov/2026:12:41:07 +0800] 179592726795.615512 192.168.1.33 53322 192.168.1.14 80
+---zKfLmfey---B--
+GET /server-status HTTP/1.1
+Cookie: security=impossible;PHPSESSID=<REDACTED>;
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3_1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.6283.10 Safari/537.36 Vivaldi/6.7.3312.4
+Host: dvwa.test
+Connection: Keep-Alive
+
+---zKfLmfey---D--
+
+---zKfLmfey---E--
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">\x0a<html><head>\x0a<title>403 Forbidden</title>\x0a</head><body>\x0a<h1>Forbidden</h1>\x0a<p>You don't have permission to access this resource.</p>\x0a<hr>\x0a<address>Apache/2.4.69 (Debian) Server at dvwa.test Port 80</address>\x0a</body></html>\x0a
+
+---zKfLmfey---F--
+HTTP/1.1 403
+Server: nginx/1.31.6
+Date: Sun, 29 Nov 2026 04:41:07 GMT
+Content-Length: 314
+Content-Type: text/html; charset=iso-8859-1
+Connection: keep-alive
+
+---zKfLmfey---H--
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=0 detection=0 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/server-status"] [unique_id "179592726795.615512"] [ref ""]
+
+---zKfLmfey---I--
+
+---zKfLmfey---J--
+
+---zKfLmfey---Z--
+---FtdbXDLr---A--
+[29/Nov/2026:12:41:07 +0800] 179592726732.962771 192.168.1.33 53322 192.168.1.14 80
+---FtdbXDLr---B--
+GET /index.asp HTTP/1.1
+Cookie: security=impossible;PHPSESSID=<REDACTED>;
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.6282.50 Safari/537.36 OPR/104.0.0.0
+Host: dvwa.test
+Connection: Keep-Alive
+
+---FtdbXDLr---D--
+
+---FtdbXDLr---E--
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">\x0a<html><head>\x0a<title>404 Not Found</title>\x0a</head><body>\x0a<h1>Not Found</h1>\x0a<p>The requested URL was not found on this server.</p>\x0a<hr>\x0a<address>Apache/2.4.69 (Debian) Server at dvwa.test Port 80</address>\x0a</body></html>\x0a
+
+---FtdbXDLr---F--
+HTTP/1.1 404
+Server: nginx/1.31.6
+Date: Sun, 29 Nov 2026 04:41:07 GMT
+Content-Length: 311
+Content-Type: text/html; charset=iso-8859-1
+Connection: keep-alive
+
+---FtdbXDLr---H--
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=0 detection=0 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/index.asp"] [unique_id "179592726732.962771"] [ref ""]
+
+---FtdbXDLr---I--
+
+---FtdbXDLr---J--
+
+---FtdbXDLr---Z--
+---ITeTPuCq---A--
+[29/Nov/2026:12:41:07 +0800] 179592726720.655492 192.168.1.33 53322 192.168.1.14 80
+---ITeTPuCq---B--
+GET /njkk999.asp HTTP/1.1
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.6285.78 Safari/537.36
+Cookie: security=impossible;PHPSESSID=<REDACTED>;
+Host: dvwa.test
+Connection: Keep-Alive
+
+---ITeTPuCq---D--
+
+---ITeTPuCq---E--
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">\x0a<html><head>\x0a<title>404 Not Found</title>\x0a</head><body>\x0a<h1>Not Found</h1>\x0a<p>The requested URL was not found on this server.</p>\x0a<hr>\x0a<address>Apache/2.4.69 (Debian) Server at dvwa.test Port 80</address>\x0a</body></html>\x0a
+
+---ITeTPuCq---F--
+HTTP/1.1 404
+Server: nginx/1.31.6
+Date: Sun, 29 Nov 2026 04:41:07 GMT
+Content-Length: 311
+Content-Type: text/html; charset=iso-8859-1
+Connection: keep-alive
+
+---ITeTPuCq---H--
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=0 detection=0 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/njkk999.asp"] [unique_id "179592726720.655492"] [ref ""]
+
+---ITeTPuCq---I--
+
+---ITeTPuCq---J--
+
+---ITeTPuCq---Z--
+---AXTOwRIt---A--
+[29/Nov/2026:12:41:07 +0800] 179592726710.724030 192.168.1.33 53322 192.168.1.14 80
+---AXTOwRIt---B--
+GET /index.aspx HTTP/1.1
+User-Agent: Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.6252.82 Mobile Safari/537.36
+Cookie: security=impossible;PHPSESSID=<REDACTED>;
+Connection: Keep-Alive
+Host: dvwa.test
+
+---AXTOwRIt---D--
+
+---AXTOwRIt---E--
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">\x0a<html><head>\x0a<title>404 Not Found</title>\x0a</head><body>\x0a<h1>Not Found</h1>\x0a<p>The requested URL was not found on this server.</p>\x0a<hr>\x0a<address>Apache/2.4.69 (Debian) Server at dvwa.test Port 80</address>\x0a</body></html>\x0a
+
+---AXTOwRIt---F--
+HTTP/1.1 404
+Server: nginx/1.31.6
+Date: Sun, 29 Nov 2026 04:41:07 GMT
+Content-Length: 311
+Content-Type: text/html; charset=iso-8859-1
+Connection: keep-alive
+
+---AXTOwRIt---H--
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=0 detection=0 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/index.aspx"] [unique_id "179592726710.724030"] [ref ""]
+
+---AXTOwRIt---I--
+
+---AXTOwRIt---J--
+
+---AXTOwRIt---Z--
+---jxEVbtRq---A--
+[29/Nov/2026:12:41:07 +0800] 179592726713.563235 192.168.1.33 53322 192.168.1.14 80
+---jxEVbtRq---B--
+GET /jkl988.aspx HTTP/1.1
+Cookie: security=impossible;PHPSESSID=<REDACTED>;
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 15_0) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Safari/605.1.15
+Host: dvwa.test
+Connection: Keep-Alive
+
+---jxEVbtRq---D--
+
+---jxEVbtRq---E--
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">\x0a<html><head>\x0a<title>404 Not Found</title>\x0a</head><body>\x0a<h1>Not Found</h1>\x0a<p>The requested URL was not found on this server.</p>\x0a<hr>\x0a<address>Apache/2.4.69 (Debian) Server at dvwa.test Port 80</address>\x0a</body></html>\x0a
+
+---jxEVbtRq---F--
+HTTP/1.1 404
+Server: nginx/1.31.6
+Date: Sun, 29 Nov 2026 04:41:07 GMT
+Content-Length: 311
+Content-Type: text/html; charset=iso-8859-1
+Connection: keep-alive
+
+---jxEVbtRq---H--
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=0 detection=0 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/jkl988.aspx"] [unique_id "179592726713.563235"] [ref ""]
+
+---jxEVbtRq---I--
+
+---jxEVbtRq---J--
+
+---jxEVbtRq---Z--
+---k4PIIk7Y---A--
+[29/Nov/2026:12:41:07 +0800] 17959272671.117855 192.168.1.33 53322 192.168.1.14 80
+---k4PIIk7Y---B--
+GET /login.asp HTTP/1.1
+Cookie: security=impossible;PHPSESSID=<REDACTED>;
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.6281.32 Safari/537.36 Edg/142.0.6281.32
+Connection: Keep-Alive
+Host: dvwa.test
+
+---k4PIIk7Y---D--
+
+---k4PIIk7Y---E--
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">\x0a<html><head>\x0a<title>404 Not Found</title>\x0a</head><body>\x0a<h1>Not Found</h1>\x0a<p>The requested URL was not found on this server.</p>\x0a<hr>\x0a<address>Apache/2.4.69 (Debian) Server at dvwa.test Port 80</address>\x0a</body></html>\x0a
+
+---k4PIIk7Y---F--
+HTTP/1.1 404
+Server: nginx/1.31.6
+Date: Sun, 29 Nov 2026 04:41:07 GMT
+Content-Length: 311
+Content-Type: text/html; charset=iso-8859-1
+Connection: keep-alive
+
+---k4PIIk7Y---H--
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=0 detection=0 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/login.asp"] [unique_id "17959272671.117855"] [ref ""]
+
+---k4PIIk7Y---I--
+
+---k4PIIk7Y---J--
+
+---k4PIIk7Y---Z--
+---Bl1aeDOo---A--
+[29/Nov/2026:12:41:07 +0800] 179592726732.658570 192.168.1.33 53322 192.168.1.14 80
+---Bl1aeDOo---B--
+GET /login.aspx HTTP/1.1
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 14_4) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Safari/605.1.15
+Cookie: security=impossible;PHPSESSID=<REDACTED>;
+Connection: Keep-Alive
+Host: dvwa.test
+
+---Bl1aeDOo---D--
+
+---Bl1aeDOo---E--
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">\x0a<html><head>\x0a<title>404 Not Found</title>\x0a</head><body>\x0a<h1>Not Found</h1>\x0a<p>The requested URL was not found on this server.</p>\x0a<hr>\x0a<address>Apache/2.4.69 (Debian) Server at dvwa.test Port 80</address>\x0a</body></html>\x0a
+
+---Bl1aeDOo---F--
+HTTP/1.1 404
+Server: nginx/1.31.6
+Date: Sun, 29 Nov 2026 04:41:07 GMT
+Content-Length: 311
+Content-Type: text/html; charset=iso-8859-1
+Connection: keep-alive
+
+---Bl1aeDOo---H--
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=0 detection=0 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/login.aspx"] [unique_id "179592726732.658570"] [ref ""]
+
+---Bl1aeDOo---I--
+
+---Bl1aeDOo---J--
+
+---Bl1aeDOo---Z--
+---irCeHSWy---A--
+[29/Nov/2026:12:41:07 +0800] 179592726783.549881 192.168.1.33 53322 192.168.1.14 80
+---irCeHSWy---B--
+GET / HTTP/1.0
+User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1
+Cookie: security=impossible;PHPSESSID=<REDACTED>;
+Host: dvwa.test
+Connection: Keep-Alive
+
+---irCeHSWy---D--
+
+---irCeHSWy---F--
+HTTP/1.0 302
+Server: nginx/1.31.6
+Date: Sun, 29 Nov 2026 04:41:08 GMT
+Content-Type: text/html; charset=UTF-8
+Connection: keep-alive
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+X-Powered-By: PHP/8.5.12
+Location: login.php
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+
+---irCeHSWy---H--
+ModSecurity: Warning.  [file "/etc/nginx/modsec/waf-phase5-test.conf"] [line "1"] [id "1000001"] [rev ""] [msg "WAF_SCORE_TEST blocking_pl=1 detection_pl=1 inbound=0 detection=0 threshold=5 outbound_threshold=4"] [data ""] [severity "0"] [ver ""] [maturity "0"] [accuracy "0"] [hostname "dvwa.test"] [uri "/"] [unique_id "179592726783.549881"] [ref ""]
+
+---irCeHSWy---I--
+
+---irCeHSWy---J--
+
+---irCeHSWy---Z--
