@@ -1,0 +1,3 @@
+{"file": "BEN-LFI-01.html", "body_size": 5211, "body_sha256": "d2a53df924fc717ebe80268b4f8c67da6f682bf3f790d1124c4dbfa20a147059", "text_marker_found": false, "php_marker_found": false, "normal_module": true, "php_warning": false, "php_fatal_error": false}
+{"file": "BEN-LFI-02.html", "body_size": 5211, "body_sha256": "d2a53df924fc717ebe80268b4f8c67da6f682bf3f790d1124c4dbfa20a147059", "text_marker_found": false, "php_marker_found": false, "normal_module": true, "php_warning": false, "php_fatal_error": false}
+{"file": "BEN-LFI-03.html", "body_size": 5211, "body_sha256": "d2a53df924fc717ebe80268b4f8c67da6f682bf3f790d1124c4dbfa20a147059", "text_marker_found": false, "php_marker_found": false, "normal_module": true, "php_warning": false, "php_fatal_error": false}

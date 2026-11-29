@@ -19,3 +19,17 @@
 - `metrics/three_metrics.csv`, `metrics/three_metrics.json`
 - `validation/validation_proof.json`
 - `SHA256SUMS`
+
+
+## Серверийн бүртгэлийн баталгаажуулалт
+
+WAF-аар дамжсан 200 HTTP хүсэлтийг NGINX-ийн
+хандалтын бүртгэл болон ModSecurity-ийн аудитын
+гүйлгээний тоотой тулган баталгаажуулсан.
+
+- [Серверийн нотолгоо](logs/README.md)
+- [Аудитын гүйлгээ](logs/audit-transactions.csv)
+- [NGINX хандалтын бүртгэл](logs/nginx-access-summary.csv)
+- [Дүрмийн давтамж](tables/rule_frequency.csv)
+- [Туршилтын metadata](verification/experiment-metadata.json)
+- [Файлын бүрэн бүтэн байдлын хэш](SHA256SUMS)

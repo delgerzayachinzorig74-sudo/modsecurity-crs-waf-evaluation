@@ -61,7 +61,7 @@ OWASP CRS-ийг хэрэгжүүлж, хэрэглээний түвшний
 | 3 | Cross-Site Scripting (XSS) | Reflected |
 | 4 | Cross-Site Scripting (XSS) | Stored |
 | 5 | OS Command Injection | — |
-| 6 | Local File Inclusion (LFI) | — |
+| 6 | Local File Inclusion (LFI) | [Туршилтын бүртгэл](05-experiments/controlled/LFI/README.md) |
 
 Туршилтаар халдлагын шинж тэмдгийг илрүүлэх CRS
 дүрмүүдийн ажиллагаа, аномалийн оноо тооцох
