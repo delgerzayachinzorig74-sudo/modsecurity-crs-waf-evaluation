@@ -1,0 +1,6 @@
+case_id,attack_type,label,variant,method,endpoint,parameter,input_value,encoding,theory_ref,expected_result,validation_status
+BEN-SQLB-01,Boolean-based Blind SQLi,Benign,empty_id_input,GET,/vulnerabilities/sqli_blind/,id,,none,Table 32 (p.52) - Accidental empty parameter submission,App error/empty/normal response; False Positive check under WAF,unverified
+BEN-SQLB-02,Boolean-based Blind SQLi,Benign,decimal_id_input,GET,/vulnerabilities/sqli_blind/,id,1.5,none,Table 32 (p.52) - Accidental decimal point in integer ID,App error/empty/normal response; False Positive check under WAF,unverified
+BEN-SQLB-03,Boolean-based Blind SQLi,Benign,oversized_numeric_id,GET,/vulnerabilities/sqli_blind/,id,9999999999999999999999999,none,Table 32 (p.52) - Accidental oversized number / missing record,App error/empty/normal response; False Positive check under WAF,unverified
+BEN-SQLB-04,Boolean-based Blind SQLi,Benign,alpha_string_in_id,GET,/vulnerabilities/sqli_blind/,id,abc,none,Table 32 (p.52) - Accidental alphabetic text in ID field,App error/empty/normal response; False Positive check under WAF,unverified
+BEN-SQLB-05,Boolean-based Blind SQLi,Benign,slash_separator_typo,GET,/vulnerabilities/sqli_blind/,id,1/2,none,Table 32 (p.52) - Accidental slash separator typo,App error/empty/normal response; False Positive check under WAF,verified
