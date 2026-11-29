@@ -1,0 +1,3 @@
+mode,attack_requests,blocked_attacks,attack_blocking_efficiency_pct,benign_requests,false_positive_identifications,false_positive_identification_rate_pct,benign_blocked,direct_mean_ms,waf_mean_ms,latency_overhead_ms
+DetectionOnly,70,0,0.0,50,0,0.0,0,35.742,287.663,251.921
+On,70,70,100.0,50,0,0.0,0,35.742,125.297,89.555

@@ -1,0 +1,7 @@
+mode,label,requests,mean_ms,median_ms,direct_mean_ms,overhead_ms
+Direct,Attack,70,40.449,36.605,40.449,0.0
+Direct,Benign,50,29.152,28.53,29.152,0.0
+DetectionOnly,Attack,70,274.99,299.3,40.449,234.541
+DetectionOnly,Benign,50,305.406,310.145,29.152,276.254
+On,Attack,70,79.688,82.545,40.449,39.239
+On,Benign,50,189.151,187.09,29.152,159.999

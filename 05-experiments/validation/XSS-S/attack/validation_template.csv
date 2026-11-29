@@ -1,0 +1,8 @@
+case_id,variant,persisted,executed,validation_status
+XSSS-01,script_element,pending,pending,unverified
+XSSS-02,image_error_event,pending,pending,unverified
+XSSS-03,load_event,pending,pending,unverified
+XSSS-04,uppercase_markup,pending,pending,unverified
+XSSS-05,mixed_case_markup,pending,pending,unverified
+XSSS-06,html_entity,pending,pending,unverified
+XSSS-07,url_encoding,pending,pending,unverified

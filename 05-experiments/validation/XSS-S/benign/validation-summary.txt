@@ -1,0 +1,19 @@
+Validation date: 2026-11-29T17:48:38+08:00
+Module: Stored XSS
+Mode: Direct
+Method: POST
+Parameter: mtxMessage
+Name: TestUser
+Validation method: Manual browser verification
+
+BEN-XSSS-01: PASS
+BEN-XSSS-02: PASS
+BEN-XSSS-03: PASS
+BEN-XSSS-04: PASS
+BEN-XSSS-05: PASS
+
+Total cases: 5
+Verified cases: 5
+Failed cases: 0
+Persistence after new GET request: PASS
+Character preservation: PASS

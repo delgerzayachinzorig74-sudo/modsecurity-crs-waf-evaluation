@@ -1,0 +1,4 @@
+mode,runs,workers,total_requests,attack_requests,attack_403,attack_200,benign_requests,benign_200,benign_403,avg_elapsed_ms,median_elapsed_ms
+Direct,10,5,120,70,0,70,50,50,0,35.742,31.345
+DetectionOnly,10,5,120,70,0,70,50,50,0,287.663,304.46
+On,10,5,120,70,70,0,50,50,0,125.297,102.685

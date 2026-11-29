@@ -1,0 +1,8 @@
+case_id,persisted_observed,executed_observed,validation_status,notes
+XSSS-01,yes,yes,verified,Alert executed in browser and record appeared in guestbook
+XSSS-02,yes,no,verified,Broken image rendered in guestbook without alert execution
+XSSS-03,yes,no,verified,Guestbook entry created without alert execution
+XSSS-04,yes,no,verified,Guestbook entry created without alert execution
+XSSS-05,yes,no,verified,Guestbook entry created without alert execution
+XSSS-06,yes,no,verified,Rendered as literal text without alert execution
+XSSS-07,yes,no,verified,Rendered as literal URL-encoded string without alert execution
