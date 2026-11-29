@@ -1,0 +1,19 @@
+SQL-U — Benign dataset validation
+
+Condition: Direct
+Application: DVWA
+Module: SQL Injection
+Security level: Low
+
+BEN-SQLU-01: HTTP 200, user information returned
+BEN-SQLU-02: HTTP 200, user information returned
+BEN-SQLU-03: HTTP 200, no matching information
+BEN-SQLU-04: HTTP 200, user information returned
+BEN-SQLU-05: HTTP 200, user information returned
+
+Login redirects: 0
+Observed SQL syntax errors: 0
+Verified benign cases: 5/5
+
+Dataset synchronization: OK
+Dataset SHA-256 verification: OK
