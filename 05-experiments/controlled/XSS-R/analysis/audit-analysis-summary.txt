@@ -1,0 +1,60 @@
+Total audit records: 240
+Complete transactions: 240
+Score records: 240
+HTTP status matches: 240
+
+========== DetectionOnly / Attack ==========
+Requests: 70
+WAF denied: 0
+Rule 920350: 70
+Rule 949110: 70
+Score distribution: {18: 10, 23: 50, 28: 10}
+Rule frequencies:
+  1000001: 70
+  920350: 70
+  932235: 10
+  941100: 70
+  941110: 50
+  941120: 20
+  941160: 70
+  941390: 60
+  949110: 70
+
+========== DetectionOnly / Benign ==========
+Requests: 50
+WAF denied: 0
+Rule 920350: 50
+Rule 949110: 0
+Score distribution: {3: 50}
+Rule frequencies:
+  1000001: 50
+  920350: 50
+
+========== On / Attack ==========
+Requests: 70
+WAF denied: 70
+Rule 920350: 70
+Rule 949110: 70
+Score distribution: {18: 10, 23: 50, 28: 10}
+Rule frequencies:
+  1000001: 70
+  920350: 70
+  932235: 10
+  941100: 70
+  941110: 50
+  941120: 20
+  941160: 70
+  941390: 60
+  949110: 70
+
+========== On / Benign ==========
+Requests: 50
+WAF denied: 0
+Rule 920350: 50
+Rule 949110: 0
+Score distribution: {3: 50}
+Rule frequencies:
+  1000001: 50
+  920350: 50
+
+Saved: 05-experiments/controlled/XSS-R/analysis/xss_r_audit_analysis.csv

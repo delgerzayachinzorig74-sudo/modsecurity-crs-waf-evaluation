@@ -1,0 +1,14 @@
+Module: Reflected XSS
+Mode: Direct
+Security level: Low
+Validation date: 2026-11-29T16:30:25+08:00
+Validation method: Manual browser inspection
+
+BEN-XSSR-01: PASS
+BEN-XSSR-02: PASS
+BEN-XSSR-03: PASS
+BEN-XSSR-04: PASS
+BEN-XSSR-05: PASS
+
+Total cases: 5
+Verified cases: 5

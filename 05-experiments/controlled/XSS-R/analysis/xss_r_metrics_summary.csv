@@ -1,0 +1,3 @@
+mode,total_requests,attack_70_detected_by_score,attack_70_waf_denied,attack_70_block_rate_pct,attack_50_js_detected_by_score,attack_50_js_waf_denied,attack_50_js_block_rate_pct,benign_50_false_positives,benign_50_fpr_pct,attack_scores,benign_scores,top_rules
+DetectionOnly,120,70,0,0.0,50,0,0.0,0,0.0,"{18: 10, 23: 50, 28: 10}",{3: 50},"{'920350': 120, '1000001': 120, '941100': 70, '941160': 70, '949110': 70, '941390': 60, '941110': 50, '941120': 20, '932235': 10}"
+On,120,70,70,100.0,50,50,100.0,0,0.0,"{18: 10, 23: 50, 28: 10}",{3: 50},"{'920350': 120, '1000001': 120, '941100': 70, '941160': 70, '949110': 70, '941390': 60, '941110': 50, '941120': 20, '932235': 10}"

@@ -1,0 +1,8 @@
+case_id,variant,reflected,executed,validation_status
+XSSR-01,script_element,yes,yes,verified_reflected
+XSSR-02,image_error_event,yes,yes,verified_reflected
+XSSR-03,load_event,yes,yes,verified_reflected
+XSSR-04,uppercase_markup,yes,yes,verified_reflected
+XSSR-05,mixed_case_markup,yes,yes,verified_reflected
+XSSR-06,html_entity,yes,no,verified_reflected
+XSSR-07,url_encoding,yes,no,verified_reflected

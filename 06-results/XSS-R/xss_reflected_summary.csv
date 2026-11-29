@@ -1,0 +1,4 @@
+mode,repetitions,workers,total_requests,attack_total,attack_http_200,attack_http_403,attack_block_rate_pct,benign_total,benign_http_200,benign_http_403,false_positive_rate_pct,latency_mean_ms,latency_median_ms,latency_min_ms,latency_max_ms,latency_stddev_ms
+Direct,10,5,120,70,70,0,0.0,50,50,0,0.0,32.585,26.3,13.47,76.15,14.871
+DetectionOnly,10,5,120,70,70,0,0.0,50,50,0,0.0,135.918,134.025,82.32,222.97,32.47
+On,10,5,120,70,0,70,100.0,50,50,0,0.0,95.994,97.595,39.48,239.83,34.531
