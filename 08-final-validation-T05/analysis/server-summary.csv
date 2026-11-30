@@ -1,0 +1,11 @@
+metric,count
+nginx_requests,740
+nginx_http_200,220
+nginx_http_403,480
+nginx_http_404,40
+modsecurity_transactions,740
+modsecurity_http_200,220
+modsecurity_http_403,480
+modsecurity_http_404,40
+modsecurity_access_denied_403,480
+crs_949110_transactions,480

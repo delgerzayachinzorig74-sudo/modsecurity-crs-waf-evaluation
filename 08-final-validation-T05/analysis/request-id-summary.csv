@@ -1,0 +1,10 @@
+metric,count
+total_client_records,740
+available_request_ids,640
+unique_request_ids,640
+duplicate_request_ids,0
+missing_request_ids,100
+nginx_ids_found,640
+modsecurity_ids_found,640
+lfi_attack_missing_id,70
+lfi_benign_missing_id,30

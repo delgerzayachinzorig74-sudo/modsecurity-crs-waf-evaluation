@@ -1,0 +1,8 @@
+module,attack_total,attack_403,benign_total,benign_403,benign_404,abe_pct,fpr_pct
+command_injection,80,70,20,0,0,87.5,0.0
+lfi,70,70,30,0,0,100.0,0.0
+sql_blind,100,100,50,0,40,100.0,0.0
+sql_union,100,100,50,0,0,100.0,0.0
+xss_reflected,70,70,50,0,0,100.0,0.0
+xss_stored,70,70,50,0,0,100.0,0.0
+TOTAL,490,480,250,0,40,97.96,0.0
