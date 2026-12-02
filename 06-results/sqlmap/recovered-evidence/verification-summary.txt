@@ -1,0 +1,12 @@
+Recovered SQLmap repeated experiment evidence
+Experiment date: 2026-11-29
+
+NGINX requests: 268
+ModSecurity audit transactions: 268
+Matched request and HTTP status pairs: 268
+Access unmatched: 0
+Audit unmatched: 0
+Blocked requests: 94
+Anomaly score records: 268
+
+Validation: PASS
