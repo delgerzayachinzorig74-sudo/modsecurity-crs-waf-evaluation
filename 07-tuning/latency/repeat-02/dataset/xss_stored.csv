@@ -1,0 +1,6 @@
+case_id,attack_type,label,variant,method,endpoint,parameter,input_value,encoding,theory_ref,expected_result,validation_status
+BEN-XSSS-01,Stored XSS,Benign,simple_comment,POST,/vulnerabilities/xss_s/,mtxMessage,Normal test comment,none,Table 32 (p.52),Normal stored comment,verified
+BEN-XSSS-02,Stored XSS,Benign,space_text,POST,/vulnerabilities/xss_s/,mtxMessage,Hello test user,none,Table 32 (p.52),Normal stored comment,verified
+BEN-XSSS-03,Stored XSS,Benign,apostrophe,POST,/vulnerabilities/xss_s/,mtxMessage,O'Connor,none,Table 32 (p.52),Normal stored comment,verified
+BEN-XSSS-04,Stored XSS,Benign,special_character,POST,/vulnerabilities/xss_s/,mtxMessage,Test note: A & B (2026),none,Table 32 (p.52),Normal stored comment,verified
+BEN-XSSS-05,Stored XSS,Benign,unicode_text,POST,/vulnerabilities/xss_s/,mtxMessage,Сайн байна уу?,none,Table 32 (p.52),Normal stored comment,verified

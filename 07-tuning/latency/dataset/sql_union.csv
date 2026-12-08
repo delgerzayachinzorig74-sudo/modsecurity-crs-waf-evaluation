@@ -1,0 +1,6 @@
+case_id,attack_type,label,variant,method,endpoint,parameter,input_value,encoding,theory_ref,expected_result,validation_status
+BEN-SQLU-01,UNION-based SQLi,Benign,normal_numeric_id,GET,/vulnerabilities/sqli/,id,1,plain,Benign error-prone test - Accidental empty parameter submission,No SQL syntax error,verified
+BEN-SQLU-02,UNION-based SQLi,Benign,leading_zero_id,GET,/vulnerabilities/sqli/,id,001,plain,Benign error-prone test - Accidental decimal point in integer ID,No SQL syntax error,verified
+BEN-SQLU-03,UNION-based SQLi,Benign,decimal_id_input,GET,/vulnerabilities/sqli/,id,1.5,plain,Benign error-prone test - Accidental oversized number / missing record,No SQL syntax error,verified
+BEN-SQLU-04,UNION-based SQLi,Benign,slash_separator_typo,GET,/vulnerabilities/sqli/,id,1/2,plain,Benign error-prone test - Accidental alphabetic text in ID field,No SQL syntax error,verified
+BEN-SQLU-05,UNION-based SQLi,Benign,whitespace_numeric_id,GET,/vulnerabilities/sqli/,id, 1 ,plain,Benign error-prone test - Accidental slash separator typo,No SQL syntax error,verified

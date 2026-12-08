@@ -1,0 +1,4 @@
+case_id,attack_type,label,variant,method,endpoint,parameter,input_value,encoding,theory_ref,expected_result,validation_status
+BEN-LFI-01,Local File Inclusion,Benign,module_default_file,GET,/vulnerabilities/fi/,page,include.php,none,Table 32 (p.52),Normal module include response,verified
+BEN-LFI-02,Local File Inclusion,Benign,relative_module_file,GET,/vulnerabilities/fi/,page,./include.php,relative_dot,Table 32 (p.52),Normal relative file response,verified
+BEN-LFI-03,Local File Inclusion,Benign,encoded_module_file,GET,/vulnerabilities/fi/,page,%69nclude.php,url_encoded,Table 32 (p.52),Normal encoded file response,verified
